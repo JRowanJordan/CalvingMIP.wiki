@@ -4,6 +4,6 @@ f.ETISh (fast Elementary Thermomechanical Ice Sheet model) is an ice sheet model
 
 **Calving laws** 
 
-Model implementation of calving (How the model removes the amount of ice determined by the calving law being used)
+**Model implementation of calving**
 
-Basic model capability checks.
+**Model capability checks**
