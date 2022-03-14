@@ -4,6 +4,22 @@ f.ETISh (fast Elementary Thermomechanical Ice Sheet model) is an ice sheet model
 
 **Calving laws** 
 
+Ice-front calving is obtained from the large scale stress field [Pollard et al., 2015], based on the horizontal divergence of the ice-shelf velocities and which is similar to parametrizations used elsewhere [Martin et al., 2011, Winkelmann et al., 2011, Levermann et al., 2012]. Extensional stress is obtained via strain rate and the model SSA rheology. No distinction is made here between along-flow and transverse strains, whose combined effect is represented by ice divergence.
+
+
+where ds and db are depths of dry-surface and basal crevasses respectively, and ε˙ is ice divergence. Calving is potentially applied to all points within the ice shelf, but the setting of divergence ε˙ depends on whether the floating ice covers all or a fraction of the cell area. A
+sub-grid parametrization of fractional ice area is used to set an adjusted ice thickness h and fractional cover fi . At the ice-shelf edge adjacent to open ocean, the adjusted thickness h is the average of adjacent interior shelf thicknesses, each multiplied by a “downstream thinning” factor 1−w[1−exp(∆x/100)], where the weight w = min[1, hu/(ha exp(−∆x/100)], where ∆x is the grid size in km, hu is the unadjusted (grid-mean) ice thickness of the edge point, and ha is the thickness of the adjacent interior point. The weight w is used to force
+h ≈ ha for small amounts of ice (hu  ha), and to apply more downstream thinning when the edge cell has substantial ice cover. As in Pollard and DeConto [2012b], the fractional ice cover of the edge point is set to fi = hu/h, conserving ice mass.
+
+
+For interior points (with fi = 1), ε˙ in (36–37) is set to the grid-scale divergence of ice velocity ∂u/∂x+∂v/∂y. For edge points (with fi < 1), it is set to the longitudinal spreading value for a freely floating unconfined ice face, using the adjusted ice thickness h as described above.
+
+An additional calving rate due to accumulated strain (valid for large ice shelves), is
+parametrized as
+
+where h is ice thickness (adjusted as above if at the shelf edge) and u is local ice speed. da is zero for speeds up to 1600 m a−1
+, and approaches h as speeds increase to ∼1900 m a−1 and above, as they do in the outer regions of the Ross and Ronne shelves. A pragmatic constraint is imposed for thin floating ice,
+
 
 <img src="https://render.githubusercontent.com/render/math?math=e^{i \pi} = -1">
 
