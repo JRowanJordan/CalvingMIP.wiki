@@ -8,6 +8,7 @@ Ice-front calving is obtained from the large scale stress field [Pollard et al.,
 
 <img src="https://render.githubusercontent.com/render/math?math=d_{s}= \frac{2}{\rho_{i}g}(\frac{\dot{\epsilon}}{A})^{\frac{1}{n}}">
 
+<img src="https://render.githubusercontent.com/render/math?math=d_{b}= (\frac{\rho{i}}{\rho_{w}-\rho_{i}} \frac{2}{\rho_{i}g}(\frac{\dot{\epsilon}}{A})^{\frac{1}{n}}">
 
 where ds and db are depths of dry-surface and basal crevasses respectively, and ε˙ is ice divergence. Calving is potentially applied to all points within the ice shelf, but the setting of divergence ε˙ depends on whether the floating ice covers all or a fraction of the cell area. A
 sub-grid parametrization of fractional ice area is used to set an adjusted ice thickness h and fractional cover fi . At the ice-shelf edge adjacent to open ocean, the adjusted thickness h is the average of adjacent interior shelf thicknesses, each multiplied by a “downstream thinning” factor 1−w[1−exp(∆x/100)], where the weight w = min[1, hu/(ha exp(−∆x/100)], where ∆x is the grid size in km, hu is the unadjusted (grid-mean) ice thickness of the edge point, and ha is the thickness of the adjacent interior point. The weight w is used to force
