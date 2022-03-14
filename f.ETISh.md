@@ -6,7 +6,7 @@ f.ETISh (fast Elementary Thermomechanical Ice Sheet model) is an ice sheet model
 
 Ice-front calving is obtained from the large scale stress field [Pollard et al., 2015](https://www.sciencedirect.com/science/article/pii/S0012821X14007961)], based on the horizontal divergence of the ice-shelf velocities and which is similar to parametrizations used elsewhere [[Martin et. al., 2011](https://tc.copernicus.org/articles/5/727/2011/), [Winkelman et. al., 2011](https://tc.copernicus.org/articles/5/715/2011/), [Levermann et al., 2012](https://tc.copernicus.org/articles/6/273/2012/)]. Extensional stress is obtained via strain rate and the model SSA rheology. No distinction is made here between along-flow and transverse strains, whose combined effect is represented by ice divergence.
 
-<img src="https://render.githubusercontent.com/render/math?math=d_{s}= \frac{2}{\rho_{i}g}\frac{\epsilon}{A})^{\frac{1}{n}}">
+<img src="https://render.githubusercontent.com/render/math?math=d_{s}= \frac{2}{\rho_{i}g}(\frac{\dot{\epsilon}}{A})^{\frac{1}{n}}">
 
 
 where ds and db are depths of dry-surface and basal crevasses respectively, and ε˙ is ice divergence. Calving is potentially applied to all points within the ice shelf, but the setting of divergence ε˙ depends on whether the floating ice covers all or a fraction of the cell area. A
