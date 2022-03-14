@@ -11,18 +11,16 @@ Ice-front calving is obtained from the large scale stress field [Pollard et al.,
 * <img src="https://render.githubusercontent.com/render/math?math=d_{b}= (\frac{\rho{i}}{\rho_{w}-\rho_{i}}) \frac{2}{\rho_{i}g}(\frac{\dot{\epsilon}}{A})^{\frac{1}{n}}">
 
 where <img src="https://render.githubusercontent.com/render/math?math=d_{s}"> and <img src="https://render.githubusercontent.com/render/math?math=d_{b}"> are depths of dry-surface and basal crevasses respectively, and <img src="https://render.githubusercontent.com/render/math?math=\dot{\epsilon}"> is ice divergence. Calving is potentially applied to all points within the ice shelf, but the setting of divergence <img src="https://render.githubusercontent.com/render/math?math=\dot{\epsilon}"> depends on whether the floating ice covers all or a fraction of the cell area.
-A sub-grid parametrization of fractional ice area is used to set an adjusted ice thickness _h_ and fractional cover <img src="https://render.githubusercontent.com/render/math?math=f_{i}">. At the ice-shelf edge adjacent to open ocean, the adjusted thickness _h_ is the average of adjacent interior shelf thicknesses, each multiplied by a “downstream thinning” factor
+A sub-grid parametrization of fractional ice area is used to set an adjusted ice thickness _h_ and fractional cover f<sub>i</sub>. At the ice-shelf edge adjacent to open ocean, the adjusted thickness _h_ is the average of adjacent interior shelf thicknesses, each multiplied by a “downstream thinning” factor 1−w[1−exp(<img src="https://render.githubusercontent.com/render/math?math=\Delta">x/100)], where the weight w = min[1, h<sub>u</sub>/(h<sub>a</sub> exp(−<img src="https://render.githubusercontent.com/render/math?math=\Delta">x/100)], where _∆x_ is the grid size in km, h<sub>u</sub> is the unadjusted (grid-mean) ice thickness of the edge point, and h<sub>a</sub> is the thickness of the adjacent interior point. The weight _w_ is used to force _h_ ≈ h<sub>a</sub> for small amounts of ice (h<sub>u</sub> >> h<sub>a</sub>), and to apply more downstream thinning when the edge cell has substantial ice cover. As in [Pollard and DeConto, 2012](https://tc.copernicus.org/articles/6/953/2012/), the fractional ice cover of the edge point is set to h<sub>a</sub> = f<sub>i</sub> = h<sub>u</sub>/_h_, conserving ice mass.
 
-<img src="https://render.githubusercontent.com/render/math?math=1−w[1−exp(∆x/100)]"> , where the weight <img src="https://render.githubusercontent.com/render/math?math=w = min[1, h_{u}/(h_{a} exp(−∆x/100)]">, where _∆x_ is the grid size in km, <img src="https://render.githubusercontent.com/render/math?math=h_{u}"> is the unadjusted (grid-mean) ice thickness of the edge point, and <img src="https://render.githubusercontent.com/render/math?math=h_{a}"> is the thickness of the adjacent interior point. The weight _w_ is used to force _h_ ≈ _ha_ for small amounts of ice (<img src="https://render.githubusercontent.com/render/math?math=h_{u}"> ≈ <img src="https://render.githubusercontent.com/render/math?math=h_{a}">), and to apply more downstream thinning when the edge cell has substantial ice cover. As in Pollard and DeConto [2012b], the fractional ice cover of the edge point is set to <img src="https://render.githubusercontent.com/render/math?math=h_{a}"> fi = hu/h, conserving ice mass.
+For interior points (with <img src="https://render.githubusercontent.com/render/math?math=f_{i}"> = 1), <img src="https://render.githubusercontent.com/render/math?math=\dot{\epsilon}"> is set to the grid-scale divergence of ice velocity ∂u/∂x+∂v/∂y. For edge points (with <img src="https://render.githubusercontent.com/render/math?math=f_{i}"> < 1), it is set to the longitudinal spreading value for a freely floating unconfined ice face, using the adjusted ice thickness _h_ as described above.
 
+An additional calving rate due to accumulated strain (valid for large ice shelves), is parametrized as
 
-For interior points (with fi = 1), ε˙ in (36–37) is set to the grid-scale divergence of ice velocity ∂u/∂x+∂v/∂y. For edge points (with fi < 1), it is set to the longitudinal spreading value for a freely floating unconfined ice face, using the adjusted ice thickness h as described above.
+* <img src="https://render.githubusercontent.com/render/math?math=\dot{\epsilon} =(\frac{\partial u}{\partial x} + \frac{\partial v}{\partial y})"> for <img src="https://render.githubusercontent.com/render/math?math=f_{i}=1">
+* <img src="https://render.githubusercontent.com/render/math?math=\dot{\epsilon} =A(\frac{\rho{i} g h}{4})^{n}"> for <img src="https://render.githubusercontent.com/render/math?math=f_{i}<1">
 
-An additional calving rate due to accumulated strain (valid for large ice shelves), is
-parametrized as
-
-where h is ice thickness (adjusted as above if at the shelf edge) and u is local ice speed. da is zero for speeds up to 1600 m a−1
-, and approaches h as speeds increase to ∼1900 m a−1 and above, as they do in the outer regions of the Ross and Ronne shelves. A pragmatic constraint is imposed for thin floating ice,
+where _h_ is ice thickness (adjusted as above if at the shelf edge) and _u_ is local ice speed. d<sub>a</sub> is zero for speeds up to 1600 m a<img src="https://render.githubusercontent.com/render/math?math=^{-1}">, and approaches _h_ as speeds increase to ∼1900 m a<img src="https://render.githubusercontent.com/render/math?math=^{-1}"> and above, as they do in the outer regions of the Ross and Ronne shelves. A pragmatic constraint is imposed for thin floating ice,
 
 
 <img src="https://render.githubusercontent.com/render/math?math=e^{i \pi} = -1">
@@ -31,3 +29,4 @@ where h is ice thickness (adjusted as above if at the shelf edge) and u is local
 **Model implementation of calving**
 
 **Model capability checks**
+
