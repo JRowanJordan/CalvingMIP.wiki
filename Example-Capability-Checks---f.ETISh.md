@@ -1,0 +1,1 @@
+Calving in f.ETISh is implemented using a level set function (LSF) to define the calving front. The LSF at the calving front is defined to be 0, with ice covered cells having a positive value and ice free cells a negative value. At each time step the position of the 
