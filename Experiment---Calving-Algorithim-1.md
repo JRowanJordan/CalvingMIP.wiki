@@ -4,6 +4,8 @@
 - Apply a calving front to the ice sheet such that it is a circle with radius R=375 km from the middle of the domain.
 - Maintain this new calving front with the model in steady state.
 
-Example results for this experiment using the f.ETISh model are shown below.
-![Circ](https://user-images.githubusercontent.com/101329941/173085431-3de91660-2bd1-47da-9ada-902380f38ded.gif)
+Example results for this experiment using the f.ETISh model are shown below.  
 
+
+![Circ](https://user-images.githubusercontent.com/101329941/173085431-3de91660-2bd1-47da-9ada-902380f38ded.gif)
+<figcaption align = "center"><b>Fig.2 - Calving Algorithim 1 - Ice thickness. Calving front position is shown in red. </b></figcaption>
