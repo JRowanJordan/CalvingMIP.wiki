@@ -6,4 +6,5 @@ At present we are still in the design and development stage of the project, with
 
 * [Participating Models](https://github.com/JRowanJordan/CalvingMIP/wiki/Participating-Models)
 * [Experiments](https://github.com/JRowanJordan/CalvingMIP/wiki/Experiments)
+* [Thule model domain](https://github.com/JRowanJordan/CalvingMIP/wiki/Thule-domain)
 * [Past Meetings](https://github.com/JRowanJordan/CalvingMIP/wiki/Past-Meetings)
