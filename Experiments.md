@@ -11,3 +11,5 @@ CalvingMIP experiments are currently split into several broad categories, namely
 - [Calving Algorithim 3](https://github.com/JRowanJordan/CalvingMIP/wiki/Calving-Algorithim-3) - A test of models ability to impose a fixed rate of calving front advance.
 
 **Calving Law** experiments are designed to test how different Calving Laws respond to changes in external forcing. Participants will be asked to tune their models to a common, initial steady state. An external forcing will then be applied, and the varying responses of different calving laws compared and contrasted.
+
+Required model output and formatting is discussed [here.](https://github.com/JRowanJordan/CalvingMIP/wiki/Experimental-results-and-data-formatting)
