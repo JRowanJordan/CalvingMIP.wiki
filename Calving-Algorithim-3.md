@@ -7,7 +7,6 @@
 Example results using f.ETISh are shown below. Note that in this particular case front advance was capped to a maximum of 1km/a to aid model stability. Also note that in Calving Algorithim 2 f.ETISh did not completely calve away all the ice on the right hand side of the domain.
 
 
-
-![Thule-XY-Advance](https://user-images.githubusercontent.com/101329941/173090940-b506c8dc-9d8b-4943-8d95-d8ec6981cbd1.gif)
+!<img src="https://user-images.githubusercontent.com/101329941/173844669-83043738-d0e4-4b4a-b08e-46af9701a9f6.gif" width="400" height="490">
 
 <figcaption align = "center"><b>Fig.2 - Calving Algorithim 3. Ice thicknes, calving front position shown in red</b></figcaption>
