@@ -6,5 +6,5 @@ Calving Algorithim 2 is desinged to test participating models capabilities to re
 
 Example result using the f.ETISh model are shown below. Note that Calving in f.ETISh currently sometimes experiences problems when trying to calve a one grid cell wide ice shelf from both sides at the same time.  
 
-![Alg-2_AdobeExpress|width=200px](https://user-images.githubusercontent.com/101329941/173840200-367ddedf-f8ed-4b20-b798-2ec2f52944b9.gif)
+![Alg-2_AdobeExpress|width=400px](https://user-images.githubusercontent.com/101329941/173840200-367ddedf-f8ed-4b20-b798-2ec2f52944b9.gif)
 <figcaption align = "center"><b>Fig.2 - Calving Algorithim 2.  </b></figcaption>
