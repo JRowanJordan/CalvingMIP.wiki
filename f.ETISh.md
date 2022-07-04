@@ -1,8 +1,6 @@
 ****Model overview****
 
-f.ETISh (fast Elementary Thermomechanical Ice Sheet model) is an ice sheet model applicable to major ice sheets on Earth (both land-terminating and marine ice sheets) as well as on other planets (such as the Martian North Pole Layered Deposits). It reduces the three dimensional nature of ice sheet flow and its dynamics to a two-dimensional problem, while keeping the essential (or elementary) characteristics of ice sheet and ice stream flow (further model description available in the f.ETISh manual, available [here](https://github.com/JRowanJordan/CalvingMIP/files/9039986/FetishManual.pdf). Processes controlling grounding line motion are adapted in such a way that they can be represented at coarser resolutions. The model incorporates several methods of representing subma
-
-rine melting, with calving implementation being actively developped.
+f.ETISh (fast Elementary Thermomechanical Ice Sheet model) is an ice sheet model applicable to major ice sheets on Earth (both land-terminating and marine ice sheets) as well as on other planets (such as the Martian North Pole Layered Deposits). It reduces the three dimensional nature of ice sheet flow and its dynamics to a two-dimensional problem, while keeping the essential (or elementary) characteristics of ice sheet and ice stream flow (further model description available in the f.ETISh manual, available [here](https://github.com/JRowanJordan/CalvingMIP/files/9039986/FetishManual.pdf). Processes controlling grounding line motion are adapted in such a way that they can be represented at coarser resolutions. The model incorporates several methods of representing submarine melting, with calving implementation being actively developped.
 
 **Calving laws** 
 
