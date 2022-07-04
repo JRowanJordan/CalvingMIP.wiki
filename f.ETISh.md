@@ -8,6 +8,7 @@ Calving in f.ETISh is implemented using a level set function (LSF) to define the
 
 
 ![Calving2](https://user-images.githubusercontent.com/101329941/172872003-045a78b3-171b-4d6b-be68-bc5491a00c14.gif)
+<figcaption align = "center"><b>Fig.1 - Calving Algorithim 1 - Ice thickness. Calving front position is shown in red. </b></figcaption>
 
 **Model capability checks**
 
