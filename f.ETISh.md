@@ -10,14 +10,12 @@ Calving in f.ETISh is implemented using a level set function (LSF) to define the
 ![Calving2](https://user-images.githubusercontent.com/101329941/172872003-045a78b3-171b-4d6b-be68-bc5491a00c14.gif)
 <figcaption align = "center"><b>Fig.1 - Flowline model of LSF Calving. Modelled ice thickness (blue), bedrock (red), LSF (green) amd calving front (red circle) for an ice shelf experiencing imposed front migration. </b></figcaption>
 
-
+<br>
 
 
 **Model capability checks**
 
 Tests of the LSF method implementation within f.ETISh are shown below for an unmoving, advancing and retreating calving front. In each case the red line shows the expected position of the calving front, the blue line shows ice thickness whilst the black line shows bedrock bathymetry.
-
-
 
 ![Steady_AdobeExpress](https://user-images.githubusercontent.com/101329941/172875147-be02ac16-d641-4a2f-a330-65742e95ea9c.gif)
 ![Advance_AdobeExpress (1)](https://user-images.githubusercontent.com/101329941/172875178-62b558e4-f681-441d-b7df-be5776ecea83.gif)
