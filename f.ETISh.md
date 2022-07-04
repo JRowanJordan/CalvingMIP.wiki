@@ -19,15 +19,16 @@ Tests of the LSF method implementation within f.ETISh are shown below for an unm
 
 
 ![Advance_AdobeExpress (1)](https://user-images.githubusercontent.com/101329941/172875178-62b558e4-f681-441d-b7df-be5776ecea83.gif)
-<figcaption align = "center"><b>Fig.2 - Maintaining a steady calving front. Ice thickness (blue) and intended calving front position (red). </b></figcaption>
+<figcaption align = "center"><b>Fig.3 - Advancing calving front. Ice thickness (blue) and intended calving front position (red). </b></figcaption>
 
-
-
+In this particular case, the calving front position is alowed to advance at a faster rate then the natural speed of modelled ice front velocity, allowing a freely advancing ice front.
 
 ![Retreat_AdobeExpress](https://user-images.githubusercontent.com/101329941/172875189-39b26888-96e4-4e13-a0d3-f6a52b411605.gif)
+<figcaption align = "center"><b>Fig.4 - Retreating calving front. Ice thickness (blue) and intended calving front position (red). </b></figcaption>
 
-The LSF is an inherently unstable function and so needs to be reset periodically to prevent model blow up. During this rest the calving front position is rounded to the nearest grid boundary, which can result in a loss of information on calving front position. The test below shows the effect of refresh rate deliberately chosen so that the imposed retreat rate is always mid-way between grid boundaries, resulting in a faster than expected calving rate.
+The LSF is an inherently unstable function and so needs to be reset periodically to prevent model blow up. During this rest the calving front position is rounded to the nearest grid boundary, which can result in a loss of information on calving front position. The test below shows the effect of a refresh rate deliberately chosen so that the imposed retreat rate is always mid-way between grid boundaries, resulting in a faster than expected calving rate.
 
 ![Retreat_10_AdobeExpress](https://user-images.githubusercontent.com/101329941/172876585-2953f871-1085-4a0b-87bb-cde5ccdc93e2.gif)
+<figcaption align = "center"><b>Fig.5 - retreating calving front, (poorly chosen reset rate). Ice thickness (blue) and intended calving front position (red). </b></figcaption>
 
 Note that the required "reset" time is heavily dependent on model domain and set up. In our idealised flow band set up a reset time of 100 timesteps (with dt=1 year) was found to be stable, in a MISMIP plus style domain ~15 timesteps (dt=1 year) was found to be stable whilst in the Thule domain a reset time of 50 timesteps (dt=0.5 years) has proved to be stable.
