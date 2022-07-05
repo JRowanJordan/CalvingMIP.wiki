@@ -4,6 +4,8 @@ The formation of Calving MIP is being undertaken as part of [PROTECT](https://pr
 
 At present we are still in the design and development stage of the project, with an anticipated launch date of August 2022.
 
+Please direct any comments or enquiries to Jim Jordan at James.Rowan.Jordan@ulb.be
+
 * [Participating Models](https://github.com/JRowanJordan/CalvingMIP/wiki/Participating-Models)
 * [Experiments](https://github.com/JRowanJordan/CalvingMIP/wiki/Experiments)
 * [Thule model domain](https://github.com/JRowanJordan/CalvingMIP/wiki/Thule-domain)
