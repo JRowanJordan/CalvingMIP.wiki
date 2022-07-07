@@ -23,9 +23,9 @@ We deliberately do not make any prescriptions in regard to model resolution and 
 
 
 ![image](https://user-images.githubusercontent.com/101329941/173071752-839f4c9e-d7f2-4314-b7d6-b54fba3a04ea.png)
-<figcaption align = "center"><b>Fig.2 -Thule bathymetry</b></figcaption>
+<figcaption align = "center"><b>Fig.2 -Thule bathymetry (small domain size shown) </b></figcaption>
 
 ![image](https://user-images.githubusercontent.com/101329941/173071798-de62d856-dd14-4759-8ea5-df84696f3f18.png)
 
-<figcaption align = "center"><b>Fig.2 - Top down view of Thule bathymetry</b></figcaption>
+<figcaption align = "center"><b>Fig.2 - Top down view of Thule bathymetry (small domain size shown)</b></figcaption>
 
