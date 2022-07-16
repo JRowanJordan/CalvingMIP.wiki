@@ -1,11 +1,11 @@
-## Model description
+### Model description
 
 Lorem ipsum dolor sit amet...
 
-## Calving implementation
+### Calving implementation
 
 Lorem ipsum dolor sit amet...
 
-## Capability checks
+### Capability checks
 
 Lorem ipsum dolor sit amet...
