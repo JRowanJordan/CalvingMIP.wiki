@@ -4,7 +4,7 @@ SICOPOLIS ("SImulation COde for POLythermal Ice Sheets") is a dynamic/thermodyna
 
 ### Calving implementation
 
-Lorem ipsum dolor sit amet...
+Currently, SICOPOLIS only supports ice-shelf calving via a prescribed threshold thickness at the front, grounded marine-ice calving via a parameterization for "underwater-ice" calving ([Dunse et al. 2011](https://doi.org/10.3189/002214311796405979)) and both types of calving via prescribed ISMIP6-type retreat masks. Implementation of further calving schemes is under development.
 
 ### Capability checks
 
