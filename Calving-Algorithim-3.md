@@ -9,4 +9,4 @@ Example results using f.ETISh are shown below. Note that in this particular case
 ![BAlg-3_AdobeExpress](https://user-images.githubusercontent.com/101329941/179945863-79095d6f-4e34-40ab-9da0-e35fa0eeab60.gif)
 
 
-<figcaption align = "center"><b>Fig.2 - Calving Algorithim 3. Ice thicknes, calving front position shown in red</b></figcaption>
+<figcaption align = "center"><b>Fig.1 - Calving Algorithim 1 - Ice thickness, ice speed, and thickness profiles along the magenta and cyan line profiles. </b></figcaption>
