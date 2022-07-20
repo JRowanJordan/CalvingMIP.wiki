@@ -7,3 +7,4 @@ The experiemnt ends when a new steady state is achieved.
 Example results using f.ETISh are shown below. 
 ![BAlg-4_AdobeExpress](https://user-images.githubusercontent.com/101329941/179946064-0d32196d-49e8-4843-8dad-615f10e37245.gif)
 
+<figcaption align = "center"><b>Fig.4 - Calving Algorithim 1 - Ice thickness, ice speed, and thickness profiles along the magenta and cyan line profiles. </b></figcaption>
