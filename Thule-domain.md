@@ -21,11 +21,11 @@ This leads to a total domain size of 2000 km by 2000 km. We are currently seekin
 
 We deliberately do not make any prescriptions in regard to model resolution and leave this decision ultimately up to individual participants. As the bathymetry is mathematically defined as a continuous function it should be useable for a variety of model frameworks.
 
+![ThuleSurf](https://user-images.githubusercontent.com/101329941/179952634-ec62fb08-f11c-40d0-9598-0a0b51322697.png)
 
-![image](https://user-images.githubusercontent.com/101329941/173071752-839f4c9e-d7f2-4314-b7d6-b54fba3a04ea.png)
-<figcaption align = "center"><b>Fig.2 -Thule bathymetry (small domain size shown) </b></figcaption>
+<figcaption align = "center"><b>Fig.1 -Thule bathymetry  </b></figcaption>
 
-![image](https://user-images.githubusercontent.com/101329941/173071798-de62d856-dd14-4759-8ea5-df84696f3f18.png)
+![ThuleTop](https://user-images.githubusercontent.com/101329941/179952726-19afd522-493e-466c-b4d5-cba51efb7f59.png)
 
-<figcaption align = "center"><b>Fig.2 - Top down view of Thule bathymetry (small domain size shown)</b></figcaption>
+<figcaption align = "center"><b>Fig.2 - Top down view of Thule bathymetry </b></figcaption>
 
