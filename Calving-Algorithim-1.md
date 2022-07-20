@@ -9,7 +9,7 @@ Example results for this experiment using the f.ETISh model are shown below.
 ![BAlg-1_AdobeExpress](https://user-images.githubusercontent.com/101329941/179945780-1b4106da-f190-48fd-bca4-e9e9484ac958.gif)
 
 
-<figcaption align = "center"><b>Fig.1 - Calving Algorithim 1 - Ice thickness. Calving front position is shown in red. </b></figcaption>
+<figcaption align = "center"><b>Fig.1 - Calving Algorithim 1 - Ice thickness, ice speed, and thickness profiles along the magenta and cyan line profiles. </b></figcaption>
 
 
 
