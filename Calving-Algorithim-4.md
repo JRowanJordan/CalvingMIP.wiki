@@ -5,5 +5,5 @@ Calving Algorithim 4 is designed to test participating models capabilities to ge
 The experiemnt ends when a new steady state is achieved.
 
 Example results using f.ETISh are shown below. 
-![Alg-4_AdobeExpress](https://user-images.githubusercontent.com/101329941/176698950-9666ab4a-f50e-4db2-857d-8e7b6f53f6c7.gif)
+![BAlg-4_AdobeExpress](https://user-images.githubusercontent.com/101329941/179946064-0d32196d-49e8-4843-8dad-615f10e37245.gif)
 
