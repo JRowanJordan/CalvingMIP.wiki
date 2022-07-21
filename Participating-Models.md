@@ -4,3 +4,4 @@ A list of potential participating models, and their capabilities.
 * [ElmerICE](https://github.com/JRowanJordan/CalvingMIP/wiki/ElmerICE)
 * [Ua](https://github.com/JRowanJordan/CalvingMIP/wiki/Ua)
 * [SICOPOLIS](https://github.com/JRowanJordan/CalvingMIP/wiki/SICOPOLIS)
+* [KRAKEN](https://github.com/JRowanJordan/CalvingMIP/wiki/SICOPOLIS)
