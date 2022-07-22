@@ -19,3 +19,7 @@ We conduct this experiment with a constant surface mass balance of 0.3 m/a, a co
 
 ![thule2_05_test02_hyb_vs_scaled](https://user-images.githubusercontent.com/83436345/180354844-ce879c23-0a7d-4255-b930-ffdb555a2eac.gif)
 <figcaption align = "center">Fig. 2. Calving Algorithm 1 (fixed calving front position): Simulated surface velocity. Thick solid line: calving front, thin solid line: grounding line.</figcaption>
+
+&nbsp;
+
+Due to the thermomechanical coupling, the final state shows some oscillations.
