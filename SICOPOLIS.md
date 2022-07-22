@@ -11,6 +11,7 @@ Currently, SICOPOLIS only supports (1) ice-shelf calving via a prescribed thresh
 Lorem ipsum dolor sit amet...
 
 ![thule2_05_test02_hyb_H_scaled](https://user-images.githubusercontent.com/83436345/180354800-21271001-7dc8-4a97-86a8-94e4889f229f.gif)
+<figcaption align = "center"><b>Fig. 1. Steady calving front...</b></figcaption>
 
 ![thule2_05_test02_hyb_vs_scaled](https://user-images.githubusercontent.com/83436345/180354844-ce879c23-0a7d-4255-b930-ffdb555a2eac.gif)
 
