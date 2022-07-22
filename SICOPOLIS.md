@@ -10,7 +10,7 @@ Currently, SICOPOLIS only supports (1) ice-shelf calving via a prescribed thresh
 
 ### Calving Algorithm 1 (fixed calving front position)
 
-We conduct this experiment with a constant surface mass balance of 0.3 m/a, a constant surface temperature of −10°C, a geothermal heat flux of 42 mW/m<sup></sup>2, a Weertman-Budd-type sliding law with exponentially decreasing sub-melt sliding, hybrid shallow-ice–shelfy stream dynamics and an enthalpy method for thermodynamics.
+We conduct this experiment with ice-free initial conditions, a constant surface mass balance of 0.3 m/a, a constant surface temperature of −10°C, a geothermal heat flux of 42 mW/m<sup></sup>2, a Weertman-Budd-type sliding law with exponentially decreasing sub-melt sliding, hybrid shallow-ice–shelfy stream dynamics and an enthalpy method for thermodynamics.
 
 ![thule2_05_test02_hyb_H_scaled](https://user-images.githubusercontent.com/83436345/180354800-21271001-7dc8-4a97-86a8-94e4889f229f.gif)
 <figcaption align = "center">Fig. 1. Calving Algorithm 1 (fixed calving front position): Simulated ice thickness. Thick solid line: calving front, thin solid line: grounding line.</figcaption>
