@@ -26,3 +26,8 @@ Within the 5000 model years, the system evolves into a quasi-steady state. Howev
 
 ![thule2_05_test02_hyb_ser_calving_scaled](https://user-images.githubusercontent.com/83436345/180362203-9b68a37a-9424-4cb4-88f9-8a2efade1048.png)
 <figcaption>Fig. 3. Calving Algorithm 1 (fixed calving front position): Simulated calving rate.</figcaption>
+
+&nbsp;
+
+![thule2_05_test02_hyb_ser_calving_animated_scaled](https://user-images.githubusercontent.com/83436345/180419849-5aee21fe-2b79-4a76-b761-bd8ca60ee527.gif)
+<figcaption>Fig. 3. Calving Algorithm 1 (fixed calving front position): Simulated calving rate.</figcaption>
