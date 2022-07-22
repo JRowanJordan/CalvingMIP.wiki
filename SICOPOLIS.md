@@ -12,7 +12,7 @@ Currently, SICOPOLIS only supports (1) ice-shelf calving via a prescribed thresh
 
 We conduct this experiment with ice-free initial conditions, 5&nbsp;km horizontal resolution, a constant surface mass balance of 0.3&nbsp;m&nbsp;a<sup>−1</sup>, a constant surface temperature of −10°C, a geothermal heat flux of 42&nbsp;mW&nbsp;m<sup>−2</sup>, a Weertman-Budd-type sliding law with exponentially decreasing sub-melt sliding (_C_&nbsp;=&nbsp;1&nbsp;m&nbsp;a<sup>−1</sup>&nbsp;Pa<sup>−1</sup>, _p_&nbsp;=&nbsp;3, _q_&nbsp;=&nbsp;2, _γ_<sub>sms</sub>&nbsp;=&nbsp;1&nbsp;K) , hybrid shallow-ice–shelfy stream dynamics and an enthalpy method for thermodynamics.
 
-Within the 5000 model years, the system evolves into a quasi-steady state. However, due to the thermomechanical coupling, some oscillations occur.
+Within the 5000 model years, the system evolves into a quasi-steady state. However, due to the thermomechanical coupling, some oscillations persist.
 
 ![thule2_05_test02_hyb_H_scaled](https://user-images.githubusercontent.com/83436345/180354800-21271001-7dc8-4a97-86a8-94e4889f229f.gif)
 <figcaption>Fig. 1. Calving Algorithm 1 (fixed calving front position): Simulated ice thickness. Thick solid line: calving front, thin solid line: grounding line.</figcaption>
