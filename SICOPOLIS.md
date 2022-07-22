@@ -15,14 +15,14 @@ We conduct this experiment with ice-free initial conditions, 5&nbsp;km horizonta
 Within the 5000 model years, the system evolves into a quasi-steady state. However, due to the thermomechanical coupling, some oscillations occur.
 
 ![thule2_05_test02_hyb_H_scaled](https://user-images.githubusercontent.com/83436345/180354800-21271001-7dc8-4a97-86a8-94e4889f229f.gif)
-<figcaption align="center">Fig. 1. Calving Algorithm 1 (fixed calving front position): Simulated ice thickness. Thick solid line: calving front, thin solid line: grounding line.</figcaption>
+<figcaption>Fig. 1. Calving Algorithm 1 (fixed calving front position): Simulated ice thickness. Thick solid line: calving front, thin solid line: grounding line.</figcaption>
 
 &nbsp;
 
 ![thule2_05_test02_hyb_vs_scaled](https://user-images.githubusercontent.com/83436345/180354844-ce879c23-0a7d-4255-b930-ffdb555a2eac.gif)
-<figcaption align="center">Fig. 2. Calving Algorithm 1 (fixed calving front position): Simulated surface velocity. Thick solid line: calving front, thin solid line: grounding line.</figcaption>
+<figcaption>Fig. 2. Calving Algorithm 1 (fixed calving front position): Simulated surface velocity. Thick solid line: calving front, thin solid line: grounding line.</figcaption>
 
 &nbsp;
 
 ![thule2_05_test02_hyb_ser_calving_scaled](https://user-images.githubusercontent.com/83436345/180362203-9b68a37a-9424-4cb4-88f9-8a2efade1048.png)
-<figcaption align="center">Fig. 3. Calving Algorithm 1 (fixed calving front position): Simulated calving rate.</figcaption>
+<figcaption>Fig. 3. Calving Algorithm 1 (fixed calving front position): Simulated calving rate.</figcaption>
