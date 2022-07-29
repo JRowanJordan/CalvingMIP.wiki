@@ -4,6 +4,7 @@ Elmer/Ice (view home page of the code in [www.elmerfem.org](www.elmerfem.org) ) 
 
 **Calving Implementation**
 
+We track the calving position using a Levelset function. This levelset function let us define a section of the domain as active (ice), and the rest as passive (ocean). The front moves according to the difference between the ice velocity and the flux through the border. This flux corresponds to the calving flux. There are already some empirical calving laws implemented, and a physically justified implementation of calving laws is under development.
 
 
-Claving capability checks.
+**Claving capability checks**.
