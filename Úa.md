@@ -1,6 +1,6 @@
 **Model description**
 
-Úa is a finite element ice flow model written in Matlab. It represents ice flow as a 2D system, solving for either the shallow-shelf (SSA) or shallow-ice (SIA) approximation. The model is under constant development, with the latest version always available to download at [https://github.com/GHilmarG/UaSource](https://github.com/GHilmarG/UaSource).
+Úa is a finite element ice flow model written in Matlab. It represents ice flow as a 2D system, solving for either the shallow-shelf (SSA) or shallow-ice (SIA) approximation. It has been applied to many problems across the cryosphere by a growing community of users, and has participated in several previous model intercomparison experiments. The model is under constant development to improve functionality and add new features, with the latest version always available to download at [https://github.com/GHilmarG/UaSource](https://github.com/GHilmarG/UaSource).
 
 
 
