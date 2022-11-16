@@ -7,3 +7,11 @@ PISM ("The Parallel Ice Sheet Model", [http://www.pism.io](http://www.pism.io)) 
 PISM supports (1) ice shelf calving dependent on critical horizontal strain-rate conditions near the front, the so called "Eigencalving" ([Levermann et al., 2012](https://doi.org/10.5194/tc-6-273-2012), [Albrecht and Levermann, 2014](https://doi.org/10.1016/j.epsl.2014.02.034)), (2) ice-shelf calving via a prescribed threshold thickness at the front ([Albrecht et al., 2011](https://doi.org/10.5194/tc-5-35-2011)) or (3) via prescribed ISMIP6-type retreat masks ([Goelzer et al. 2020](https://doi.org/10.5194/tc-14-3071-2020), [Seroussi et al. 2020](https://doi.org/10.5194/tc-14-3033-2020)). For outlet glaciers also (4) a stress-based calving law is availbale ([Morlighem et al., 2016](https://doi.org/10.1002/2016GL067695), [Aschwanden et al., 2019](https://doi.org/10.1126/sciadv.aav9396)). Calving front motion is treated in PISM on a sub-grid scale ([Albrecht et al., 2011](https://doi.org/10.5194/tc-5-35-2011), [Winkelmann et al., 2011](https://doi.org/10.5194/tc-5-715-2011)), where ice thickness in partially filled grid cells is balanced by terminal ice velocity and calving fluxes.
 
 ## Capability checks
+
+Example results for ice shelf advance and retreat with PISM are shown below.
+
+![BAlg-1_AdobeExpress](http://www.pik-potsdam.de/~albrecht/pism_calvingmip/mismip_geometry_iceshelf.gif)
+
+<figcaption align = "center"><b>Fig.1 - Ice shelf front advance and retreat in MISMIP2d-setup </b></figcaption>
+
+
