@@ -2,7 +2,7 @@
 
 - Initial conditions are provided by the end result of Calving Algorithim 2.
 - The calving front is then allowed to freely advance inline with ice velocity.
-- The experiemnt ends when the calving front reaches the edges of the domain.
+- The experiment ends when the calving front reaches the edges of the domain.
 
 Example results using f.ETISh are shown below. Note that in this particular case front advance was capped to a maximum of 1km/a to aid model stability. Also note that in Calving Algorithim 2 f.ETISh did not completely calve away all the ice on the right hand side of the domain.
 
