@@ -8,10 +8,11 @@ PISM supports (1) ice shelf calving dependent on critical horizontal strain-rate
 
 ## Capability checks
 
-Example results for ice shelf advance and retreat with PISM are shown below.
+The partially-filled grid cell approach in PISM avoids numerical diffusion of the calving front ice thickness and a proper application of the stress boundary condition, but it requires a threshold ice thickness at which a grid cell can be considered as "fully filled". For ice shelf margins this threshold ice thickness is determined as average over all neighboring ice grid cells. This may imply overestimation, as ice shelf ice thickness tends to decrease downstream, but for rather small surface gradients, this seems to be an adequate guess. See example results for ice shelf advance and retreat with PISM in a MISMIP2d flowline setup ([Pattyn et al., 2012](https://doi.org/10.5194/tc-6-573-2012)), as shown below.
 
 ![BAlg-1_AdobeExpress](http://www.pik-potsdam.de/~albrecht/pism_calvingmip/mismip_geometry_iceshelf.gif)
 
-<figcaption align = "center"><b>Fig.1 - Ice shelf front advance and retreat in MISMIP2d-setup </b></figcaption>
+<figcaption align = "center"><b>Fig.1 - Ice shelf front advance and retreat in MISMIP2d-setup: semi-analytical solution in light grey (Theory), PISM results in blue, bedrock slope black dashed, sea level in red dots, vertical lines of grounding line and calving front position. </b></figcaption>
 
+For outlet glacier termini (when average ice thickness exceeds the difference of average surface elevation and local bed elevation) PISM assumes that the average surface elevation in partially-filled grid cells should be maintained, similar to the ice shelf case.
 
