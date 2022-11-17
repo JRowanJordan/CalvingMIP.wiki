@@ -8,11 +8,13 @@ PISM supports (1) ice shelf calving dependent on critical horizontal strain-rate
 
 ## Capability checks
 
-The partially-filled grid cell approach in PISM avoids numerical diffusion of the calving front ice thickness and a proper application of the stress boundary condition, but it requires a threshold ice thickness at which a grid cell can be considered as "fully filled". For ice shelf margins this threshold ice thickness is determined as average over all neighboring ice grid cells. This may imply overestimation, as ice shelf ice thickness tends to decrease downstream, but for rather small surface gradients, this seems to be an adequate guess. See example results for ice shelf advance and retreat with PISM in a MISMIP2d flowline setup ([Pattyn et al., 2012](https://doi.org/10.5194/tc-6-573-2012)), as shown below.
+The partially-filled grid cell approach in PISM avoids numerical diffusion of the calving front ice thickness and a proper application of the stress boundary condition, but it requires a threshold ice thickness at which a grid cell can be considered as "fully filled". For ice shelf margins this threshold ice thickness is determined as average over all neighboring ice grid cells. This may imply overestimation, as ice shelf ice thickness tends to decrease downstream, but for rather small surface gradients, this seems to be an adequate guess. See example results for ice shelf advance and retreat with PISM in a MISMIP2d flowline setup ([Pattyn et al., 2012](https://doi.org/10.5194/tc-6-573-2012)) with 12km resolution, as shown below.
 
 ![BAlg-1_AdobeExpress](http://www.pik-potsdam.de/~albrecht/pism_calvingmip/mismip_geometry_iceshelf.gif)
 
-<figcaption align = "center"><b>Fig.1 - Ice shelf front advance and retreat in MISMIP2d-setup: semi-analytical solution in light grey (Theory), PISM results in blue, bedrock slope black dashed, sea level in red dots, vertical lines of grounding line and calving front position. </b></figcaption>
+<figcaption align = "center"><b>Fig.1 - Ice shelf front advance and retreat in MISMIP2d-setup:</b> The semi-analytical solution is indicated in light grey (Theory), PISM results in blue, bedrock slope black dashed, sea level red dotted, vertical lines of grounding line and calving front position (dashdotted). Blue dot indicates threshold surface elevation in partially-filled grid cell. Ice beyond 1750km is cut off. Calving rate is linearly increasing and balances the semi-analytical ice flow at around 1300km distance. PISM uses 1-yr time steps in this simulation. The theoretical calving front position has been intergarted for over the time elapsed and according to the difference between ice velocity and calving rate.</figcaption>
 
-For outlet glacier termini (when average ice thickness exceeds the difference of average surface elevation and local bed elevation) PISM assumes that the average surface elevation in partially-filled grid cells should be maintained, similar to the ice shelf case.
 
+<!---
+For outlet glacier termini (when the average ice thickness exceeds the difference between average surface elevation and local bed elevation) PISM assumes that the average surface elevation in partially-filled grid cells should be maintained downstream, similar to the ice shelf case.
+-->
