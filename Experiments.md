@@ -8,12 +8,11 @@ Detailed descriptions and example results for the three experiments can be found
 
 - [Experiment 3](https://github.com/JRowanJordan/CalvingMIP/wiki/Experiment-3) 
 
-- [Experiment 3](https://github.com/JRowanJordan/CalvingMIP/wiki/Experiment-3) 
+- [Thule domain](https://github.com/JRowanJordan/CalvingMIP/wiki/Thule-domain) 
 
-- [Circular domain](https://github.com/JRowanJordan/CalvingMIP/wiki/Experiment-3) 
+- [Circular domain](https://github.com/JRowanJordan/CalvingMIP/wiki/Circular-domain) 
 
 Further details on results formatting and model constants can be found below.
 
-Common experimental parameters and constants common to all experiments can be found [here.](https://github.com/JRowanJordan/CalvingMIP/wiki/Experimental-results-and-data-formatting)
+- [Results formatting](https://github.com/JRowanJordan/CalvingMIP/wiki/Experimental-results-and-data-formatting)
 
-Required model output and formatting is discussed [here.](https://github.com/JRowanJordan/CalvingMIP/wiki/Experimental-results-and-data-formatting)
