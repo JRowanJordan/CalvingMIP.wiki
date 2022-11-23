@@ -2,8 +2,8 @@ The first round of CAlving MIP comprises three experiments.These experiments are
 
 - [Experiment 1](https://github.com/JRowanJordan/CalvingMIP/wiki/Experiment-1) 
 
-- [Experiment 1](https://github.com/JRowanJordan/CalvingMIP/wiki/Experiment-2) 
+- [Experiment 2](https://github.com/JRowanJordan/CalvingMIP/wiki/Experiment-2) 
 
-- [Experiment 1](https://github.com/JRowanJordan/CalvingMIP/wiki/Experiment-3) 
+- [Experiment 3](https://github.com/JRowanJordan/CalvingMIP/wiki/Experiment-3) 
 
 Required model output and formatting is discussed [here.](https://github.com/JRowanJordan/CalvingMIP/wiki/Experimental-results-and-data-formatting)
