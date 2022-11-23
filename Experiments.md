@@ -16,3 +16,11 @@ Further details on results formatting and model constants can be found below.
 
 - [Results formatting](https://github.com/JRowanJordan/CalvingMIP/wiki/Experimental-results-and-data-formatting)
 
+- [Experimental parameters](https://github.com/JRowanJordan/CalvingMIP/wiki/Experimental-parameters)
+
+
+
+
+
+
+
