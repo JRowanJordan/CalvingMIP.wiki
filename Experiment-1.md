@@ -1,6 +1,6 @@
-**Experiment 1** is designed to act as a validation excersice for the calving algorithim in participating models with simple, well definined geometry. Due to the simplified nature of this experiment it is possible to know in advance what the expected behaviour and position of the models calving front should be. An idea of models capabilities, as well as any inherent biases, can therefore be obtained by comparing modelled calving front position to the "known" solution.
+**Experiment 1** is designed to act as a validation excercise for the calving algorithim in participating models with simple, well definined geometry. Due to the simplified nature of this experiment it is possible to know in advance what the expected behaviour and position of the models calving front should be. An idea of models capabilities, as well as any inherent biases, can therefore be obtained by comparing modelled calving front position to the "known" solution.
 
-
+This experiment uses the circular domain described
 
 
 to test participating models ability to maintain a fixed calving front position with a steady-state ice-sheet using the Thule domain. The steady state achieved from this experiment will serve as the initial conditions for Calving Algorithim 2 and Calving Algorithim 4. The experiment can be summarised as;
