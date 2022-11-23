@@ -1,4 +1,9 @@
-**Calving Algorithim 1** is designed to test participating models ability to maintain a fixed calving front position with a steady-state ice-sheet using the Thule domain. The steady state achieved from this experiment will serve as the initial conditions for Calving Algorithim 2 and Calving Algorithim 4. The experiment can be summarised as;
+**Experiment 1** is designed to act as a validation excersice for the calving algorithim in participating models with simple, well definined geometry. Due to the simplified nature of this experiment it is possible to know in advance what the expected behaviour and position of the models calving front should be. An idea of models capabilities, as well as any inherent biases, can therefore be obtained by comparing modelled calving front position to the "known" solution.
+
+
+
+
+to test participating models ability to maintain a fixed calving front position with a steady-state ice-sheet using the Thule domain. The steady state achieved from this experiment will serve as the initial conditions for Calving Algorithim 2 and Calving Algorithim 4. The experiment can be summarised as;
 
 - Starting with the Thule bathymetry and no initial ice, apply a constant surface mass balance of 0.3 m/a and run to steady state.
 - Apply a calving front to the ice sheet such that it is a circle with radius R=375 km from the middle of the domain.
