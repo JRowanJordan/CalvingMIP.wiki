@@ -1,6 +1,6 @@
 CalvingMIP Experiment 1 uses a simple, circular domain intended to promote a circular ice sheet surrounded by a floating, circular ice shelf. The area of this domain is chosen to be of a similar aspect to the Thule domain used for the rest of the Calving MIP experiments. 
 
-A Matlab function for the bedrock bathymetry (B) for the Thule domain is given by;
+A Matlab function for the bedrock bathymetry (B) for the circular domain is given by;
 
     R=800e3;
     Bc=900; 
