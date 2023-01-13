@@ -1,14 +1,20 @@
 # Overview
 
-**Experiment 4** is intended to investigate the effect of an imposed rate of calving front retreat and advance with more complex, but still idealised, bedrock geometry. This experiment uses the steady state Thule Geometry optained from Experiment 4 for the initial conditions. The extent of calving front retreat is such that we would expect to see a corresponding change in grounding line position due to changes in ice shelf buttressing.  
+**Experiment 4** is intended to investigate the effect of an imposed rate of calving front retreat and advance with more complex, but still idealised, bedrock geometry. This experiment uses the steady state Thule Geometry optained from Experiment 4 for the initial conditions. The extent of calving front retreat is such that we would expect to see a corresponding change in grounding line position due to changes in ice shelf buttressing. Knowing if different models experience a difference in the rate or extent of grounding line retreat will be of importance for putting future CalvingMIP experiments in their proper context. We specifically do not allow grounding ice to calve in this domain, under no circumstances should grounded ice be calved. This will result in a more complex velocity field, with the choice of where exactly the velocity considered to be "at the calving front" is taken likely to have an impact on the exact pattern of calving front retreat. 
 
 For the first 500 years of the simulation the imposed rate of calving position change varies in a sinusoidal fashion, similar to Experiment 2. The retreat rate reaches a maximum of 750 m/a after 250 years before reducing to zero at 500 years. The rate of calving position change (Wv) at a given year (t) is given by;
 
 Wv = -750*sin(2 $\times$ $\pi$ $\times$ t/1000)
 
-with Wv positive for an advancing calving front, negative for a retreating.
+with Wv positive for an advancing calving front, negative for a retreating. The calving rate (Cr) required to achieve this value of Wv can be deterimed from the ice velocity at the calving front (Iv) such that
 
-For the second half of the experiment the ice front is alowed to freely advance, with no calving imposed. This is intended to sidestep any potential issues that may occur if the ice velocity were to be less than the rate of calving position advance if it followed a sinusoidal rate of advance like Experiment 2.
+Cr = Iv-Wv
+
+with the calving rate definied as positive in the direction towards the grounding line (Cr = +100 m/a would imply that 100 horizontal metres of ice are calved per year)
+
+For the second half of the experiment the ice front is alowed to freely advance, with no calving imposed. This is intended to sidestep any potential issues that may occur if the ice velocity were to be less than the rate of calving position advance if it followed a sinusoidal rate of advance like Experiment 2. We also do not allow the calving front to advance past its initial position to prevent any issues arising from ice advancing past the model domain boundary.
+
+# Example Results
 
 Example results for this experiment using the f.ETISh model are shown below.  
 
