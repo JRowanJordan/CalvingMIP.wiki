@@ -1,6 +1,8 @@
-**Experiment 4** is intended to investigate the response of ice shelf calving with complex underlying bedrock bathymetry. An imposed retreat in the calving front position will lead to a retreat in the grounding line position across the domain, before an advance in the calving front position reverses this trend.
+# Overview
 
-This experiment uses the Thule domain described [here](https://github.com/JRowanJordan/CalvingMIP/wiki/Thule-domain), with an initial state the same as the final steady state obtained from Experiment 3. For the first 500 years of the simulation the imposed rate of calving position change varies in a sinusoidal fashion, similar to experiment 2. The retreat rate reaches a maximum of 750 m/a after 250 years before reducing to zero at 500 years. The rate of calving position change (Wv) at a given year (t) is given by;
+**Experiment 4** is intended to investigate the effect of an imposed rate of calving front retreat and advance with more complex, but still idealised, bedrock geometry. This experiment uses the steady state Thule Geometry optained from Experiment 4 for the initial conditions. The extent of calving front retreat is such that we would expect to see a corresponding change in grounding line position due to changes in ice shelf buttressing.  
+
+For the first 500 years of the simulation the imposed rate of calving position change varies in a sinusoidal fashion, similar to Experiment 2. The retreat rate reaches a maximum of 750 m/a after 250 years before reducing to zero at 500 years. The rate of calving position change (Wv) at a given year (t) is given by;
 
 Wv = -750*sin(2 $\times$ $\pi$ $\times$ t/1000)
 
