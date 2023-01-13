@@ -16,7 +16,7 @@ CalvingMIP seeks to address this knowledge gap through three distinct phases of 
 
 Through out all CalvingMIP experiments we require participants to use the following assumptions and parameter values unless otherwise stated in individual experiment discriptions.
 
-- [Physical constants and assumptions](https://github.com/JRowanJordan/CalvingMIP/wiki/Experimental-parameters)
+- [Physical constants and assumptions](https://github.com/JRowanJordan/CalvingMIP/wiki/Physical-constants-and-assumptions)
 
 # Initial focus on continuous calving
 
