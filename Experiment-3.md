@@ -4,6 +4,15 @@
 
 Note that, in this particular experiment, we are not interested in the exact means by which this steady state condition is achieved but instead are concerned with the final steady state. For example, when using the Kori ice model to perform this experiment we first ran the model to a steady state with no imposed calving front position, allowing the model to evolve across the entire model domain. We then directly imposed a calving front in the required position, allowing the model to achieve a new steady state in line with the calving front position. Finaly, we switched to maintaining the calving front position via means of an applied calving rate rather than "hard coding" it to be in a specific location.
 
+# Required Results
+
+A snapshot of all model properties described in the [results section](https://github.com/JRowanJordan/CalvingMIP/wiki/Experimental-results-and-data-formatting) on the common results grid should be provided for the final, steady state Thule ice sheet. We also ask that participants provide a profile of ice thickness and velocities as well as the ice mask along six seperate lines for each of the ice shelves within the domain
+* Along the line between the two points (x=??,y=??) for Tsalal A
+* Along the line between the two points (x=??,y=??) for Tsalal B
+* Along the line between the two points (x=??,y=??) for Caprona A
+* Along the line between the two points (x=??,y=??) for Caprona B
+* Along the line between the two points (x=??,y=??) for Caprona C
+* Along the line between the two points (x=??,y=??) for Caprona D
 
 # Example Results
 
