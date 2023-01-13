@@ -1,4 +1,4 @@
-The first round of CAlving MIP comprises five experiments. These experiments are intended to act as a validation of the calving algorithim in participating models, compare the ice response to an imposed calving rate with varying bed bathymetry, and compare the effect of a given calving law between participating models. Further experiemnts that build upon the initial round are expected to follow in due course. 
+The first phase of CalvingMIP comprises five experiments. These experiments are intended to act as a capability check on numerical models ability to simulate ice shelf calving. By using simple, idealised domains and directly prescribing rates of ice shelf calving we can easily check model performance against the know, apriori result of moving the calving front by a fixed amount. The experiemnts also consider the effect that a reduced calving front has upon the wider cryospheric system by investigating the grounding line response to a changing calving front position. Finally, we compare how differentnumerical models respond to using the same, simplified calving law. The idealised experimental domains comprise a simple, symetrically circular domain as well as a more complex, synthetic, mathamatically defined ice sheet "Thule". 
 
 Detailed descriptions and example results for the five experiments can be found below, as well as discussions on the bedrock geometry used in both the circular domain and Thule synthetic ice sheet. 
 
@@ -20,7 +20,7 @@ Further details on results formatting and model constants can be found below.
 
 - [Results formatting](https://github.com/JRowanJordan/CalvingMIP/wiki/Experimental-results-and-data-formatting)
 
-- [Experimental parameters](https://github.com/JRowanJordan/CalvingMIP/wiki/Experimental-parameters)
+
 
 
 
