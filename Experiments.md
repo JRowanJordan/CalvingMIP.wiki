@@ -8,11 +8,15 @@ Current large-scale, long-term simulations of future ice sheet predictions have 
 
 # Experiments Overview
 
-CalvingMIP seeks to address this knowledge gap through three distinct phases of experiments. Phase one experiments are intended to act as a capability check on numerical models calving algorithms, phase two experiments are intended to a comparison between various calving laws and numerical models using a n idealised domain whilst phase three experiments will use real world cases to examine to perform future simulations of calving.
+CalvingMIP seeks to address this knowledge gap through three distinct phases of experiments. Phase one experiments are intended to act as a capability check on numerical models calving algorithms, phase two experiments are intended to a comparison between various calving laws and numerical models using an idealised domain whilst phase three experiments will use real world cases to examine to perform future simulations of calving.
 
 - [Experiments Phase 1](https://github.com/JRowanJordan/CalvingMIP/wiki/Experiments---Phase-1) 
 - [Experiments Phase 2](https://github.com/JRowanJordan/CalvingMIP/wiki/Experiments---Phase-2) 
 - [Experiments Phase 3](https://github.com/JRowanJordan/CalvingMIP/wiki/Experiments---Phase-3) 
+
+Through out all CalvingMIP experiments we require participants to use the following assumptions and parameter values unless otherwise stated in individual experiment discriptions.
+
+- [Physical constants and assumptions](https://github.com/JRowanJordan/CalvingMIP/wiki/Experimental-parameters)
 
 # Initial focus on continuous calving
 
