@@ -14,6 +14,18 @@ with the calving rate definied as positive in the direction towards the groundin
 
 For the second half of the experiment the ice front is alowed to freely advance, with no calving imposed. This is intended to sidestep any potential issues that may occur if the ice velocity were to be less than the rate of calving position advance if it followed a sinusoidal rate of advance like Experiment 2. We also do not allow the calving front to advance past its initial position to prevent any issues arising from ice advancing past the model domain boundary.
 
+
+
+# Required Results
+
+A snapshot of all model properties described in the [results section](https://github.com/JRowanJordan/CalvingMIP/wiki/Experimental-results-and-data-formatting) on the common results grid should be provided every 100 years of simulatione time, with the initial conditions at time 0 included. We also ask that participants provide a profile of ice thickness and velocities as well as the ice mask every year of simulation time (with initial conditions provided at time = 0) along four seperate lines
+* Along the line x=0
+* Along the line y=0
+* Along the line y=x
+* Along the line y=-x
+
+
+
 # Example Results
 
 Example results for this experiment using the f.ETISh model are shown below.  
