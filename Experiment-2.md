@@ -8,6 +8,22 @@ Wv = -300*sin(2 $\times$ $\pi$ $\times$ t/1000)
 
 with Wv positive for an advancing calving front, negative for a retreating.
 
+# Required Results
+
+Snapshots of all model properties described in the [results section](https://github.com/JRowanJordan/CalvingMIP/wiki/Experimental-results-and-data-formatting) on the common results grid should be provided every 100 years (including the initial conditions at time 0). We also ask that participants provide a profiles of ice thickness and velocities as well as the ice mask every year along two seperate seperate lines
+* Along the larger ice shelf
+* Along the smaller ice shelf
+
+
+
+
+
+
+
+
+
+
+
 
 
 # Example Results
