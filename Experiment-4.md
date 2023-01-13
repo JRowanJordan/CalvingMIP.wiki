@@ -19,12 +19,12 @@ For the second half of the experiment the ice front is alowed to freely advance,
 # Required Results
 
 A snapshot of all model properties described in the [results section](https://github.com/JRowanJordan/CalvingMIP/wiki/Experimental-results-and-data-formatting) on the common results grid should be provided every 100 years of simulatione time, with the initial conditions at time 0 included. We also ask that participants provide a profile of ice thickness and velocities as well as the ice mask every year of simulation time (with initial conditions provided at time = 0) along four seperate lines
-* Along the line x=0
-* Along the line y=0
-* Along the line y=x
-* Along the line y=-x
-
-
+* Along the line between the two points (x=??,y=??) for Tsalal A
+* Along the line between the two points (x=??,y=??) for Tsalal B
+* Along the line between the two points (x=??,y=??) for Caprona A
+* Along the line between the two points (x=??,y=??) for Caprona B
+* Along the line between the two points (x=??,y=??) for Caprona C
+* Along the line between the two points (x=??,y=??) for Caprona D
 
 # Example Results
 
