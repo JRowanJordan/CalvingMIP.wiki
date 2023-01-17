@@ -31,5 +31,13 @@ Example results for this experiment using the Kori model are shown below.
 
 ![Exp2](https://user-images.githubusercontent.com/101329941/212950341-3e3ef8d4-51d8-4a9a-b1f8-3e36cb08ceca.gif)
 
-<figcaption align = "center"><b>Fig.2 - Experiment 2 - Ice thickness, ice speed, and thickness profiles along the magenta and cyan line profiles. </b></figcaption>
+<figcaption align = "center"><b>Fig.1 - Experiment 2 - Ice thickness, ice speed, and thickness profiles along the magenta and cyan line profiles. </b></figcaption>
+
+![Exp2Series](https://user-images.githubusercontent.com/101329941/212958261-e8e8d526-491c-460f-ba74-932d5868beb3.gif)
+
+<figcaption align = "center"><b>Fig.2 - Experiment 2 - Ice thickness along the profile lines in the circular domain. </b></figcaption>
+
+
+
+
 
