@@ -7,12 +7,17 @@ Note that, in this particular experiment, we are not interested in the exact mea
 # Required Results
 
 A snapshot of all model properties described in the [results section](https://github.com/JRowanJordan/CalvingMIP/wiki/Experimental-results-and-data-formatting) on the common results grid should be provided for the final, steady state ice sheet. We also ask that participants provide a profile of ice thickness and velocities as well as the ice mask along four seperate lines
-* Along the line x=0
-* Along the line y=0
-* Along the line y=x
-* Along the line y=-x
+
+* Along the line y=0 (Profile 1)
+* Along the line y=-x (Profile 2)
+* Along the line x=0 (Profile 3)
+* Along the line y=x (Profile 4)
+
 
 # Example Results 
 
 Example results for this experiment using the f.ETISh model are shown below.  
-![Exp1](https://user-images.githubusercontent.com/101329941/203827891-9c5f90ce-c409-4bf8-ba94-24ef560ec267.png)
+
+![Exp1-IceThickness](https://user-images.githubusercontent.com/101329941/212918687-6008c430-3442-4770-823b-5581f7a9be45.png)
+
+![Exp1-Profiles](https://user-images.githubusercontent.com/101329941/212918780-9e7db291-7c91-4fc7-8c17-15385ba0d8da.png)
