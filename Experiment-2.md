@@ -17,19 +17,19 @@ This experiment has been deliberately chosen to test a number of aspects of impl
 
 # Required Results
 
-A snapshot of all model properties described in the [results section](https://github.com/JRowanJordan/CalvingMIP/wiki/Experimental-results-and-data-formatting) on the common results grid should be provided every 100 years of simulatione time, with the initial conditions at time 0 included. We also ask that participants provide a profile of ice thickness and velocities as well as the ice mask every year of simulation time (with initial conditions provided at time = 0) along four seperate lines
-* Along the line x=0
-* Along the line y=0
-* Along the line y=x
-* Along the line y=-x
+A snapshot of all model properties described in the [results section](https://github.com/JRowanJordan/CalvingMIP/wiki/Experimental-results-and-data-formatting) on the common results grid should be provided every 100 years of simulatione time, with the initial conditions at time 0 included. We also ask that participants provide a profile of ice thickness and velocities as well as the ice mask every year of simulation time (with initial conditions provided at time = 0) along four seperate line profiles.
+
+* Along the line y=0 (Profile 1)
+* Along the line y=-x (Profile 2)
+* Along the line x=0 (Profile 3)
+* Along the line y=x (Profile 4)
+
 
 # Example Results
 
-Example results for this experiment using the f.ETISh model are shown below.  
+Example results for this experiment using the Kori model are shown below.  
 
-![Exp1_AdobeExpress](https://user-images.githubusercontent.com/101329941/203810281-c967eb21-cfed-49a4-b311-af454140709c.gif)
+![Exp2](https://user-images.githubusercontent.com/101329941/212950341-3e3ef8d4-51d8-4a9a-b1f8-3e36cb08ceca.gif)
 
-<figcaption align = "center"><b>Fig.1 - Calving Algorithim 1 - Ice thickness, ice speed, and thickness profiles along the magenta and cyan line profiles. </b></figcaption>
-
-
+<figcaption align = "center"><b>Fig.2 - Experiment 2 - Ice thickness, ice speed, and thickness profiles along the magenta and cyan line profiles. </b></figcaption>
 
