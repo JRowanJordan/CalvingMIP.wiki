@@ -29,13 +29,15 @@ A snapshot of all model properties described in the [results section](https://gi
 
 Example results for this experiment using the Kori model are shown below.  
 
-![Exp2](https://user-images.githubusercontent.com/101329941/212950341-3e3ef8d4-51d8-4a9a-b1f8-3e36cb08ceca.gif)
+![Exp2](https://user-images.githubusercontent.com/101329941/213685740-da39d54f-f2f2-497e-8599-99b80b45292d.gif)
+<figcaption align = "center"><b>Fig.1 - Experiment 2 - Ice thickness and velocities </b></figcaption>
 
-<figcaption align = "center"><b>Fig.1 - Experiment 2 - Ice thickness, ice speed, and thickness profiles along the magenta and cyan line profiles. </b></figcaption>
-
-![Exp2Series](https://user-images.githubusercontent.com/101329941/212958261-e8e8d526-491c-460f-ba74-932d5868beb3.gif)
-
+![Exp2Series](https://user-images.githubusercontent.com/101329941/213685966-0c9c0603-02a4-4aa0-a812-8352550c21fa.gif)
 <figcaption align = "center"><b>Fig.2 - Experiment 2 - Ice thickness along the profile lines in the circular domain. </b></figcaption>
+
+![Exp2SeriesZoom](https://user-images.githubusercontent.com/101329941/213686006-07541eb3-276a-405a-bc6c-8ef6e506c63c.gif)
+<figcaption align = "center"><b>Fig.2 - Experiment 2 - Ice thickness along the half-profile lines in the circular domain. </b></figcaption>
+
 
 
 
