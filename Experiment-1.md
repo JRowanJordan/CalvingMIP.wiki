@@ -18,7 +18,7 @@ A snapshot of all model properties described in the [results section](https://gi
 
 Example results for this experiment using the Kori model are shown below.  
 
-![Exp1-IceThickness](https://user-images.githubusercontent.com/101329941/212918687-6008c430-3442-4770-823b-5581f7a9be45.png)
+![Exp1-Profiles](https://user-images.githubusercontent.com/101329941/213685008-34c49ae6-e364-42eb-84b8-85599db6f70f.png)
 <figcaption align = "center"><b>Fig.1 - Steady state solution to Experiment 1. Imposed calving front position is shown in red, grounding line in white and velocity vectors in black </b></figcaption>
 
 ![Exp1-Profiles](https://user-images.githubusercontent.com/101329941/212918780-9e7db291-7c91-4fc7-8c17-15385ba0d8da.png)
