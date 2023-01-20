@@ -21,8 +21,7 @@ Example results for this experiment using the Kori model are shown below.
 ![Exp1-Profiles](https://user-images.githubusercontent.com/101329941/213685008-34c49ae6-e364-42eb-84b8-85599db6f70f.png)
 <figcaption align = "center"><b>Fig.1 - Steady state solution to Experiment 1. Imposed calving front position is shown in red, grounding line in white and velocity vectors in black </b></figcaption>
 
-![Exp1-Profiles](https://user-images.githubusercontent.com/101329941/212918780-9e7db291-7c91-4fc7-8c17-15385ba0d8da.png)
-
+![Exp1-Profiles](https://user-images.githubusercontent.com/101329941/213685416-6cc4f62d-1a5a-4a01-a540-0881e53e79a6.png)
 <figcaption align = "center"><b>Fig.2 - Ice thickness along the four profiles from the steady state solution to Experiment 1 </b></figcaption>
 
 ![Exp1-Profiles_Zoom](https://user-images.githubusercontent.com/101329941/213684878-e04376af-b88c-49e4-b5ea-f39e7d347e8e.png)
