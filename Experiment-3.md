@@ -6,15 +6,21 @@ Note that, in this particular experiment, we are not interested in the exact mea
 
 # Required Results
 
-A snapshot of all model properties described in the [results section](https://github.com/JRowanJordan/CalvingMIP/wiki/Experimental-results-and-data-formatting) on the common results grid should be provided for the final, steady state Thule ice sheet. We also ask that participants provide a profile of ice thickness and velocities as well as the ice mask along six seperate lines for each of the ice shelves within the domain
-* Along the line between the two points (x=??,y=??) for Tsalal A
-* Along the line between the two points (x=??,y=??) for Tsalal B
-* Along the line between the two points (x=??,y=??) for Caprona A
-* Along the line between the two points (x=??,y=??) for Caprona B
-* Along the line between the two points (x=??,y=??) for Caprona C
-* Along the line between the two points (x=??,y=??) for Caprona D
+A snapshot of all model properties described in the [results section](https://github.com/JRowanJordan/CalvingMIP/wiki/Experimental-results-and-data-formatting) on the common results grid should be provided for the final, steady state Thule ice sheet. We also ask that participants provide a profile of ice thickness and velocities as well as the ice mask along the eight experimental profiles described in the Thule domain setup, namely;
+
+* "Caprona A profile" for the Caprona A ice shelf between (-390 km, 0 km) and (-590 km,  450 km) 
+* "Caprona B profile" for the Caprona B ice shelf between ( 390 km, 0 km) and ( 590 km,  450 km) 
+* "Caprona C profile" for the Caprona C ice shelf between (-390 km, 0 km) and (-590 km, -450 km) 
+* "Caprona D profile" for the Caprona D ice shelf between ( 390 km, 0 km) and ( 590 km, -450 km) 
+
+* "Halbrane A profile" for the Halbrane A ice stream and North Tsalal ice shelf between (-150 km, 0 km) and (-150 km,  740 km) 
+* "Halbrane B profile" for the Halbrane B ice stream and North Tsalal ice shelf between ( 150 km, 0 km) and ( 150 km,  740 km) 
+* "Halbrane C profile" for the Halbrane C ice stream and South Tsalal ice shelf between (-150 km, 0 km) and (-150 km, -740 km) 
+* "Halbrane D profile" for the Halbrane D ice stream and South Tsalal ice shelf between ( 150 km, 0 km) and ( 150 km, -740 km) 
 
 # Example Results
 
-Example results for this experiment using the f.ETISh model are shown below.  
-![ThuleSpin](https://user-images.githubusercontent.com/101329941/203828612-37608290-53dd-4f19-add8-84b5bdf22c62.png)
+Example results for this experiment using the Kori model are shown below.  
+![Exp3Snapshot](https://user-images.githubusercontent.com/101329941/213682741-2ecdb6af-c5a4-493a-b363-cf952e0ff6ba.png)
+
+![ThuleProfiles](https://user-images.githubusercontent.com/101329941/213682708-88bc3f40-9879-4322-bee2-85a7a1c4e7ea.png)
