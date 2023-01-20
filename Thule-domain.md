@@ -34,13 +34,12 @@ We also define eight different profiles for use in experiments, namely;
 * "Caprona C profile" for the Caprona C ice shelf between (-390 km, 0 km) and (-590 km, -450 km) 
 * "Caprona D profile" for the Caprona D ice shelf between ( 390 km, 0 km) and ( 590 km, -450 km) 
 
-* "Halbrane A profile" for the Halbrane A ice stream and North Tsalal ice shelf between (-140 km, 0 km) and (-270 km,  700 km) 
-* "Halbrane B profile" for the Halbrane B ice stream and North Tsalal ice shelf between (-140 km, 0 km) and ( 270 km,  700 km) 
-* "Halbrane C profile" for the Halbrane C ice stream and North Tsalal ice shelf between (-140 km, 0 km) and (-270 km, -700 km) 
-* "Halbrane D profile" for the Halbrane D ice stream and North Tsalal ice shelf between (-140 km, 0 km) and ( 270 km, -700 km) 
+* "Halbrane A profile" for the Halbrane A ice stream and North Tsalal ice shelf between (-150 km, 0 km) and (-150 km,  740 km) 
+* "Halbrane B profile" for the Halbrane B ice stream and North Tsalal ice shelf between ( 150 km, 0 km) and ( 150 km,  740 km) 
+* "Halbrane C profile" for the Halbrane C ice stream and South Tsalal ice shelf between (-150 km, 0 km) and (-150 km, -740 km) 
+* "Halbrane D profile" for the Halbrane D ice stream and South Tsalal ice shelf between ( 150 km, 0 km) and ( 150 km, -740 km) 
 
-
-![ThuleSchematic](https://user-images.githubusercontent.com/101329941/213159428-7705b6fb-aa16-492a-8ff3-6c883c40427c.png)
+![ThuleSchematic](https://user-images.githubusercontent.com/101329941/213679599-6db6a3b1-2854-46bc-99d1-f35da8d71663.png)
 
 <figcaption align = "center"><b>Fig.3 - Schematic representation of the Thule Ice Sheet. The zero elevation of bedrock bathymetry is showin in blue, an imposed calving front position from Experiment 3 in red with experimental profiles shown in black. Geographical features have also been labelled. </b></figcaption>
 
