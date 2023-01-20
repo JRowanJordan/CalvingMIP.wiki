@@ -23,4 +23,8 @@ A snapshot of all model properties described in the [results section](https://gi
 Example results for this experiment using the Kori model are shown below.  
 ![Exp3Snapshot](https://user-images.githubusercontent.com/101329941/213682741-2ecdb6af-c5a4-493a-b363-cf952e0ff6ba.png)
 
+<figcaption align = "center"><b>Fig.1 - Ice thickness and velocities from the steady state solution to Experiment 3 </b></figcaption>
+
 ![ThuleProfiles](https://user-images.githubusercontent.com/101329941/213682708-88bc3f40-9879-4322-bee2-85a7a1c4e7ea.png)
+
+<figcaption align = "center"><b>Fig.2 - Ice thickness along the eight profiles from the steady state solution to Experiment 3 </b></figcaption>
