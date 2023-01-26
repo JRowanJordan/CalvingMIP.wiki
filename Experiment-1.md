@@ -8,10 +8,10 @@ Note that, in this particular experiment, we are not interested in the exact mea
 
 A snapshot of all model properties described in the [results section](https://github.com/JRowanJordan/CalvingMIP/wiki/Experimental-results-and-data-formatting) on the common results grid should be provided for the final, steady state ice sheet. We also ask that participants provide a profile of ice thickness and velocities as well as the ice mask along four seperate lines
 
-* Along the line y=0 (Profile 1)
-* Along the line y=-x (Profile 2)
-* Along the line x=0 (Profile 3)
-* Along the line y=x (Profile 4)
+* Along the line x=0 (Profile A)
+* Along the line y=-x (Profile B)
+* Along the line y=0 (Profile C)
+* Along the line y=x (Profile D)
 
 
 # Example Results 
