@@ -16,11 +16,11 @@ A Matlab function for the bedrock bathymetry (B) for the circular domain is give
     B=Bc-(Bc-Bl)*(r-rc).^2./(R-rc).^2;
     end
 
-This leads to a total domain size of approximately 1600 km by 1600 km. We deliberately do not make any prescriptions in regard to model resolution, beyond the fact that results should converge with model resolution, and leave this decision ultimately up to individual participants. As the bathymetry is mathematically defined as a continuous function it should be useable for a variety of model frameworks.
+This leads to a total domain size of approximately 1600 km by 1600 km. We deliberately do not make any prescriptions in regard to model resolution used throughot experiments, beyond the fact that results should converge with model resolution, and leave this decision ultimately up to individual participants. As the bathymetry is mathematically defined as a continuous function it should be useable for a variety of model frameworks.
 
 # Reference grid
 
-All experimental results using this domain should
+To aid in the comparison process all model results should be interpolated onto a common results grid, regardles of the actual grid/mesh resolution used to perform the experiments. The results grid is a regular grid of resolution 10km in both the x and y direction, with a point located at the domain center of (0,0) and x and y boundaries of -800 km to 800 km, leading to the grid dimensions being 161 by 161 data points.
 
 ![ConeSurf](https://user-images.githubusercontent.com/101329941/203571735-f7fcd3bc-10ee-4ce6-b9ce-9c8f1dc1f351.png)
 
