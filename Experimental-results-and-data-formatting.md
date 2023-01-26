@@ -1,4 +1,4 @@
-When performing CalvingMIP experiemnts we ask all participants, where possible, to provide the following model output. We also ask that participants use the common Results Grid, where neccasary interpolating their results if their model grid differs. Similarly, we ask for results every 10 years of simulation time (to aid in reducing results file size) regardless of the time step used in each individual model. The list of required model output is as follows
+When performing CalvingMIP experiemnts we ask all participants, where possible, to provide the following model output. 
 
 * Time (Units of years)
 * X coordinate (units of m)
