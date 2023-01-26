@@ -28,4 +28,4 @@ To aid in the comparison process all model results should be interpolated onto a
 
 ![ConeFlat](https://user-images.githubusercontent.com/101329941/203571910-e7925b79-336e-4411-9aaa-9ffcb8e18957.png)
 
-<figcaption align = "center"><b>Fig.2 -Circular domain bathymetry  </b></figcaption>
+<figcaption align = "center"><b>Fig.2 -Circular domainexperimental profiles.  </b></figcaption>
