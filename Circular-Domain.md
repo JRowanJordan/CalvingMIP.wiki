@@ -22,6 +22,15 @@ This leads to a total domain size of approximately 1600 km by 1600 km. We delibe
 
 To aid in the comparison process all model results should be interpolated onto a common results grid, regardles of the actual grid/mesh resolution used to perform the experiments. The results grid is a regular grid of resolution 10km in both the x and y direction, with a point located at the domain center of (0,0) and x and y boundaries of -800 km to 800 km, leading to the grid dimensions being 161 by 161 data points.
 
+# Experiment profiles
+
+We request results along four line profiles (refered to as Profile A-D) as part of the experimental results. These profiles are defined as lines that all go through the centre of the domain located at (0,0) and are;
+
+* Profile A (along the line x=0) 
+* Profile B (along the line y=-x)
+* Profile C (along the line y=0)
+* Profile D (along the line y=x)
+
 ![ConeSurf](https://user-images.githubusercontent.com/101329941/203571735-f7fcd3bc-10ee-4ce6-b9ce-9c8f1dc1f351.png)
 <figcaption align = "center"><b>Fig.1 -Circular domain bathymetry  </b></figcaption>
 
