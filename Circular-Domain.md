@@ -23,9 +23,7 @@ This leads to a total domain size of approximately 1600 km by 1600 km. We delibe
 To aid in the comparison process all model results should be interpolated onto a common results grid, regardles of the actual grid/mesh resolution used to perform the experiments. The results grid is a regular grid of resolution 10km in both the x and y direction, with a point located at the domain center of (0,0) and x and y boundaries of -800 km to 800 km, leading to the grid dimensions being 161 by 161 data points.
 
 ![ConeSurf](https://user-images.githubusercontent.com/101329941/203571735-f7fcd3bc-10ee-4ce6-b9ce-9c8f1dc1f351.png)
-
 <figcaption align = "center"><b>Fig.1 -Circular domain bathymetry  </b></figcaption>
 
-![ConeFlat](https://user-images.githubusercontent.com/101329941/203571910-e7925b79-336e-4411-9aaa-9ffcb8e18957.png)
-
-<figcaption align = "center"><b>Fig.2 -Circular domainexperimental profiles.  </b></figcaption>
+![Circular_Domain](https://user-images.githubusercontent.com/101329941/214869272-87761e6a-b0ff-4a4a-b8a8-5cd84468895d.png)
+<figcaption align = "center"><b>Fig.2 -Circular domain experimental profiles as well as initial imposed calving front position.  </b></figcaption>
