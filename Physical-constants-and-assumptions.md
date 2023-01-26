@@ -26,7 +26,7 @@ Experimental variables to be used throughout CalvingMIP experiments are shown be
 | _a<sub>b</sub>_ = 0      | Basal mass balance       | m s<sup>-1</sup>     |
 | $\rho$<sub>i</sub> = 917  | Ice density        | kg m <sup>-3</sup>     |
 | $\rho$<sub>o</sub> = 1028    | Sea water density       | kg m <sup>-3</sup>       |
-| _A_ = 2.9377 $\times$ 10 <sup>-2</sup>  | Ice rate factor        | kPa <sup>-3</sup> a<sup>-1</sup>    |
+| _A_ = 2.9377 $\times$ 10 <sup>-9</sup>  | Ice rate factor        | kPa <sup>-3</sup> a<sup>-1</sup>    |
 | _n_ = 3     | Flow law stress exponent       |       |
 | _C_ = 0.001   | Basal slipperiness        | m a <sup>-1</sup> kPa<sup>-3</sup>       |
 | _m_ = 3     | Sliding law stress exponent       |      |
