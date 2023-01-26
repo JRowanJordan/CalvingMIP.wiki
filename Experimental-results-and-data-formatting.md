@@ -1,16 +1,12 @@
-When performing CalvingMIP experiemnts we ask all participants, where possible, to provide the following model output. 
+When performing CalvingMIP experiemnts we ask all participants, where possible, to provide the following model output. All results should be interpolated onto the reference grid for each experimental domain, described in more detail in their own sections.
 
 * Time (Units of years)
-* X coordinate (units of m)
-* Y coordinate (units of m)
-* VAF (Ice above floatation, units of Gt)
-* Flux (Total ice flux over the grounding line for the entire model domain, units of Gt/yr)
 * VX (Ice velocity in X direction, units of m/yr)
 * VY (Ice velocity in Y direction, units of m/yr)
 * H (Ice thickness, units of m)
-* IceMask (Prescence of ice in the domain, 1 for ice and 0 for no ice)
+* IceMask (Prescence of ice in the domain, 1 for grounded ice, 2 for floating ice and 3 for no ice/open ocean)
 
-We ask that all results are provided as NetCDF. Examples for correctly formatted results files using fETISH are available:
+We ask that all results are provided as NetCDF files. To aid in the comparison of results, we request that participants use EXACTLY the same variable names for the various fields. Examples for correctly formatted results files using Kori are available from the PROTECT dt storage servers [here.](https://data-protect-slr.univ-grenoble-alpes.fr/organization/calvingmip)
 
 
 
