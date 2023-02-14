@@ -22,8 +22,8 @@ Experimental variables to be used throughout CalvingMIP experiments are shown be
 | Variable     | Description | Units |
 | ----------- | ----------- |----------- |
 | _g = 9.81_     | gravitational acceleration      | m s<sup>-2</sup>      |
-| _a<sub>s</sub>_ =0.3   | Surface mass balance       | m s<sup>-1</sup>       |
-| _a<sub>b</sub>_ = 0      | Basal mass balance       | m s<sup>-1</sup>     |
+| _a<sub>s</sub>_ =0.3   | Surface mass balance       | m a<sup>-1</sup>       |
+| _a<sub>b</sub>_ = 0      | Basal mass balance       | m a<sup>-1</sup>     |
 | $\rho$<sub>i</sub> = 917  | Ice density        | kg m <sup>-3</sup>     |
 | $\rho$<sub>o</sub> = 1028    | Sea water density       | kg m <sup>-3</sup>       |
 | _A_ = 2.9377 $\times$ 10 <sup>-9</sup>  | Ice rate factor        | kPa <sup>-3</sup> a<sup>-1</sup>    |
