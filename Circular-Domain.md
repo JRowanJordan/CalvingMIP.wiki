@@ -31,6 +31,10 @@ We request results along four line profiles (refered to as Profile A-D) as part 
 * Profile C (along the line y=0)
 * Profile D (along the line y=x)
 
+We request results roughly every 10 km along these profiles, with the exact location of points given as a csv file here.
+[Circle_Profiles.csv](https://github.com/JRowanJordan/CalvingMIP/files/10742032/Circle_Profiles.csv)
+
+
 ![ConeSurf](https://user-images.githubusercontent.com/101329941/203571735-f7fcd3bc-10ee-4ce6-b9ce-9c8f1dc1f351.png)
 <figcaption align = "center"><b>Fig.1 -Circular domain bathymetry  </b></figcaption>
 
