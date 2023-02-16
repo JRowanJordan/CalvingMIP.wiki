@@ -32,8 +32,8 @@
 | H  | Ice thickness | m      | 161 by 161 by 1  |
 | Mask  | Ice mask  |  1 for grounded, 2 for floating, 3 for open ocean     | 161 by 161 by 1  |
 |  |  |    |  |
-| VXA  | X velocity along profile A | m a<sup>-1</sup>      | 161 by 161  |
-| VYA  | Y velocity along profile A | m a<sup>-1</sup>      | 161 by 161  |
+| Profile_A_H  | X velocity along profile A | m a<sup>-1</sup>      | 161 by 161  |
+| Profile_A_S  | Y velocity along profile A | m a<sup>-1</sup>      | 161 by 161  |
 | HA  | Ice thickness along profile A | m      | 161 by 161 by 1  |
 | MaskA  | Ice mask along profile A |  1 for grounded, 2 for floating, 3 for open ocean     | 161 by 161 by 1  |
 
