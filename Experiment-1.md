@@ -6,16 +6,20 @@ Note that, in this particular experiment, we are not interested in the exact mea
 
 # Required Results
 
-A snapshot of ice thickness, velocities and mask on the common results grid should be provided for the final, steady state ice sheet. We also ask that participants provide a profile of results along the four experimental profiles going through the domain center located at (0,0).
+A snapshot of ice thickness, velocities and mask on the common results grid should be provided for the final, steady state ice sheet. The common results grid is a regular, uniform grid of 800 km by 800 km with a resolution of 10 km centered on the middle of the domain (0,0). This gives dimensions of 161 by 161, with X and Y values ranging from -800 km to 800 km. We also ask that participants provide a profile of results approximately every 10 km along the four experimental profiles going through the domain center located at (0,0).
 
 * Along the line x=0 (Profile A)
+[Circle_Profiles.csv](https://github.com/JRowanJordan/CalvingMIP/files/10765670/Circle_Profiles.csv)
+
 * Along the line y=-x (Profile B)
 * Along the line y=0 (Profile C)
 * Along the line y=x (Profile D)
 
+If possible, we request that participants use this list of profile point coordinates [Circle_Profiles.csv](https://github.com/JRowanJordan/CalvingMIP/files/10765670/Circle_Profiles.csv).
 
+Ice thickness should be given in units of meters, whilst velocity should be seperated into an X and Y component alligend with the results grid in units of m/a. All results should be interpolated onto the results grid in a linear fashion. Ice mask should be equal to 1 for grounded ice, 2 for floating ice, and 3 for open ocean with no ice. Results should be interpolated onto the results grid using a nearest neighbour method, such that its values are whole integers. Values of ice velocity and thickness that are in the open ocean should be set to NaN values, regardless of whether individual models utilising some manner of minimum ice thickness to represent open ocean or similar.
 
-Results should be submitted as a NETcdf file, with naming convention of "CalvingMIP_Exp1_MODELNAME_INSTITUTION NAME.nc". Ice thickness and velocities that fall beyond the calving front (in the open ocean, ice mask=3) should be assigned values of NaN. A list of the required data fields is below. To aid analysis of results, please make sure that **variable names are an exact match.** A matlab script that correctly formats results into this format is available in the code section.
+Results should be submitted as a NETcdf file, with naming convention of "CalvingMIP_EXPNUMBER_MODELNAME_INSTITUTION NAME.nc". For example, the results for Experiment 1 made using the Kori model by the group from Université libre de Bruxelles would be named "CalvingMIP_EXP1_Kori_ULB.nc".  A list of the required data fields is below. To aid analysis of results, please make sure that variable names are an exact match **A matlab script that correctly formats results into this format is available in the code section.** An example of correctly formatted results are available from the PROTECT data servers, access available upon request.
 
 | NetCDF Variable name    | Description | Units | Dimensions |
 | ----------- | ----------- |----------- | ----------- |
