@@ -19,39 +19,41 @@ Ice thickness should be given in units of meters, whilst velocity should be sepe
 
 Results should be submitted as a NETcdf file, with naming convention of "CalvingMIP_EXPNUMBER_MODELNAME_INSTITUTION NAME.nc". For example, the results for Experiment 1 made using the Kori model by the group from Université libre de Bruxelles would be named "CalvingMIP_EXP1_Kori_ULB.nc".  A list of the required data fields is below. To aid analysis of results, please make sure that variable names are an exact match **A matlab script that correctly formats results into this format is available in the code section.** An example of correctly formatted results are available from the PROTECT data servers, access available upon request.
 
-| NetCDF Variable name    | Description | Units | Dimensions |
-| ----------- | ----------- |----------- | ----------- |
-| Time | Simulation time  |  a      | 1  |
-| X  | X coordinates of results grid  | m      | 161  |
-| Y  | X coordinates of results grid  | m      | 161  |
-| VX  | X velocity  | m a<sup>-1</sup>      | 161 by 161  |
-| VY  | Y velocity  | m a<sup>-1</sup>      | 161 by 161  |
-| H  | Ice thickness | m      | 161 by 161  |
-| Mask  | Ice mask  |  1 for grounded, 2 for floating, 3 for open ocean     | 161 by 161  |
+| NetCDF Variable name    | Description | Units | 
+| ----------- | ----------- |----------- |
+| Time1 | Simulation time of yearly profiles  |  a      | 
+| Time100 | Simulation time of 100 yearly snapshots  |  a      | 
+| X  | X coordinates of results grid  | m      | 
+| Y  | X coordinates of results grid  | m      | 
+| VX  | X velocity  | m a<sup>-1</sup>      | 
+| VY  | Y velocity  | m a<sup>-1</sup>      | 
+| H  | Ice thickness | m      | 
+| Mask  | Ice mask  |  1 for grounded, 2 for floating, 3 for open ocean     | 
 |  |  |    |  |
-| Profile_A_H  |  Profile A ice thickness| m      | 161 by 161  |
-| Profile_A_S  | Distance from start of profile A | m      | 161 by 161  |
-| Profile_A_VX | Profile A X velocity | m  a<sup>-1</sup>     | 161 by 161  |
-| Profile_A_VX | Profile A Y velocity | m  a<sup>-1</sup>     | 161 by 161  |
-| Profile_A_Mask | Profile A ice Mask |  1 for grounded, 2 for floating, 3 for open ocean     | 161 by 161 |
+| Profile_A_H  |  Profile A ice thickness| m      | 
+| Profile_A_S  | Distance from start of profile A | m      | 
+| Profile_A_VX | Profile A X velocity | m  a<sup>-1</sup>     | 
+| Profile_A_VX | Profile A Y velocity | m  a<sup>-1</sup>     |
+| Profile_A_Mask | Profile A ice Mask |  1 for grounded, 2 for floating, 3 for open ocean     | 
 |  |  |    |  |
-| Profile_B_H  |  Profile B ice thickness| m      | 161 by 161  |
-| Profile_B_S  | Distance from start of profile B | m      | 161 by 161  |
-| Profile_B_VX | Profile B X velocity | m  a<sup>-1</sup>     | 161 by 161  |
-| Profile_B_VX | Profile B Y velocity | m  a<sup>-1</sup>     | 161 by 161  |
-| Profile_B_Mask | Profile B ice Mask |  1 for grounded, 2 for floating, 3 for open ocean     | 161 by 161 |
+| Profile_B_H  |  Profile B ice thickness| m      | 
+| Profile_B_S  | Distance from start of profile B | m      | 
+| Profile_B_VX | Profile B X velocity | m  a<sup>-1</sup>     | 
+| Profile_B_VX | Profile B Y velocity | m  a<sup>-1</sup>     | 
+| Profile_B_Mask | Profile B ice Mask |  1 for grounded, 2 for floating, 3 for open ocean     | 
 |  |  |    |  |
-| Profile_C_H  |  Profile C ice thickness| m      | 161 by 161  |
-| Profile_C_S  | Distance from start of profile C | m      | 161 by 161  |
-| Profile_C_VX | Profile C X velocity | m  a<sup>-1</sup>     | 161 by 161  |
-| Profile_C_VX | Profile C Y velocity | m  a<sup>-1</sup>     | 161 by 161  |
-| Profile_C_Mask | Profile C ice Mask |  1 for grounded, 2 for floating, 3 for open ocean     | 161 by 161 |
+| Profile_C_H  |  Profile C ice thickness| m      | 
+| Profile_C_S  | Distance from start of profile C | m      |
+| Profile_C_VX | Profile C X velocity | m  a<sup>-1</sup>     | 
+| Profile_C_VX | Profile C Y velocity | m  a<sup>-1</sup>     | 
+| Profile_C_Mask | Profile C ice Mask |  1 for grounded, 2 for floating, 3 for open ocean     |
 |  |  |    |  |
-| Profile_D_H  |  Profile D ice thickness| m      | 161 by 161  |
-| Profile_D_S  | Distance from start of profile D | m      | 161 by 161  |
-| Profile_D_VX | Profile D X velocity | m  a<sup>-1</sup>     | 161 by 161  |
-| Profile_D_VX | Profile D Y velocity | m  a<sup>-1</sup>     | 161 by 161  |
-| Profile_D_Mask | Profile D ice Mask |  1 for grounded, 2 for floating, 3 for open ocean     | 161 by 161 |
+| Profile_D_H  |  Profile D ice thickness| m      | 
+| Profile_D_S  | Distance from start of profile D | m      | 
+| Profile_D_VX | Profile D X velocity | m  a<sup>-1</sup>     | 
+| Profile_D_VX | Profile D Y velocity | m  a<sup>-1</sup>     |
+| Profile_D_Mask | Profile D ice Mask |  1 for grounded, 2 for floating, 3 for open ocean     |
+
 
 # Example Results 
 
