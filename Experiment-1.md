@@ -9,8 +9,6 @@ Note that, in this particular experiment, we are not interested in the exact mea
 A snapshot of ice thickness, velocities and mask on the common results grid should be provided for the final, steady state ice sheet. The common results grid is a regular, uniform grid of 800 km by 800 km with a resolution of 10 km centered on the middle of the domain (0,0). This gives dimensions of 161 by 161, with X and Y values ranging from -800 km to 800 km. We also ask that participants provide a profile of results approximately every 10 km along the four experimental profiles going through the domain center located at (0,0).
 
 * Along the line x=0 (Profile A)
-[Circle_Profiles.csv](https://github.com/JRowanJordan/CalvingMIP/files/10765670/Circle_Profiles.csv)
-
 * Along the line y=-x (Profile B)
 * Along the line y=0 (Profile C)
 * Along the line y=x (Profile D)
@@ -28,7 +26,7 @@ Results should be submitted as a NETcdf file, with naming convention of "Calving
 | Y  | X coordinates of results grid  | m      | 161  |
 | VX  | X velocity  | m a<sup>-1</sup>      | 161 by 161  |
 | VY  | Y velocity  | m a<sup>-1</sup>      | 161 by 161  |
-| H  | Ice thickness | m      | 161 by 161 by 1  |
+| H  | Ice thickness | m      | 161 by 161  |
 | Mask  | Ice mask  |  1 for grounded, 2 for floating, 3 for open ocean     | 161 by 161  |
 |  |  |    |  |
 | Profile_A_H  |  Profile A ice thickness| m      | 161 by 161  |
