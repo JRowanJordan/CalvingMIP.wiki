@@ -26,75 +26,63 @@ Ice thickness should be given in units of meters, whilst velocity should be sepe
 
 Results should be submitted as a NETcdf file, with naming convention of "CalvingMIP_EXPNUMBER_MODELNAME_INSTITUTION NAME.nc". For example, the results for Experiment 3 made using the Kori model by the group from Université libre de Bruxelles would be named "CalvingMIP_EXP3_Kori_ULB.nc".  A list of the required data fields is below. To aid analysis of results, please make sure that variable names are an exact match **A matlab script that correctly formats results into this format is available in the code section.** An example of correctly formatted results are available from the PROTECT data servers, access available upon request.
 
-| NetCDF Variable name    | Description | Units | Dimensions |
-| ----------- | ----------- |----------- | ----------- |
-| Time | Simulation time  |  a      | 1  |
-| X  | X coordinates of results grid  | m      | 161  |
-| Y  | X coordinates of results grid  | m      | 161  |
-| VX  | X velocity  | m a<sup>-1</sup>      | 161 by 161  |
-| VY  | Y velocity  | m a<sup>-1</sup>      | 161 by 161  |
-| H  | Ice thickness | m      | 161 by 161  |
-| Mask  | Ice mask  |  1 for grounded, 2 for floating, 3 for open ocean     | 161 by 161  |
+| NetCDF Variable name    | Description | Units | 
+| ----------- | ----------- |----------- | 
+| Time | Simulation time (0 for steady state case)  |  a      | 
+| X  | X coordinates of results grid  | m      | 
+| Y  | X coordinates of results grid  | m      | 
+| VX  | X velocity  | m a<sup>-1</sup>      | 
+| VY  | Y velocity  | m a<sup>-1</sup>      | 
+| H  | Ice thickness | m      |
+| Mask  | Ice mask  |  1 for grounded, 2 for floating, 3 for open ocean     |
 |  |  |    |  |
-| Caprona_A_H  |  Caprona A ice thickness| m      | 161 by 161  |
-| Caprona_A_S  | Distance from start of Caprona profile A | m      | 161 by 161  |
-| Caprona_A_VX | Caprona A X velocity | m  a<sup>-1</sup>     | 161 by 161  |
-| Caprona_A_VX | Caprona A Y velocity | m  a<sup>-1</sup>     | 161 by 161  |
-| Caprona_A_Mask | Caprona A ice Mask |  1 for grounded, 2 for floating, 3 for open ocean     | 161 by 161 |
+| Caprona_A_H  |  Caprona A ice thickness| m      | 
+| Caprona_A_S  | Distance from start of Caprona profile A | m      | 
+| Caprona_A_VX | Caprona A X velocity | m  a<sup>-1</sup>     | 
+| Caprona_A_VX | Caprona A Y velocity | m  a<sup>-1</sup>     | 
+| Caprona_A_Mask | Caprona A ice Mask |  1 for grounded, 2 for floating, 3 for open ocean     | 
 |  |  |    |  |
-| Caprona_B_H  |  Caprona B ice thickness| m      | 161 by 161  |
-| Caprona_B_S  | Distance from start of Caprona profile B | m      | 161 by 161  |
-| Caprona_B_VX | Caprona B X velocity | m  a<sup>-1</sup>     | 161 by 161  |
-| Caprona_B_VX | Caprona B Y velocity | m  a<sup>-1</sup>     | 161 by 161  |
-| Caprona_B_Mask | Caprona B ice Mask |  1 for grounded, 2 for floating, 3 for open ocean     | 161 by 161 |
+| Caprona_B_H  |  Caprona B ice thickness| m      | 
+| Caprona_B_S  | Distance from start of Caprona profile B | m      | 
+| Caprona_B_VX | Caprona B X velocity | m  a<sup>-1</sup>     |  
+| Caprona_B_VX | Caprona B Y velocity | m  a<sup>-1</sup>     | 
+| Caprona_B_Mask | Caprona B ice Mask |  1 for grounded, 2 for floating, 3 for open ocean     | 
 |  |  |    |  |
-| Caprona_C_H  |  Caprona C ice thickness| m      | 161 by 161  |
-| Caprona_C_S  | Distance from start of Caprona profile C | m      | 161 by 161  |
-| Caprona_C_VX | Caprona C X velocity | m  a<sup>-1</sup>     | 161 by 161  |
-| Caprona_C_VX | Caprona C Y velocity | m  a<sup>-1</sup>     | 161 by 161  |
-| Caprona_C_Mask | Caprona C ice Mask |  1 for grounded, 2 for floating, 3 for open ocean     | 161 by 161 |
+| Caprona_C_H  |  Caprona C ice thickness| m      | 
+| Caprona_C_S  | Distance from start of Caprona profile C | m      | 
+| Caprona_C_VX | Caprona C X velocity | m  a<sup>-1</sup>     | 
+| Caprona_C_VX | Caprona C Y velocity | m  a<sup>-1</sup>     | 
+| Caprona_C_Mask | Caprona C ice Mask |  1 for grounded, 2 for floating, 3 for open ocean     | 
 |  |  |    |  |
-| Caprona_D_H  |  Caprona D ice thickness| m      | 161 by 161  |
-| Caprona_D_S  | Distance from start of Caprona profile D | m      | 161 by 161  |
-| Caprona_D_VX | Caprona D X velocity | m  a<sup>-1</sup>     | 161 by 161  |
-| Caprona_D_VX | Caprona D Y velocity | m  a<sup>-1</sup>     | 161 by 161  |
-| Caprona_D_Mask | Caprona D ice Mask |  1 for grounded, 2 for floating, 3 for open ocean     | 161 by 161 |
-
+| Caprona_D_H  |  Caprona D ice thickness| m      | 
+| Caprona_D_S  | Distance from start of Caprona profile D | m      | 
+| Caprona_D_VX | Caprona D X velocity | m  a<sup>-1</sup>     | 
+| Caprona_D_VX | Caprona D Y velocity | m  a<sup>-1</sup>     | 
+| Caprona_D_Mask | Caprona D ice Mask |  1 for grounded, 2 for floating, 3 for open ocean     | 
 |  |  |    |  |
-| Halbrane_A_H  |  Halbrane A ice thickness| m      | 161 by 161  |
-| Halbrane_A_S  | Distance from start of Halbrane profile A | m      | 161 by 161  |
-| Halbrane_A_VX | Halbrane A X velocity | m  a<sup>-1</sup>     | 161 by 161  |
-| Halbrane_A_VX | Halbrane A Y velocity | m  a<sup>-1</sup>     | 161 by 161  |
-| Halbrane_A_Mask | Halbrane A ice Mask |  1 for grounded, 2 for floating, 3 for open ocean     | 161 by 161 |
+| Halbrane_A_H  |  Halbrane A ice thickness| m      | 
+| Halbrane_A_S  | Distance from start of Halbrane profile A | m      | 
+| Halbrane_A_VX | Halbrane A X velocity | m  a<sup>-1</sup>     | 
+| Halbrane_A_VX | Halbrane A Y velocity | m  a<sup>-1</sup>     | 
+| Halbrane_A_Mask | Halbrane A ice Mask |  1 for grounded, 2 for floating, 3 for open ocean     | 
 |  |  |    |  |
-| Halbrane_B_H  |  Halbrane B ice thickness| m      | 161 by 161  |
-| Halbrane_B_S  | Distance from start of Halbrane profile B | m      | 161 by 161  |
-| Halbrane_B_VX | Halbrane B X velocity | m  a<sup>-1</sup>     | 161 by 161  |
-| Halbrane_B_VX | Halbrane B Y velocity | m  a<sup>-1</sup>     | 161 by 161  |
-| Halbrane_B_Mask | Halbrane B ice Mask |  1 for grounded, 2 for floating, 3 for open ocean     | 161 by 161 |
+| Halbrane_B_H  |  Halbrane B ice thickness| m      | 
+| Halbrane_B_S  | Distance from start of Halbrane profile B | m      |
+| Halbrane_B_VX | Halbrane B X velocity | m  a<sup>-1</sup>     |
+| Halbrane_B_VX | Halbrane B Y velocity | m  a<sup>-1</sup>     | 
+| Halbrane_B_Mask | Halbrane B ice Mask |  1 for grounded, 2 for floating, 3 for open ocean     | 
 |  |  |    |  |
-| Halbrane_C_H  |  Halbrane C ice thickness| m      | 161 by 161  |
-| Halbrane_C_S  | Distance from start of Halbrane profile C | m      | 161 by 161  |
-| Halbrane_C_VX | Halbrane C X velocity | m  a<sup>-1</sup>     | 161 by 161  |
-| Halbrane_C_VX | Halbrane C Y velocity | m  a<sup>-1</sup>     | 161 by 161  |
-| Halbrane_C_Mask | Halbrane C ice Mask |  1 for grounded, 2 for floating, 3 for open ocean     | 161 by 161 |
+| Halbrane_C_H  |  Halbrane C ice thickness| m      | 
+| Halbrane_C_S  | Distance from start of Halbrane profile C | m      | 
+| Halbrane_C_VX | Halbrane C X velocity | m  a<sup>-1</sup>     |
+| Halbrane_C_VX | Halbrane C Y velocity | m  a<sup>-1</sup>     | 
+| Halbrane_C_Mask | Halbrane C ice Mask |  1 for grounded, 2 for floating, 3 for open ocean     | 
 |  |  |    |  |
-| Halbrane_D_H  |  Halbrane D ice thickness| m      | 161 by 161  |
-| Halbrane_D_S  | Distance from start of Halbrane profile D | m      | 161 by 161  |
-| Halbrane_D_VX | Halbrane D X velocity | m  a<sup>-1</sup>     | 161 by 161  |
-| Halbrane_D_VX | Halbrane D Y velocity | m  a<sup>-1</sup>     | 161 by 161  |
-| Halbrane_D_Mask | Halbrane D ice Mask |  1 for grounded, 2 for floating, 3 for open ocean     | 161 by 161 |
-
-
-
-
-
-
-
-
-
-
-
+| Halbrane_D_H  |  Halbrane D ice thickness| m      | 
+| Halbrane_D_S  | Distance from start of Halbrane profile D | m      | 
+| Halbrane_D_VX | Halbrane D X velocity | m  a<sup>-1</sup>     | 
+| Halbrane_D_VX | Halbrane D Y velocity | m  a<sup>-1</sup>     | 
+| Halbrane_D_Mask | Halbrane D ice Mask |  1 for grounded, 2 for floating, 3 for open ocean     | 
 
 
 
