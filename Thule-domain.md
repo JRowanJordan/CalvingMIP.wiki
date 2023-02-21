@@ -39,9 +39,9 @@ We also define eight different profiles for use in experiments, namely;
 * "Halbrane C profile" for the Halbrane C ice stream and South Tsalal ice shelf between (-150 km, 0 km) and (-150 km, -740 km) 
 * "Halbrane D profile" for the Halbrane D ice stream and South Tsalal ice shelf between ( 150 km, 0 km) and ( 150 km, -740 km) 
 
-UPDATE FIGURE
 
-![ThuleSchematic](https://user-images.githubusercontent.com/101329941/213679599-6db6a3b1-2854-46bc-99d1-f35da8d71663.png)
+![Thule_Schematic](https://user-images.githubusercontent.com/101329941/220314130-1ceadf09-22ba-429c-8b3a-86f0929a0c21.png)
+
 
 <figcaption align = "center"><b>Fig.3 - Schematic representation of the Thule Ice Sheet. The zero elevation of bedrock bathymetry is showin in blue, an imposed calving front position from Experiment 3 in red with experimental profiles shown in black. Geographical features have also been labelled. </b></figcaption>
 
