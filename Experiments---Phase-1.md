@@ -16,11 +16,6 @@ Detailed descriptions and example results for the five experiments can be found 
 
 - [Circular domain](https://github.com/JRowanJordan/CalvingMIP/wiki/Circular-domain) 
 
-Further details on results formatting and model constants can be found below.
-
-- [Results formatting](https://github.com/JRowanJordan/CalvingMIP/wiki/Experimental-results-and-data-formatting)
-
-
 
 
 
