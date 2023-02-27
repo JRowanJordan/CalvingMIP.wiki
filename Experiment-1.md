@@ -4,6 +4,9 @@
 
 Note that, in this particular experiment, we are not interested in the exact means by which this steady state condition is achieved but instead are concerned with the final steady state. For example, when using the Kori ice model to perform this experiment we first ran the model to a steady state with no imposed calving front position, allowing the model to evolve across the entire model domain. We then directly imposed a calving front in the required position, allowing the model to achieve a new steady state in line with the calving front position. Finaly, we switched to maintaining the calving front position via means of an applied calving rate rather than "hard coding" it to be in a specific location.
 
+In this particular experiment, the exact position of the grounding line is not as relavent as the calving front position. As long as their is a symmetrical domain with a circular ice shelf then no tuning of the exact grounding line position is required. 
+
+
 # Required Results
 
 A snapshot of ice thickness, velocities and mask on the common results grid should be provided for the final, steady state ice sheet. The common results grid is a regular, uniform grid of 800 km by 800 km with a resolution of 10 km centered on the middle of the domain (0,0). This gives dimensions of 161 by 161, with X and Y values ranging from -800 km to 800 km. We also ask that participants provide a profile of results approximately every 10 km along the four experimental profiles going through the domain center located at (0,0).
