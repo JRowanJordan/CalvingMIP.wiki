@@ -6,7 +6,6 @@ Note that, in this particular experiment, we are not interested in the exact mea
 
 In this particular experiment, the exact position of the grounding line is not as relavent as the calving front position. As long as their is a symmetrical domain with a circular ice shelf then no tuning of the exact grounding line position is required. 
 
-
 # Required Results
 
 A snapshot of ice thickness, velocities and mask on the common results grid should be provided for the final, steady state ice sheet. The common results grid is a regular, uniform grid of 800 km by 800 km with a resolution of 10 km centered on the middle of the domain (0,0). This gives dimensions of 161 by 161, with X and Y values ranging from -800 km to 800 km. We also ask that participants provide a profile of results approximately every 10 km along the four experimental profiles going through the domain center located at (0,0).
@@ -22,40 +21,58 @@ Ice thickness should be given in units of meters, whilst velocity should be sepe
 
 Results should be submitted as a NETcdf file, with naming convention of "CalvingMIP_EXPNUMBER_MODELNAME_INSTITUTION NAME.nc". For example, the results for Experiment 1 made using the Kori model by the group from Université libre de Bruxelles would be named "CalvingMIP_EXP1_Kori_ULB.nc".  A list of the required data fields is below. To aid analysis of results, please make sure that variable names are an exact match **A matlab script that correctly formats results into this format is available in the code section.** An example of correctly formatted results are available from the PROTECT data servers, access available upon request.
 
-| NetCDF Variable name    | Description | Units | 
-| ----------- | ----------- |----------- |
-| Time1 | Simulation time of yearly profiles  |  a      | 
-| Time100 | Simulation time of 100 yearly snapshots  |  a      | 
-| X  | X coordinates of results grid  | m      | 
-| Y  | X coordinates of results grid  | m      | 
-| VX  | X velocity  | m a<sup>-1</sup>      | 
-| VY  | Y velocity  | m a<sup>-1</sup>      | 
-| H  | Ice thickness | m      | 
-| Mask  | Ice mask  |  1 for grounded, 2 for floating, 3 for open ocean     | 
+Naming conventions have been chosen to, as far as possible, be compatible with [the ISMIP6 naming conventions](https://www.climate-cryosphere.org/wiki/index.php?title=ISMIP6-Projections2300-Antarctica#A2.3.3_Table_A1:_Variable_request_for_ISMIP6) to allow for later comparison between projects.
+
+Of particular note for CalvingMIP is the variable 'tendlicalvf', tendency of land ice mass due to calving. To avoid confusion, we define this variable to be the total, domain wide mass flux of ice at the calving front (Calving front ice velocity times calving front ice thickness times ice density) **irrespective of whether the calving front is advancing, retreating or stationary**.
+
+
+
+
+| NetCDF Variable name    | NetCDF Standard name | Description | Units | 
+| ----------- | ----------- |----------- |----------- |
+| Time |  | Simulation time  |  a      | 
+| X  |   | X coordinates of results grid  | m      | 
+| Y  |  | X coordinates of results grid  | m      | 
 |  |  |    |  |
-| Profile_A_H  |  Profile A ice thickness| m      | 
-| Profile_A_S  | Distance from start of profile A | m      | 
-| Profile_A_VX | Profile A X velocity | m  a<sup>-1</sup>     | 
-| Profile_A_VX | Profile A Y velocity | m  a<sup>-1</sup>     |
-| Profile_A_Mask | Profile A ice Mask |  1 for grounded, 2 for floating, 3 for open ocean     | 
+| xvelmean  |land_ice_vertical_mean_x_velocity  | X velocity  | m a<sup>-1</sup>      | 
+| yvelmean  | land_ice_vertical_mean_y_velocity | Y velocity  | m a<sup>-1</sup>      | 
+| lithk  |  land_ice_thickness | Ice thickness |  m      | 
+| mask  | |Ice mask  |  grounded=1, floating=2, open ocean=3     | 
+| topg |  bedrock_altimetry | Bedrock height|  m      | 
 |  |  |    |  |
-| Profile_B_H  |  Profile B ice thickness| m      | 
-| Profile_B_S  | Distance from start of profile B | m      | 
-| Profile_B_VX | Profile B X velocity | m  a<sup>-1</sup>     | 
-| Profile_B_VX | Profile B Y velocity | m  a<sup>-1</sup>     | 
-| Profile_B_Mask | Profile B ice Mask |  1 for grounded, 2 for floating, 3 for open ocean     | 
+| iareafl |  grounded_ice_sheet_area| Total area of grounded ice|  m<sup>2</sup>        | 
+| iareagr |  bedrock_altimetry | Total area of floating ice|  m<sup>2</sup>       | 
+| lim |  land_ice_mass | Total mass of ice in the domain|  kg      | 
+| limnsw |  land_ice_mass_not_displacing_sea_water | Total mass of ice in the domain that does not disoalce seawater (grounded)|  kg     | 
+| tendlicalvf | tendency_of_land_ice_mass_due_to_calving | Total mass flux across the calving front|  kg  a<sup>-1</sup>     | 
+| tendligroundf |  tendency_of_grounded_ice_mass | Total mass flux across the grounding line|  kg  a<sup>-1</sup>      | 
 |  |  |    |  |
-| Profile_C_H  |  Profile C ice thickness| m      | 
-| Profile_C_S  | Distance from start of profile C | m      |
-| Profile_C_VX | Profile C X velocity | m  a<sup>-1</sup>     | 
-| Profile_C_VX | Profile C Y velocity | m  a<sup>-1</sup>     | 
-| Profile_C_Mask | Profile C ice Mask |  1 for grounded, 2 for floating, 3 for open ocean     |
+| lithkA  |land_ice_thickness_along_profile_A|  Profile A ice thickness| m      | 
+| sA |distance_along_profile_A | Distance from start of profile A | m      | 
+| xvelmeanA | land_ice_vertical_mean_x_velocity_along_profile_A| Profile A X velocity | m  a<sup>-1</sup>     | 
+| yvelmeanA | land_ice_vertical_mean_y_velocity_along_profile_A| Profile A Y velocity | m  a<sup>-1</sup>     |
+| maskA  | |Ice mask along profile A  |  grounded=1, floating=2, open ocean=3     | 
 |  |  |    |  |
-| Profile_D_H  |  Profile D ice thickness| m      | 
-| Profile_D_S  | Distance from start of profile D | m      | 
-| Profile_D_VX | Profile D X velocity | m  a<sup>-1</sup>     | 
-| Profile_D_VX | Profile D Y velocity | m  a<sup>-1</sup>     |
-| Profile_D_Mask | Profile D ice Mask |  1 for grounded, 2 for floating, 3 for open ocean     |
+| lithkB  |land_ice_thickness_along_profile_B|  Profile B ice thickness| m      | 
+| sB |distance_along_profile_B | Distance from start of profile B | m      | 
+| xvelmeanB | land_ice_vertical_mean_x_velocity_along_profile_B| Profile B X velocity | m  a<sup>-1</sup>     | 
+| yvelmeanb | land_ice_vertical_mean_y_velocity_along_profile_B| Profile B Y velocity | m  a<sup>-1</sup>     |
+| maskB  | |Ice mask along profile B  |  grounded=1, floating=2, open ocean=3     | 
+|  |  |    |  |
+| lithkC  |land_ice_thickness_along_profile_C|  Profile C ice thickness| m      | 
+| sC |distance_along_profile_C | Distance from start of profile C | m      | 
+| xvelmeanC | land_ice_vertical_mean_x_velocity_along_profile_C| Profile C X velocity | m  a<sup>-1</sup>     | 
+| yvelmeanC | land_ice_vertical_mean_y_velocity_along_profile_C| Profile C Y velocity | m  a<sup>-1</sup>     |
+| maskC  | |Ice mask along profile C  |  grounded=1, floating=2, open ocean=3     | 
+|  |  |    |  |
+| lithkD  |land_ice_thickness_along_profile_D|  Profile D ice thickness| m      | 
+| sD |distance_along_profile_D | Distance from start of profile D | m      | 
+| xvelmeanD | land_ice_vertical_mean_x_velocity_along_profile_D| Profile D X velocity | m  a<sup>-1</sup>     | 
+| yvelmeanD | land_ice_vertical_mean_y_velocity_along_profile_D| Profile D Y velocity | m  a<sup>-1</sup>     |
+| maskD  | |Ice mask along profile D  |  grounded=1, floating=2, open ocean=3     | 
+|  |  |    |  |
+
+
 
 
 # Example Results 
