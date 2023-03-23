@@ -20,19 +20,25 @@ This leads to a total domain size of approximately 1600 km by 1600 km. We delibe
 
 # Reference grid
 
-To aid in the comparison process all model results should be interpolated onto a common results grid, regardles of the actual grid/mesh resolution used to perform the experiments. The results grid is a regular grid of resolution 10km in both the x and y direction, with a point located at the domain center of (0,0) and x and y boundaries of -800 km to 800 km, leading to the grid dimensions being 161 by 161 data points.
+To aid in the comparison process all model results should be interpolated onto a common results grid, regardles of the actual grid/mesh resolution used to perform the experiments. The results grid is a regular grid of resolution 5km in both the x and y direction, with a point located at the domain center of (0,0) and x and y boundaries of -800 km to 800 km, leading to the grid dimensions being 161 by 161 data points.
 
 # Experiment profiles
 
-We request results along four line profiles (refered to as Profile A-D) as part of the experimental results. These profiles are defined as lines that all go through the centre of the domain located at (0,0) and are;
+We request results along eight line profiles (refered to as Profile A-H) as part of the experimental results. These profiles are defined as lines that all begin in the centre of the domain located at (0,0) and are;
 
-* Profile A (along the line x=0) 
-* Profile B (along the line y=-x)
-* Profile C (along the line y=0)
-* Profile D (along the line y=x)
+* Profile A (along the line x=0 in the positive y direction) 
+* Profile B (along the line y=x in the positive x and y direction)
+* Profile C (along the line y=0 in the positive x direction)
+* Profile D (along the line y=-x in the positive x and negative y direction)
+* Profile E (along the line x=0 in the negative y direction) 
+* Profile F (along the line y=x in the negative x and y direction)
+* Profile G (along the line y=0 in the negative x direction)
+* Profile H (along the line y=-x in the negative x and positive y direction)
 
-We request results roughly every 10 km along these profiles, with the exact location of points given as a csv file here.
-[Circle_Profiles.csv](https://github.com/JRowanJordan/CalvingMIP/files/10742032/Circle_Profiles.csv)
+We request results ralong these profiles that are of the same order as the native model grid resolution, though some amount of interpolation is expected. Whilst we leave the exact position of the points up to individual participants, we do require that points distance along the profile is provided. 
+
+Points used by the Kori model results are provided if participants would like to use them.
+[Circle_Profiles.csv](https://github.com/JRowanJordan/CalvingMIP/files/11049793/Circle_Profiles.csv)
 
 ![ConeSurf](https://user-images.githubusercontent.com/101329941/203571735-f7fcd3bc-10ee-4ce6-b9ce-9c8f1dc1f351.png)
 <figcaption align = "center"><b>Fig.1 -Circular domain bathymetry  </b></figcaption>
