@@ -34,9 +34,8 @@ We request results along four line profiles (refered to as Profile A-D) as part 
 We request results roughly every 10 km along these profiles, with the exact location of points given as a csv file here.
 [Circle_Profiles.csv](https://github.com/JRowanJordan/CalvingMIP/files/10742032/Circle_Profiles.csv)
 
-
 ![ConeSurf](https://user-images.githubusercontent.com/101329941/203571735-f7fcd3bc-10ee-4ce6-b9ce-9c8f1dc1f351.png)
 <figcaption align = "center"><b>Fig.1 -Circular domain bathymetry  </b></figcaption>
 
-![Circular_Domain](https://user-images.githubusercontent.com/101329941/214869272-87761e6a-b0ff-4a4a-b8a8-5cd84468895d.png)
+![Circular_Domain](https://user-images.githubusercontent.com/101329941/227173240-bf071a52-54c9-4cd4-bd20-e38aabdcbd91.png)
 <figcaption align = "center"><b>Fig.2 -Circular domain experimental profiles as well as initial imposed calving front position.  </b></figcaption>
