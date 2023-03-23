@@ -8,14 +8,19 @@ In this particular experiment, the exact position of the grounding line is not a
 
 # Required Results
 
-A snapshot of ice thickness, velocities and mask on the common results grid should be provided for the final, steady state ice sheet. The common results grid is a regular, uniform grid of 800 km by 800 km with a resolution of 10 km centered on the middle of the domain (0,0). This gives dimensions of 161 by 161, with X and Y values ranging from -800 km to 800 km. We also ask that participants provide a profile of results approximately every 10 km along the four experimental profiles going through the domain center located at (0,0).
+A snapshot of ice thickness, velocities and mask on the common results grid should be provided for the final, steady state ice sheet. The common results grid is a regular, uniform grid of 800 km by 800 km with a resolution of 5 km centered on the middle of the domain (0,0). This gives dimensions of 321 by 321, with X and Y values ranging from -800 km to 800 km. We also ask that participants provide a profile of results, sampled on the same order of resolution as the native model grid (albeit with some interpolation), on the eight experimental profiles originating from the domain center located at (0,0).
 
-* Along the line x=0 (Profile A)
-* Along the line y=-x (Profile B)
-* Along the line y=0 (Profile C)
-* Along the line y=x (Profile D)
+* Profile A (along the line x=0 in the positive y direction) 
+* Profile B (along the line y=x in the positive x and y direction)
+* Profile C (along the line y=0 in the positive x direction)
+* Profile D (along the line y=-x in the positive x and negative y direction)
+* Profile E (along the line x=0 in the negative y direction) 
+* Profile F (along the line y=x in the negative x and y direction)
+* Profile G (along the line y=0 in the negative x direction)
+* Profile H (along the line y=-x in the negative x and positive y direction)
 
-If possible, we request that participants use this list of profile point coordinates [Circle_Profiles.csv](https://github.com/JRowanJordan/CalvingMIP/files/10765670/Circle_Profiles.csv).
+For example, the results from Kori uses the following points 
+[Circle_Profiles.csv](https://github.com/JRowanJordan/CalvingMIP/files/11051335/Circle_Profiles.csv)
 
 Ice thickness should be given in units of meters, whilst velocity should be seperated into an X and Y component alligend with the results grid in units of m/a. All results should be interpolated onto the results grid in a linear fashion. Ice mask should be equal to 1 for grounded ice, 2 for floating ice, and 3 for open ocean with no ice. Results should be interpolated onto the results grid using a nearest neighbour method, such that its values are whole integers. Values of ice velocity and thickness that are in the open ocean should be set to NaN values, regardless of whether individual models utilising some manner of minimum ice thickness to represent open ocean or similar.
 
@@ -24,9 +29,6 @@ Results should be submitted as a NETcdf file, with naming convention of "Calving
 Naming conventions have been chosen to, as far as possible, be compatible with [the ISMIP6 naming conventions](https://www.climate-cryosphere.org/wiki/index.php?title=ISMIP6-Projections2300-Antarctica#A2.3.3_Table_A1:_Variable_request_for_ISMIP6) to allow for later comparison between projects.
 
 Of particular note for CalvingMIP is the variable 'tendlicalvf', tendency of land ice mass due to calving. To avoid confusion, we define this variable to be the total, domain wide mass flux of ice at the calving front (Calving front ice velocity times calving front ice thickness times ice density) **irrespective of whether the calving front is advancing, retreating or stationary**.
-
-
-
 
 | NetCDF Variable name    | NetCDF Standard name | Description | Units | 
 | ----------- | ----------- |----------- |----------- |
