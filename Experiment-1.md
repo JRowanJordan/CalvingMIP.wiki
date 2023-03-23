@@ -73,9 +73,30 @@ Of particular note for CalvingMIP is the variable 'tendlicalvf', tendency of lan
 | yvelmeanD | land_ice_vertical_mean_y_velocity_along_profile_D| Profile D Y velocity | m  a<sup>-1</sup>     |
 | maskD  | |Ice mask along profile D  |  grounded=1, floating=2, open ocean=3     | 
 |  |  |    |  |
-
-
-
+| lithkE  |land_ice_thickness_along_profile_E|  Profile E ice thickness| m      | 
+| sE |distance_along_profile_E | Distance from start of profile E | m      | 
+| xvelmeanE | land_ice_vertical_mean_x_velocity_along_profile_E| Profile E X velocity | m  a<sup>-1</sup>     | 
+| yvelmeanE | land_ice_vertical_mean_y_velocity_along_profile_E| Profile E Y velocity | m  a<sup>-1</sup>     |
+| maskE  | |Ice mask along profile E  |  grounded=1, floating=2, open ocean=3     | 
+|  |  |    |  |
+| lithkF  |land_ice_thickness_along_profile_F|  Profile F ice thickness| m      | 
+| sF |distance_along_profile_F | Distance from start of profile F | m      | 
+| xvelmeanF | land_ice_vertical_mean_x_velocity_along_profile_F| Profile F X velocity | m  a<sup>-1</sup>     | 
+| yvelmeanF | land_ice_vertical_mean_y_velocity_along_profile_F| Profile F Y velocity | m  a<sup>-1</sup>     |
+| maskF  | |Ice mask along profile F  |  grounded=1, floating=2, open ocean=3     | 
+|  |  |    |  |
+| lithkG  |land_ice_thickness_along_profile_G|  Profile G ice thickness| m      | 
+| sG |distance_along_profile_G | Distance from start of profile G | m      | 
+| xvelmeanG | land_ice_vertical_mean_x_velocity_along_profile_G| Profile G X velocity | m  a<sup>-1</sup>     | 
+| yvelmeanG | land_ice_vertical_mean_y_velocity_along_profile_G| Profile G Y velocity | m  a<sup>-1</sup>     |
+| maskG  | |Ice mask along profile G  |  grounded=1, floating=2, open ocean=3     | 
+|  |  |    |  |
+| lithkH  |land_ice_thickness_along_profile_H|  Profile H ice thickness| m      | 
+| sH |distance_along_profile_H | Distance from start of profile H | m      | 
+| xvelmeanH | land_ice_vertical_mean_x_velocity_along_profile_H| Profile H X velocity | m  a<sup>-1</sup>     | 
+| yvelmeanH | land_ice_vertical_mean_y_velocity_along_profile_H| Profile H Y velocity | m  a<sup>-1</sup>     |
+| maskH  | |Ice mask along profile H  |  grounded=1, floating=2, open ocean=3     | 
+|  |  |    |  |
 
 # Example Results 
 
