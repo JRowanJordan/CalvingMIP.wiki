@@ -16,7 +16,7 @@ This experiment has been deliberately chosen to test a number of aspects of impl
 
 # Required Results
 
-A snapshot of ice thickness, velocities and mask on the common results grid should be provided for the final, steady state ice sheet. The common results grid is a regular, uniform grid of 800 km by 800 km with a resolution of 5 km centered on the middle of the domain (0,0). This gives dimensions of 321 by 321, with X and Y values ranging from -800 km to 800 km. We also ask that participants provide a profile of results, sampled on the same order of resolution as the native model grid (albeit with some interpolation), on the eight experimental profiles originating from the domain center located at (0,0).
+A snapshot of ice thickness, velocities and mask on the common results grid should be provided every 100 years of simulation time. The common results grid is a regular, uniform grid of 800 km by 800 km with a resolution of 5 km centered on the middle of the domain (0,0). This gives dimensions of 321 by 321, with X and Y values ranging from -800 km to 800 km. We also ask that participants provide a profile of results, sampled on the same order of resolution as the native model grid (albeit with some interpolation), on the eight experimental profiles originating from the domain center located at (0,0) every year of simulation time.
 
 * Profile A (along the line x=0 in the positive y direction) 
 * Profile B (along the line y=x in the positive x and y direction)
