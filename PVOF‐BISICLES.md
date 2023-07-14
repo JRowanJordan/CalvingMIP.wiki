@@ -2,11 +2,25 @@
 
 # Calving Implementation
 
-BISICLES employs a pseudo volume-of-fluid method to capture the location of the calving front. 
-An ice area fraction field $f(x,y,t)$ evolves over time according to the advection
-equation: 
+BISICLES employs a pseudo-volume-of-fluid (pseudo-VOF) method to capture the location of the calving front. 
+VOF methods store a cell-centered volume fraction (in this case an ice area fraction) $f(x,y,t) \in [0,1] $ 
+in addition to the usual fluid quantities (velocity, etc). A cell is considered ice filled when $f = 1$, 
+empty when $f = 0$, and partly ice filled when $0 < f < $. The area fraction evolves over time
+according to the non-conservative advection equation
+$\frac{\partial f}{\partial t} +  \left [ \vec{u}-\vec{u}_c \right ] \cdot {\bf{\nabla}}_{H} f = 0 $
+where $\vec{u}$ is the horizontal ice velocity, $\vec{u}_c$ is the calving vector (i.e the calving rate with
+a chosen direction) and ${\bf{\nabla}}_{H}$ is the horizontal gradient operator. 
 
-$\frac{\partial f}{\partial t} +  \left [ \vec{u}-\vec{u}_c \right ] \cdot {\bf{\nabla}_{xy}} f = 0 $
+A true VOF method (Hirt and Nichols, 1981) is concerned with maintaining a sharp front: roughly speaking, the ensure 
+that part-filled cells are adjacent to only full or empty cells. The pseudo-VOF method employed by PVOF_BISICLES 
+relaxes this requirement, relying on a higher-order numerical advection scheme to maintain a narrow calving zone 
+(as opposed to a sharp calving front). Preliminary tests indicated that this approach worked well. Figure
+1 shows an example volume fraction during a CalvingMIP experiment 4, showing the calving zone smeared over a 
+few 0.625 m cells.
+
+ 
+
+
 
 # Capability Checks
 
