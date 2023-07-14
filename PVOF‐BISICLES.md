@@ -19,8 +19,8 @@ a chosen direction) and $\vec{\nabla}$ is the horizontal gradient operator. Mode
 set methods (e.f Kori und Ua) solve the same equation: the difference is in the assumed meaning of $f$.
 The VOF approach works well for BISICLES because it allows the model to define a cell-centered ice loss rate, 
 based on the difference in $f$ between free advance ($\vec{c} = 0$) and advance/retreat with calving
-($\vec{c} \neq 0$), and an effective thickness $h/f$ for use in calving laws,  
-where $h \Delta x^2$ is the ice volume within a cell.
+($\vec{c} \neq 0$), and an effective thickness $h/f$ for use in calving laws, where $h$, the mean ice 
+thickness in a cell, is the conserved quantity representing ice thickness.
 
 ### Fig. 1: BISICLES ice fraction field showing the narrow calving zone where $0 < f < 1$
 <img src="https://github.com/JRowanJordan/CalvingMIP/assets/8437501/02975a2c-52a2-4fed-bd85-d4ee6e24c9c2"
