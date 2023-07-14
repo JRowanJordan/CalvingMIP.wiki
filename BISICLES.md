@@ -1,0 +1,40 @@
+# Model Description
+
+# Calving Implementation
+
+BISICLES employs a pseudo-volume-of-fluid (pseudo-VOF) method to capture the location of the calving front. 
+VOF methods store a cell-centered volume fraction (in this case an ice area fraction) $f(x,y,t) \in [0,1] $ 
+in addition to the usual fluid quantities (velocity, etc). A cell is considered ice filled when $f = 1$, 
+empty when $f = 0$, and partly ice filled when $0 < f < $. The area fraction evolves over time
+according to the non-conservative advection equation
+
+$\frac{\partial f}{\partial t} +   \vec{v} \cdot \vec{\nabla} f = 0 $
+
+where 
+
+$\vec{v} = \vec{u} - \vec{c}$ 
+
+$\vec{u}$ is the horizontal ice velocity, $\vec{c}$ is the calving vector (i.e the calving rate with
+a chosen direction) and $\vec{\nabla}$ is the horizontal gradient operator. Models that employ level
+set methods (e.f Kori und Ua) solve the same equation: the difference is in the assumed meaning of $f$.
+The VOF approach works well for BISICLES because it allows the model to define a cell-centered ice loss rate, 
+based on the difference in $f$ between free advance ($\vec{c} = 0$) and advance/retreat with calving
+($\vec{c} \neq 0$), and an effective thickness $h/f$ for use in calving laws, where $h$, the mean ice 
+thickness in a cell, is the conserved quantity representing ice thickness.
+
+### Fig. 1: BISICLES ice fraction field showing the narrow calving zone where $0 < f < 1$
+<img src="https://github.com/JRowanJordan/CalvingMIP/assets/8437501/02975a2c-52a2-4fed-bd85-d4ee6e24c9c2"
+alt="BISICLES ice fraction field showing the narrow calving zone where 0 < f < 1" width="320" title="Ice area fraction">
+
+
+A true VOF method (Hirt and Nichols, 1981) is concerned with maintaining a sharp front at the resolution of the mesh: roughly speaking, it ensures 
+that part-filled cells are adjacent to only full or empty cells. The pseudo-VOF method employed by BISICLES 
+relaxes this requirement, relying on a higher-order numerical advection scheme to maintain a narrow calving zone 
+(as opposed to a sharp calving front). Figure 1 shows an example ice area fraction field during CalvingMIP experiment 4, showing the calving zone smeared over a  few 625 m wide cells.
+
+ 
+
+
+
+# Capability Checks
+
