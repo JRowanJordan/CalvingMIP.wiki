@@ -46,6 +46,9 @@ These experiments are '1D' versions of Experiment 1 and 2. The model domain is 2
 bed elevation $b(x,y) = 900 - 1100  x/(8 \times 10^5)$.  
 
 ### Ramp spinup (expt 1)
+
+The spinup experiment requires the model to reach equilibrium with a calving front at $x= 750{\rm km}$.
+
 ![bike-pseudoVOF-calvmip_exp1](https://github.com/JRowanJordan/CalvingMIP/assets/8437501/715546de-1a1a-42b6-8ba9-5ebb431097ff)
 
 ### Ramp retreat/advance cycle (expt 2)
