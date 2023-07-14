@@ -22,10 +22,12 @@ based on the difference in $f$ between free advance ($\vec{c} = 0$) and advance/
 ($\vec{c} \neq 0$), and an effective thickness $h/f$ for use in calving laws, where $h$, the mean ice 
 thickness in a cell, is the conserved quantity representing ice thickness.
 
-* Fig. 1: BISICLES ice fraction field showing the narrow calving zone where $0 < f < 1$ *
+** Fig. 1: BISICLES ice fraction field showing the narrow calving zone where $0 < f < 1$ (left) and
+cell average ice loss (right) **
 <img src="https://github.com/JRowanJordan/CalvingMIP/assets/8437501/02975a2c-52a2-4fed-bd85-d4ee6e24c9c2"
 alt="BISICLES ice fraction field showing the narrow calving zone where 0 < f < 1" width="320" title="Ice area fraction">
-
+<img src="https://github.com/JRowanJordan/CalvingMIP/assets/8437501/f648887f-2b22-4655-bf19-e6d0b750e0aa"
+alt="BISICLES per-cell mean ice loss rate (m/a)" width="320" title="Ice area fraction">
 
 A true VOF method (Hirt and Nichols, 1981) is concerned with maintaining a sharp front at the resolution of the mesh: roughly speaking, it ensures 
 that part-filled cells are adjacent to only full or empty cells. The pseudo-VOF method employed by BISICLES 
@@ -39,4 +41,5 @@ relaxes this requirement, relying on a higher-order numerical advection scheme t
 # Capability Checks
 
 ![bike-pseudoVOF-calvmip_exp4](https://github.com/JRowanJordan/CalvingMIP/assets/8437501/bc19e584-e09b-410d-8165-6379c4030690)
+
 
