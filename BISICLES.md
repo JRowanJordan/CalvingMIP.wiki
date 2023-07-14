@@ -49,8 +49,8 @@ bed elevation $b(x,y) = 900 - 1100  x/(8 \times 10^5)$.
 
 The spinup experiment requires the model to approach equilibrium with a calving front at $x = X = 750{\rm km}$. The calving rate
 is set to $c = \max(0, \min(2, 1 + 4 (x^2/X^2 - 1))) \vec{u}$, so that $c < |u|$ when $x < R$ and $c > |u|$ when $x > R$.
-Fig 2.1 shows the calving front reaches 750 km within 1000 years, while the ice volume grows more slowly.
-<b>Fig 2.1 </b>    
+In the siumulation below, the calving front reaches 750 km within 1000 years, while the ice volume grows more slowly.
+   
 ![bike-pseudoVOF-calvmip_exp1](https://github.com/JRowanJordan/CalvingMIP/assets/8437501/715546de-1a1a-42b6-8ba9-5ebb431097ff)
 
 ### Ramp retreat/advance cycle (expt 2)
@@ -60,10 +60,7 @@ from from 750 km to around 650 km then allows it to return. We expect the follow
 
 1. The calving zone should retreat and advance, bracketing the intended calving front.
 2. No change in ice velocity or on thickness upstream of the front
-
-Fig 2.2 shows the results.
-
-<b>Fig 2.2 </b>   
+  
 ![bike-pseudoVOF-calvmip_exp4](https://github.com/JRowanJordan/CalvingMIP/assets/8437501/bc19e584-e09b-410d-8165-6379c4030690)
 
 
