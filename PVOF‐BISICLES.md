@@ -25,8 +25,8 @@ A true VOF method (Hirt and Nichols, 1981) is concerned with maintaining a sharp
 that part-filled cells are adjacent to only full or empty cells. The pseudo-VOF method employed by PVOF_BISICLES 
 relaxes this requirement, relying on a higher-order numerical advection scheme to maintain a narrow calving zone 
 (as opposed to a sharp calving front). Preliminary tests indicated that this approach worked well. Figure
-1 shows an example volume fraction during a CalvingMIP experiment 4, showing the calving zone smeared over a 
-few 0.625 m wide cells.
+1 shows an example ice area fraction field during CalvingMIP experiment 4, showing the calving zone smeared over a 
+few 625 m wide cells.
 
  
 
