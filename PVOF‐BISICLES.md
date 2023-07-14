@@ -17,9 +17,10 @@ $\vec{v} = \vec{u} - \vec{c}$
 $\vec{u}$ is the horizontal ice velocity, $\vec{c}$ is the calving vector (i.e the calving rate with
 a chosen direction) and $\vec{\nabla}$ is the horizontal gradient operator. Models that employ level
 set methods (e.f Kori und Ua) solve the same equation: the difference is in the assumed meaning of $f$.
-The VOF approach works well for BISICLES because it allows us to define a cell-centered ice loss rate, 
+The VOF approach works well for BISICLES because it allows the model to define a cell-centered ice loss rate, 
 based on the difference in $f$ between free advance ($\vec{c} = 0$) and advance/retreat with calving
-($\vec{c} \neq 0$).
+($\vec{c} \neq 0$), and an effective thickness $h/f$ for use in calving laws,  
+where $h \Delta x^2$ is the ice volume within a cell.
 
 ### Fig. 1: BISICLES ice fraction field showing the narrow calving zone where $0 < f < 1$
 <img src="https://github.com/JRowanJordan/CalvingMIP/assets/8437501/02975a2c-52a2-4fed-bd85-d4ee6e24c9c2"
