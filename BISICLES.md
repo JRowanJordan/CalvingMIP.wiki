@@ -44,4 +44,5 @@ relaxes this requirement, relying on a higher-order numerical advection scheme t
 
 ![bike-pseudoVOF-calvmip_exp4](https://github.com/JRowanJordan/CalvingMIP/assets/8437501/bc19e584-e09b-410d-8165-6379c4030690)
 
+![bike-pseudoVOF-calvmip_exp1](https://github.com/JRowanJordan/CalvingMIP/assets/8437501/715546de-1a1a-42b6-8ba9-5ebb431097ff)
 
