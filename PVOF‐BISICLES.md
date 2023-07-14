@@ -10,7 +10,11 @@ according to the non-conservative advection equation
 
 $\frac{\partial f}{\partial t} +  \left [ \vec{v} \right ] \cdot \nabla_{H} f = 0 $
 
-where $\vec{u}$ is the horizontal ice velocity, $\vec{u}_c$ is the calving vector (i.e the calving rate with
+where 
+
+$\vec{v} = \vec{u} - \vec{c}$ 
+
+\vec{u} is the horizontal ice velocity, $\vec{c}$ is the calving vector (i.e the calving rate with
 a chosen direction) and ${\bf{\nabla}}_{H}$ is the horizontal gradient operator. 
 
 A true VOF method (Hirt and Nichols, 1981) is concerned with maintaining a sharp front: roughly speaking, it ensures 
