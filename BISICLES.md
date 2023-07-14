@@ -59,7 +59,7 @@ Ramp expt 2 experiment starts from the final state of ramp expt 2. It uses the c
 from from 750 km to around 650 km then allows it to return. We expect the following
 
 1. The calving zone should retreat and advance, bracketing the intended calving front.
-2. No change in ice velocity or on thickness upstream of the front
+2. No change in ice velocity or thickness upstream from the front
   
 ![bike-pseudoVOF-calvmip_exp4](https://github.com/JRowanJordan/CalvingMIP/assets/8437501/bc19e584-e09b-410d-8165-6379c4030690)
 
