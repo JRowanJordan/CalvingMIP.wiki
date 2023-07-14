@@ -2,8 +2,6 @@
 
 # Calving Algorithm
 
+# Tests
+
 ## Ramp test
-
-## Dome
-
-## Thule
