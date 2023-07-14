@@ -17,6 +17,9 @@ $\vec{v} = \vec{u} - \vec{c}$
 $\vec{u}$ is the horizontal ice velocity, $\vec{c}$ is the calving vector (i.e the calving rate with
 a chosen direction) and $\vec{\nabla}$ is the horizontal gradient operator. 
 
+![image](https://github.com/JRowanJordan/CalvingMIP/assets/8437501/02975a2c-52a2-4fed-bd85-d4ee6e24c9c2)
+
+
 A true VOF method (Hirt and Nichols, 1981) is concerned with maintaining a sharp front: roughly speaking, it ensures 
 that part-filled cells are adjacent to only full or empty cells. The pseudo-VOF method employed by PVOF_BISICLES 
 relaxes this requirement, relying on a higher-order numerical advection scheme to maintain a narrow calving zone 
