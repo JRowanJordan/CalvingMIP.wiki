@@ -42,17 +42,28 @@ relaxes this requirement, relying on a higher-order numerical advection scheme t
 
 ## Ramp experiments
 
-These experiments are '1D' versions of Experiment 1 and 2. The model domain is 2D but varies only in $x$, with 
+These experiments are '1D' versions of Dome Experiments 1 and 2. The model domain is 2D but varies only in $x$, with 
 bed elevation $b(x,y) = 900 - 1100  x/(8 \times 10^5)$.  
 
 ### Ramp spinup (expt 1)
 
 The spinup experiment requires the model to approach equilibrium with a calving front at $x = X = 750{\rm km}$. The calving rate
 is set to $c = \max(0, \min(2, 1 + 4 (x^2/X^2 - 1))) \vec{u}$, so that $c < |u|$ when $x < R$ and $c > |u|$ when $x > R$.
-    
+Fig 2.1 shows the calving front reaches 750 km within 1000 years, while the ice volume grows more slowly.
+<b>Fig 2.1 </b>    
 ![bike-pseudoVOF-calvmip_exp1](https://github.com/JRowanJordan/CalvingMIP/assets/8437501/715546de-1a1a-42b6-8ba9-5ebb431097ff)
 
 ### Ramp retreat/advance cycle (expt 2)
+
+Ramp expt 2 experiment starts from the final state of ramp expt 2. It uses the calving rate from Dome Experiment 2, which drives the calving
+from from 750 km to around 650 km then allows it to return. We expect the following
+
+1. The calving zone should retreat and advance, bracketing the intended calving front.
+2. No change in ice velocity or on thickness upstream of the front
+
+Fig 2.2 shows the results.
+
+<b>Fig 2.2 </b>   
 ![bike-pseudoVOF-calvmip_exp4](https://github.com/JRowanJordan/CalvingMIP/assets/8437501/bc19e584-e09b-410d-8165-6379c4030690)
 
 
