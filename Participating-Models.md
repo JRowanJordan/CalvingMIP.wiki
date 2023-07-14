@@ -6,3 +6,4 @@ A list of potential participating models, and their capabilities.
 * [SICOPOLIS](https://github.com/JRowanJordan/CalvingMIP/wiki/SICOPOLIS)
 * [KRAKEN](https://github.com/JRowanJordan/CalvingMIP/wiki/KRAKEN)
 * [PISM](https://github.com/JRowanJordan/CalvingMIP/wiki/PISM)
+* [BISICLES](https://github.com/JRowanJordan/CalvingMIP/wiki/BISICLES)
