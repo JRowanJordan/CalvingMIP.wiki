@@ -38,3 +38,5 @@ relaxes this requirement, relying on a higher-order numerical advection scheme t
 
 # Capability Checks
 
+![bike-pseudoVOF-calvmip_exp4](https://github.com/JRowanJordan/CalvingMIP/assets/8437501/bc19e584-e09b-410d-8165-6379c4030690)
+
