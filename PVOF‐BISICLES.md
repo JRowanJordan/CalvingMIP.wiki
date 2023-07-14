@@ -14,7 +14,7 @@ where
 
 $\vec{v} = \vec{u} - \vec{c}$ 
 
-\vec{u} is the horizontal ice velocity, $\vec{c}$ is the calving vector (i.e the calving rate with
+$\vec{u}$ is the horizontal ice velocity, $\vec{c}$ is the calving vector (i.e the calving rate with
 a chosen direction) and $\vec{\nabla}$ is the horizontal gradient operator. 
 
 A true VOF method (Hirt and Nichols, 1981) is concerned with maintaining a sharp front: roughly speaking, it ensures 
