@@ -17,9 +17,9 @@ $\vec{v} = \vec{u} - \vec{c}$
 $\vec{u}$ is the horizontal ice velocity, $\vec{c}$ is the calving vector (i.e the calving rate with
 a chosen direction) and $\vec{\nabla}$ is the horizontal gradient operator. 
 
+## Fig. 1: BISICLES ice fraction field showing the narrow calving zone where $0 < f < 1$
 <img src="https://github.com/JRowanJordan/CalvingMIP/assets/8437501/02975a2c-52a2-4fed-bd85-d4ee6e24c9c2"
 alt="BISICLES ice fraction field showing the narrow calving zone where 0 < f < 1" width="320" title="Ice area fraction">
-<figcaption align="center"><b>Fig. 1: BISICLES ice fraction field showing the narrow calving zone where 0 < f < 1</b></figcaption>
 
 
 A true VOF method (Hirt and Nichols, 1981) is concerned with maintaining a sharp front: roughly speaking, it ensures 
