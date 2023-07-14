@@ -27,7 +27,7 @@ thickness in a cell, is the conserved quantity representing ice thickness.
 alt="BISICLES ice fraction field showing the narrow calving zone where 0 < f < 1" width="320" title="Ice area fraction">
 
 
-A true VOF method (Hirt and Nichols, 1981) is concerned with maintaining a sharp front: roughly speaking, it ensures 
+A true VOF method (Hirt and Nichols, 1981) is concerned with maintaining a sharp front at the resolution of the mesh: roughly speaking, it ensures 
 that part-filled cells are adjacent to only full or empty cells. The pseudo-VOF method employed by BISICLES 
 relaxes this requirement, relying on a higher-order numerical advection scheme to maintain a narrow calving zone 
 (as opposed to a sharp calving front). Figure 1 shows an example ice area fraction field during CalvingMIP experiment 4, showing the calving zone smeared over a  few 625 m wide cells.
