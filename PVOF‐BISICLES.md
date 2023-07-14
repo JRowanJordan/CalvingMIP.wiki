@@ -7,7 +7,9 @@ VOF methods store a cell-centered volume fraction (in this case an ice area frac
 in addition to the usual fluid quantities (velocity, etc). A cell is considered ice filled when $f = 1$, 
 empty when $f = 0$, and partly ice filled when $0 < f < $. The area fraction evolves over time
 according to the non-conservative advection equation
+
 $\frac{\partial f}{\partial t} +  \left [ \vec{u}-\vec{u}_c \right ] \cdot \nabla_{H} f = 0 $
+
 where $\vec{u}$ is the horizontal ice velocity, $\vec{u}_c$ is the calving vector (i.e the calving rate with
 a chosen direction) and ${\bf{\nabla}}_{H}$ is the horizontal gradient operator. 
 
