@@ -40,9 +40,15 @@ relaxes this requirement, relying on a higher-order numerical advection scheme t
 
 # Capability Checks
 
-<b> Fig. 2: Ramp experiment (1D version of experiment 2)</b>
+## Ramp experiments
 
+These experiments are '1D' versions of Experiment 1 and 2. The model domain is 2D but varies only in $x$, with 
+bed elevation $b(x,y) = 900 - 1100  x/(8 \times 10^5)$.  
+
+### Ramp spinup (expt 1)
+![bike-pseudoVOF-calvmip_exp1](https://github.com/JRowanJordan/CalvingMIP/assets/8437501/715546de-1a1a-42b6-8ba9-5ebb431097ff)
+
+### Ramp retreat/advance cycle (expt 2)
 ![bike-pseudoVOF-calvmip_exp4](https://github.com/JRowanJordan/CalvingMIP/assets/8437501/bc19e584-e09b-410d-8165-6379c4030690)
 
-![bike-pseudoVOF-calvmip_exp1](https://github.com/JRowanJordan/CalvingMIP/assets/8437501/715546de-1a1a-42b6-8ba9-5ebb431097ff)
 
