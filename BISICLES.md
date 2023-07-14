@@ -48,7 +48,7 @@ bed elevation $b(x,y) = 900 - 1100  x/(8 \times 10^5)$.
 ### Ramp spinup (expt 1)
 
 The spinup experiment requires the model to approach equilibrium with a calving front at $x = X = 750{\rm km}$. The calving rate
-is set to $c = \max(0, \min(2, 1 + 4 (x^2/X^2 - 1))) \vec{u}$, so that $c < |u|$ when $x < R$ and $c > |u|$ when $x > R$.
+is set to $c = \max(0, \min(2, 1 + 4 (x^2/X^2 - 1))) \vec{u}/|u|$, so that $c < |u|$ when $x < R$ and $c > |u|$ when $x > R$.
 In the siumulation below, the calving front reaches 750 km within 1000 years, while the ice volume grows more slowly.
    
 ![bike-pseudoVOF-calvmip_exp1](https://github.com/JRowanJordan/CalvingMIP/assets/8437501/715546de-1a1a-42b6-8ba9-5ebb431097ff)
