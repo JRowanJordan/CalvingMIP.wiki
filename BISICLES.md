@@ -63,4 +63,8 @@ from from 750 km to around 650 km then allows it to return. We expect the follow
   
 ![bike-pseudoVOF-calvmip_exp4](https://github.com/JRowanJordan/CalvingMIP/assets/8437501/bc19e584-e09b-410d-8165-6379c4030690)
 
+## Thule experiments
+
+![image](https://github.com/JRowanJordan/CalvingMIP/assets/8437501/e18773fb-a782-4829-9670-0e79717ff0ca)
+
 
