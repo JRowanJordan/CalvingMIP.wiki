@@ -81,7 +81,7 @@ capture the majority of the behaviour seen in the finest mesh case. The groundin
 (or rather, its square root, to represent grounding line migration in familiar units of length) shows
 a clear pattern of convergence with mesh refinement.
 
-<img src="hhttps://github.com/JRowanJordan/CalvingMIP/assets/8437501/e18773fb-a782-4829-9670-0e79717ff0ca"
+<img src="https://github.com/JRowanJordan/CalvingMIP/assets/8437501/e18773fb-a782-4829-9670-0e79717ff0ca"
 title="Resolution dependence of Experiments 3 and 4" 
 alt="BISICLES grounded and total ice area time series,
 in CalvingMIP experiments 3 and 4, with finest mesh resolution vary from from 5km to 625m" width="640">
