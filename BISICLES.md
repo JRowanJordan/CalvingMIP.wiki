@@ -68,15 +68,15 @@ from from 750 km to around 650 km then allows it to return. We expect the follow
 The CalvingMIP Thule experiments 3 and 4 (4 in particular) involve both calving front and grounding line migration.
 The image below shows a 2000-year simulation including both experiment 3 (steady state, $ 0 < t < 1000$) followed 
 by experiment 4 (calving front retreat imposed for 500 years, followed by free advance to a radius of 750 km). 
-Grounding line retreat is most clearly visible when the grounded area (or rather, its square root, to represent grounding 
-line migration in familiar units of length) is plotted against time.
+Grounding line retreat is most clearly visible when the grounded area  is plotted against time.
 
 ![image](https://github.com/JRowanJordan/CalvingMIP/assets/8437501/82c33049-de76-4dfc-9689-78f69f5e72c7)
 
 Running the simulation 4 times, with finest mesh resolution $\Delta x_{\rm min} \in {5,2.5,1.25,0.625}$ km,
 we see that calving front retreat and advance (left panel) does not depend strongly on the mesh. Grounding 
 line retreat and advance (right panel) shows stronger mesh dependence, though even the coarsest mesh
-capture the majority of the behaviour seen in the finest mesh case. The grounding line time series shows
+capture the majority of the behaviour seen in the finest mesh case. The grounding line time series 
+(or rather, its square root, to represent grounding line migration in familiar units of length) shows
 a clear pattern of convergence with mesh refinement.
 
 ![image](https://github.com/JRowanJordan/CalvingMIP/assets/8437501/e18773fb-a782-4829-9670-0e79717ff0ca)
