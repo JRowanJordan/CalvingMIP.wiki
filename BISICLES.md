@@ -70,9 +70,9 @@ The image below shows a 2000-year simulation including both experiment 3 (steady
 by experiment 4 (calving front retreat imposed for 500 years, followed by free advance to a radius of 750 km). 
 Grounding line retreat is most clearly visible when the grounded area  is plotted against time.
 
-<img src="https://github.com/JRowanJordan/CalvingMIP/assets/8437501/9c48f7f5-7684-4127-a23b-aab78d8ec185",
+<img src="https://github.com/JRowanJordan/CalvingMIP/assets/8437501/9c48f7f5-7684-4127-a23b-aab78d8ec185" 
 title="Experiments 3 and 4" alt="BISICLES ice thickness and velocity snapshots, and grounded and total ice area time series,
-in CalvingMIP experiments 3 and 4", width=640>
+in CalvingMIP experiments 3 and 4" width="640">
 
 Running the simulation 4 times, with finest mesh resolution $\Delta x_{\rm min} \in {5,2.5,1.25,0.625}$ km,
 we see that calving front retreat and advance (left panel) does not depend strongly on the mesh. Grounding 
@@ -81,6 +81,9 @@ capture the majority of the behaviour seen in the finest mesh case. The groundin
 (or rather, its square root, to represent grounding line migration in familiar units of length) shows
 a clear pattern of convergence with mesh refinement.
 
-![image](https://github.com/JRowanJordan/CalvingMIP/assets/8437501/e18773fb-a782-4829-9670-0e79717ff0ca)
+<img src="hhttps://github.com/JRowanJordan/CalvingMIP/assets/8437501/e18773fb-a782-4829-9670-0e79717ff0ca"
+title="Resolution dependence of Experiments 3 and 4" 
+alt="BISICLES grounded and total ice area time series,
+in CalvingMIP experiments 3 and 4, with finest mesh resolution vary from from 5km to 625m" width="640">
 
 
