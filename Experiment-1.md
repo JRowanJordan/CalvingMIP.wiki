@@ -101,6 +101,11 @@ Of particular note for CalvingMIP is the variable 'tendlicalvf', tendency of lan
 | xvelmeanH | land_ice_vertical_mean_x_velocity_along_profile_H| Profile H X velocity | m  a<sup>-1</sup>     | 
 | yvelmeanH | land_ice_vertical_mean_y_velocity_along_profile_H| Profile H Y velocity | m  a<sup>-1</sup>     |
 | maskH  | |Ice mask along profile H  |  grounded=1, floating=2, open ocean=3     | 
+| xcfH  |x_calving_front_on_profile_H|  Profile H ice thickness| m      | 
+| ycfH  |x_calving_front_on_profile_H|  Profile H ice thickness| m      | 
+| xvelmeancfH  |land_ice_vertical_mean_x_velocity_at_calving_front_on_profile_H|  Profile H ice thickness| m      | 
+| yvelmeancfH  |land_ice_vertical_mean_y_velocity_at_calving_front_on_profile_H|  Profile H ice thickness| m      | 
+| lithkcfH  |land_ice_thickness_at_calving_front_on_profile_H|  Profile H ice thickness| m      | 
 |  |  |    |  |
 
 # Example Results 
