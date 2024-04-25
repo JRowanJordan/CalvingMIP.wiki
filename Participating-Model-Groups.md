@@ -12,4 +12,4 @@ Participating model groups with information on how they represent calving within
 
 # Models which have expressed an interest in submitting results for CalvingMIP Phase 1
 
-* [University of Hokkaido - SICOPOLIS](https://github.com/JRowanJordan/CalvingMIP/wiki/SICOPOLIS)
+* [University of Hokkaido - SICOPOLIS](https://github.com/JRowanJordan/CalvingMIP/wiki/University-of-Hokkaido-%E2%80%90-SICOPOLIS)
