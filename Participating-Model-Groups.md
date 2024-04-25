@@ -1,7 +1,7 @@
 Participating model groups with information on how they represent calving within their model framework.
 
-* [Université libre De Bruxelles - Kori](https://github.com/JRowanJordan/CalvingMIP/wiki/ULB_KORI)
-* [ElmerICE](https://github.com/JRowanJordan/CalvingMIP/wiki/ElmerICE)
+* [Université libre De Bruxelles - Kori](https://github.com/JRowanJordan/CalvingMIP/wiki/Universit%C3%A9-libre-De-Bruxelles-%E2%80%90-Kori)
+* [Université Grenoble Alpes - ElmerICE](https://github.com/JRowanJordan/CalvingMIP/wiki/ElmerICE)
 * [Ua](https://github.com/JRowanJordan/CalvingMIP/wiki/Ua)
 * [SICOPOLIS](https://github.com/JRowanJordan/CalvingMIP/wiki/SICOPOLIS)
 * [KRAKEN](https://github.com/JRowanJordan/CalvingMIP/wiki/KRAKEN)
