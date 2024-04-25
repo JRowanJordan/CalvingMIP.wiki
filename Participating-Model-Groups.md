@@ -7,6 +7,11 @@ Participating model groups with information on how they represent calving within
 * [University of Northumbria, Newcastle - Úa](https://github.com/JRowanJordan/CalvingMIP/wiki/University-of-Northumbria,-Newcastle-%E2%80%90-%C3%9Aa)
 * [Potsdam Institute for Climate Impact Research - PISM](https://github.com/JRowanJordan/CalvingMIP/wiki/PISM)
 * [University of Bristol - BISICLES](https://github.com/JRowanJordan/CalvingMIP/wiki/University-of-Bristol-%E2%80%90-BISICLES)
+* [Alfred Wegener Institute - ISSM](https://github.com/JRowanJordan/CalvingMIP/wiki/Alfred-Wegener-Institute - ISSM)
+* [Bavarian Academy of Sciences and Humanities - ISSM](https://github.com/JRowanJordan/CalvingMIP/wiki/BAdW)
+* [Dartmouth College - ISSM](https://github.com/JRowanJordan/CalvingMIP/wiki/DART)
+* [National Center for Climate Research  - CISM](https://github.com/JRowanJordan/CalvingMIP/wiki/NCAR)
+* [Institute for Marine and Atmospheric research Utrecht - UFEMINISM](https://github.com/JRowanJordan/CalvingMIP/wiki/UFEM)
 
 # Models which have expressed an interest in submitting results for CalvingMIP Phase 1
 
