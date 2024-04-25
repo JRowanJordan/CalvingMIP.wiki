@@ -1,6 +1,6 @@
-A list of potential participating models, and their capabilities.
+Participating model groups with information on how they represent calving within their model framework.
 
-* [f.ETISh](https://github.com/JRowanJordan/CalvingMIP/wiki/f.ETISh)
+* [Université libre De Bruxelles - Kori](https://github.com/JRowanJordan/CalvingMIP/wiki/ULB_KORI)
 * [ElmerICE](https://github.com/JRowanJordan/CalvingMIP/wiki/ElmerICE)
 * [Ua](https://github.com/JRowanJordan/CalvingMIP/wiki/Ua)
 * [SICOPOLIS](https://github.com/JRowanJordan/CalvingMIP/wiki/SICOPOLIS)
