@@ -6,9 +6,9 @@ The formation of CalvingMIP is being undertaken as part of [PROTECT](https://pro
 
 * [Experiments](https://github.com/JRowanJordan/CalvingMIP/wiki/Experiments)
 
-Whilst CalvingMIP may have originated from PROTECT it is very much our intention to welcome participants from across the cryospheric modelling community.  A full list of participating models and a brief description of how these models implement ice shelf calving can be found in the participating models section.
+Whilst CalvingMIP may have originated from PROTECT it is very much our intention to welcome participants from across the cryospheric modelling community.  A full list of participating model groups and a description of how these models implement ice shelf calving can be found in the participating model groups section.
 
-* [Participating Models](https://github.com/JRowanJordan/CalvingMIP/wiki/Participating-Models)
+* [Participating Model Groups](https://github.com/JRowanJordan/CalvingMIP/wiki/Participating-Model-Groups)
 
 Past meetings discussing the goals, methodology and scope of CalvingMIP have been archived in the following section.
 
