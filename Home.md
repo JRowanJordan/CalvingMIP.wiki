@@ -16,5 +16,5 @@ Past meetings discussing the goals, methodology and scope of CalvingMIP have bee
 
 The discussion section of this wiki hosts forums where any questions relating to CalvingMIP or experiences gained from performing the experiments can be shared.
 
-Please direct any comments or enquiries to Jim Jordan at James.Rowan.Jordan@ulb.be
+Please direct any comments or enquiries to Jim Jordan at j.r.jordan@swansea.ac.uk
 
