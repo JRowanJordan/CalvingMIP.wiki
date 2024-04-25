@@ -9,7 +9,7 @@ Participating model groups with information on how they represent calving within
 * [University of Bristol - BISICLES](https://github.com/JRowanJordan/CalvingMIP/wiki/University-of-Bristol-%E2%80%90-BISICLES)
 * [Alfred Wegener Institute - ISSM](https://github.com/JRowanJordan/CalvingMIP/wiki/Alfred-Wegener-Institute-%E2%80%90-ISSM)
 * [Bavarian Academy of Sciences and Humanities - ISSM](https://github.com/JRowanJordan/CalvingMIP/wiki/Bavarian-Academy-of-Sciences-and-Humanities-%E2%80%90-ISSM)
-* [Dartmouth College - ISSM](https://github.com/JRowanJordan/CalvingMIP/wiki/DART)
+* [Dartmouth College - ISSM](https://github.com/JRowanJordan/CalvingMIP/wiki/Dartmouth-College-%E2%80%90-ISSM)
 * [National Center for Climate Research  - CISM](https://github.com/JRowanJordan/CalvingMIP/wiki/NCAR)
 * [Institute for Marine and Atmospheric research Utrecht - UFEMINISM](https://github.com/JRowanJordan/CalvingMIP/wiki/UFEM)
 
