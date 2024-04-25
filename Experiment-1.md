@@ -59,53 +59,88 @@ Of particular note for CalvingMIP is the variable 'tendlicalvf', tendency of lan
 | xvelmeanA | land_ice_vertical_mean_x_velocity_along_profile_A| Profile A X velocity | m  a<sup>-1</sup>     | 
 | yvelmeanA | land_ice_vertical_mean_y_velocity_along_profile_A| Profile A Y velocity | m  a<sup>-1</sup>     |
 | maskA  | |Ice mask along profile A  |  grounded=1, floating=2, open ocean=3     | 
+| xcfA  | x_calving_front_on_profile_A |  Profile A calving front X position| m      | 
+| ycfA  | x_calving_front_on_profile_A |  Profile A calving front Y position| m      | 
+| xvelmeancfA  |land_ice_vertical_mean_x_velocity_at_calving_front_on_profile_A|  Profile A Calving Front X velocity| m      | 
+| yvelmeancfA  |land_ice_vertical_mean_y_velocity_at_calving_front_on_profile_A|  Profile A Calving Front Y velocity| m      | 
+| lithkcfA  |land_ice_thickness_at_calving_front_on_profile_A|  Profile A Calving Front ice thickness| m      | 
 |  |  |    |  |
 | lithkB  |land_ice_thickness_along_profile_B|  Profile B ice thickness| m      | 
 | sB |distance_along_profile_B | Distance from start of profile B | m      | 
 | xvelmeanB | land_ice_vertical_mean_x_velocity_along_profile_B| Profile B X velocity | m  a<sup>-1</sup>     | 
 | yvelmeanb | land_ice_vertical_mean_y_velocity_along_profile_B| Profile B Y velocity | m  a<sup>-1</sup>     |
 | maskB  | |Ice mask along profile B  |  grounded=1, floating=2, open ocean=3     | 
+| xcfB  | x_calving_front_on_profile_B |  Profile B calving front X position| m      | 
+| ycfB  | x_calving_front_on_profile_B |  Profile B calving front Y position| m      | 
+| xvelmeancfB  |land_ice_vertical_mean_x_velocity_at_calving_front_on_profile_B|  Profile B Calving Front X velocity| m      | 
+| yvelmeancfB  |land_ice_vertical_mean_y_velocity_at_calving_front_on_profile_B|  Profile B Calving Front Y velocity| m      | 
+| lithkcfB  |land_ice_thickness_at_calving_front_on_profile_B|  Profile B Calving Front ice thickness| m      | 
 |  |  |    |  |
 | lithkC  |land_ice_thickness_along_profile_C|  Profile C ice thickness| m      | 
 | sC |distance_along_profile_C | Distance from start of profile C | m      | 
 | xvelmeanC | land_ice_vertical_mean_x_velocity_along_profile_C| Profile C X velocity | m  a<sup>-1</sup>     | 
 | yvelmeanC | land_ice_vertical_mean_y_velocity_along_profile_C| Profile C Y velocity | m  a<sup>-1</sup>     |
 | maskC  | |Ice mask along profile C  |  grounded=1, floating=2, open ocean=3     | 
+| xcfC  | x_calving_front_on_profile_C |  Profile C calving front X position| m      | 
+| ycfC  | x_calving_front_on_profile_C |  Profile C calving front Y position| m      | 
+| xvelmeancfC  |land_ice_vertical_mean_x_velocity_at_calving_front_on_profile_C|  Profile C Calving Front X velocity| m      | 
+| yvelmeancfC  |land_ice_vertical_mean_y_velocity_at_calving_front_on_profile_C|  Profile C Calving Front Y velocity| m      | 
+| lithkcfC  |land_ice_thickness_at_calving_front_on_profile_C|  Profile C Calving Front ice thickness| m      | 
 |  |  |    |  |
 | lithkD  |land_ice_thickness_along_profile_D|  Profile D ice thickness| m      | 
 | sD |distance_along_profile_D | Distance from start of profile D | m      | 
 | xvelmeanD | land_ice_vertical_mean_x_velocity_along_profile_D| Profile D X velocity | m  a<sup>-1</sup>     | 
 | yvelmeanD | land_ice_vertical_mean_y_velocity_along_profile_D| Profile D Y velocity | m  a<sup>-1</sup>     |
 | maskD  | |Ice mask along profile D  |  grounded=1, floating=2, open ocean=3     | 
+| xcfD  | x_calving_front_on_profile_D |  Profile D calving front X position| m      | 
+| ycfD  | x_calving_front_on_profile_D |  Profile D calving front Y position| m      | 
+| xvelmeancfD  |land_ice_vertical_mean_x_velocity_at_calving_front_on_profile_D|  Profile D Calving Front X velocity| m      | 
+| yvelmeancfD  |land_ice_vertical_mean_y_velocity_at_calving_front_on_profile_D|  Profile D Calving Front Y velocity| m      | 
+| lithkcfD  |land_ice_thickness_at_calving_front_on_profile_D|  Profile D Calving Front ice thickness| m      | 
 |  |  |    |  |
 | lithkE  |land_ice_thickness_along_profile_E|  Profile E ice thickness| m      | 
 | sE |distance_along_profile_E | Distance from start of profile E | m      | 
 | xvelmeanE | land_ice_vertical_mean_x_velocity_along_profile_E| Profile E X velocity | m  a<sup>-1</sup>     | 
 | yvelmeanE | land_ice_vertical_mean_y_velocity_along_profile_E| Profile E Y velocity | m  a<sup>-1</sup>     |
 | maskE  | |Ice mask along profile E  |  grounded=1, floating=2, open ocean=3     | 
+| xcfE  | x_calving_front_on_profile_E |  Profile E calving front X position| m      | 
+| ycfE  | x_calving_front_on_profile_E |  Profile E calving front Y position| m      | 
+| xvelmeancfE  |land_ice_vertical_mean_x_velocity_at_calving_front_on_profile_E|  Profile E Calving Front X velocity| m      | 
+| yvelmeancfE  |land_ice_vertical_mean_y_velocity_at_calving_front_on_profile_E|  Profile E Calving Front Y velocity| m      | 
+| lithkcfE  |land_ice_thickness_at_calving_front_on_profile_E|  Profile E Calving Front ice thickness| m      | 
 |  |  |    |  |
 | lithkF  |land_ice_thickness_along_profile_F|  Profile F ice thickness| m      | 
 | sF |distance_along_profile_F | Distance from start of profile F | m      | 
 | xvelmeanF | land_ice_vertical_mean_x_velocity_along_profile_F| Profile F X velocity | m  a<sup>-1</sup>     | 
 | yvelmeanF | land_ice_vertical_mean_y_velocity_along_profile_F| Profile F Y velocity | m  a<sup>-1</sup>     |
 | maskF  | |Ice mask along profile F  |  grounded=1, floating=2, open ocean=3     | 
+| xcfF  | x_calving_front_on_profile_F |  Profile F calving front X position| m      | 
+| ycfF  | x_calving_front_on_profile_F |  Profile F calving front Y position| m      | 
+| xvelmeancfF  |land_ice_vertical_mean_x_velocity_at_calving_front_on_profile_F|  Profile F Calving Front X velocity| m      | 
+| yvelmeancfF  |land_ice_vertical_mean_y_velocity_at_calving_front_on_profile_F|  Profile F Calving Front Y velocity| m      | 
+| lithkcfF  |land_ice_thickness_at_calving_front_on_profile_F|  Profile F Calving Front ice thickness| m      | 
 |  |  |    |  |
 | lithkG  |land_ice_thickness_along_profile_G|  Profile G ice thickness| m      | 
 | sG |distance_along_profile_G | Distance from start of profile G | m      | 
 | xvelmeanG | land_ice_vertical_mean_x_velocity_along_profile_G| Profile G X velocity | m  a<sup>-1</sup>     | 
 | yvelmeanG | land_ice_vertical_mean_y_velocity_along_profile_G| Profile G Y velocity | m  a<sup>-1</sup>     |
 | maskG  | |Ice mask along profile G  |  grounded=1, floating=2, open ocean=3     | 
+| xcfG  | x_calving_front_on_profile_G |  Profile G calving front X position| m      | 
+| ycfG  | x_calving_front_on_profile_G |  Profile G calving front Y position| m      | 
+| xvelmeancfG  |land_ice_vertical_mean_x_velocity_at_calving_front_on_profile_G|  Profile G Calving Front X velocity| m      | 
+| yvelmeancfG  |land_ice_vertical_mean_y_velocity_at_calving_front_on_profile_G|  Profile G Calving Front Y velocity| m      | 
+| lithkcfG  |land_ice_thickness_at_calving_front_on_profile_G|  Profile G Calving Front ice thickness| m      | 
 |  |  |    |  |
 | lithkH  |land_ice_thickness_along_profile_H|  Profile H ice thickness| m      | 
 | sH |distance_along_profile_H | Distance from start of profile H | m      | 
 | xvelmeanH | land_ice_vertical_mean_x_velocity_along_profile_H| Profile H X velocity | m  a<sup>-1</sup>     | 
 | yvelmeanH | land_ice_vertical_mean_y_velocity_along_profile_H| Profile H Y velocity | m  a<sup>-1</sup>     |
 | maskH  | |Ice mask along profile H  |  grounded=1, floating=2, open ocean=3     | 
-| xcfH  |x_calving_front_on_profile_H|  Profile H ice thickness| m      | 
-| ycfH  |x_calving_front_on_profile_H|  Profile H ice thickness| m      | 
-| xvelmeancfH  |land_ice_vertical_mean_x_velocity_at_calving_front_on_profile_H|  Profile H ice thickness| m      | 
-| yvelmeancfH  |land_ice_vertical_mean_y_velocity_at_calving_front_on_profile_H|  Profile H ice thickness| m      | 
-| lithkcfH  |land_ice_thickness_at_calving_front_on_profile_H|  Profile H ice thickness| m      | 
+| xcfH  |x_calving_front_on_profile_H|  Profile H calving front X position| m      | 
+| ycfH  |x_calving_front_on_profile_H|  Profile H calving front Y position| m      | 
+| xvelmeancfH  |land_ice_vertical_mean_x_velocity_at_calving_front_on_profile_H|  Profile H Calving Front X velocity| m      | 
+| yvelmeancfH  |land_ice_vertical_mean_y_velocity_at_calving_front_on_profile_H|  Profile H Calving Front Y velocity| m      | 
+| lithkcfH  |land_ice_thickness_at_calving_front_on_profile_H|  Profile H Calving Front ice thickness| m      | 
 |  |  |    |  |
 
 # Example Results 
