@@ -6,7 +6,7 @@ Participating model groups with information on how they represent calving within
 * [Université Grenoble Alpes - Elmer/ICE](https://github.com/JRowanJordan/CalvingMIP/wiki/Universit%C3%A9-Grenoble-Alpes-%E2%80%90-Elmer-Ice)
 * [University of Northumbria, Newcastle - Úa](https://github.com/JRowanJordan/CalvingMIP/wiki/University-of-Northumbria,-Newcastle-%E2%80%90-%C3%9Aa)
 * [Potsdam Institute for Climate Impact Research - PISM](https://github.com/JRowanJordan/CalvingMIP/wiki/PISM)
-* [University of Bristol - BISICLES](https://github.com/JRowanJordan/CalvingMIP/wiki/BISICLES)
+* [University of Bristol - BISICLES](https://github.com/JRowanJordan/CalvingMIP/wiki/University-of-Bristol-%E2%80%90-BISICLES)
 
 # Models which have expressed an interest in submitting results for CalvingMIP Phase 1
 
