@@ -57,6 +57,11 @@ Of particular note for CalvingMIP is the variable 'tendlicalvf', tendency of lan
 | tendlicalvf | tendency_of_land_ice_mass_due_to_calving | Total mass flux across the calving front|  kg  a<sup>-1</sup>     | 
 | tendligroundf |  tendency_of_grounded_ice_mass | Total mass flux across the grounding line|  kg  a<sup>-1</sup>      | 
 |  |  |    |  |
+| iareatotalNW |  total_ice_area_NorthWest | Total area of grounded and floating ice in positive Y, negative X quadrant|  m<sup>2</sup>       | 
+| iareatotalNE |  total_ice_area_NorthEast | Total area of grounded and floating ice in positive Y, positive X quadrant|  m<sup>2</sup>       | 
+| iareatotalSW |  total_ice_area_SouthWest | Total area of grounded and floating ice in negative Y, negative X quadrant|  m<sup>2</sup>       | 
+| iareatotalSE |  total_ice_area_SouthEast | Total area of grounded and floating ice in negative Y, positive X quadrant|  m<sup>2</sup>       | 
+|  |  |    |  |
 | lithkA  |land_ice_thickness_along_profile_A|  Profile A ice thickness| m      | 
 | sA |distance_along_profile_A | Distance from start of profile A | m      | 
 | xvelmeanA | land_ice_vertical_mean_x_velocity_along_profile_A| Profile A X velocity | m  a<sup>-1</sup>     | 
