@@ -48,53 +48,98 @@ Of particular note for CalvingMIP is the variable 'tendlicalvf', tendency of lan
 | tendlicalvf | tendency_of_land_ice_mass_due_to_calving | Total mass flux across the calving front|  kg  a<sup>-1</sup>     | 
 | tendligroundf |  tendency_of_grounded_ice_mass | Total mass flux across the grounding line|  kg  a<sup>-1</sup>      | 
 |  |  |    |  |
+| iareatotalNW |  total_ice_area_NorthWest | Total area of grounded and floating ice in positive Y, negative X quadrant|  m<sup>2</sup>       | 
+| iareatotalNE |  total_ice_area_NorthEast | Total area of grounded and floating ice in positive Y, positive X quadrant|  m<sup>2</sup>       | 
+| iareatotalSW |  total_ice_area_SouthWest | Total area of grounded and floating ice in negative Y, negative X quadrant|  m<sup>2</sup>       | 
+| iareatotalSE |  total_ice_area_SouthEast | Total area of grounded and floating ice in negative Y, positive X quadrant|  m<sup>2</sup>       | 
+|  |  |    |  |
 | lithkCapA  |land_ice_thickness_along_Caprona_A|  Caprona A ice thickness| m      | 
 | sCapA |distance_along_profile_A | Distance from start of Caprona A | m      | 
 | xvelmeanCapA | land_ice_vertical_mean_x_velocity_along_Caprona_A| Caprona A X velocity | m  a<sup>-1</sup>     | 
 | yvelmeanCapA | land_ice_vertical_mean_y_velocity_along_Caprona_A| Caprona A Y velocity | m  a<sup>-1</sup>     |
 | maskCapA  | |Ice mask along Caprona A  |  grounded=1, floating=2, open ocean=3     | 
+| xcfCapA  | x_calving_front_on_Caprona_A |  Caprona A calving front X position| m      | 
+| ycfCapA  | x_calving_front_on_Caprona_A |  Caprona A calving front Y position| m      | 
+| xvelmeancfCapA  |land_ice_vertical_mean_x_velocity_at_calving_front_on_Caprona_A|  Caprona A Calving Front X velocity| m a<sup>-1</sup>       | 
+| yvelmeancfCapA  |land_ice_vertical_mean_y_velocity_at_calving_front_on_Caprona_A|  Caprona A Calving Front Y velocity| m a<sup>-1</sup>        | 
+| lithkcfCapA  |land_ice_thickness_at_calving_front_on_profile_A|  Caprona A Calving Front ice thickness| m      | 
 |  |  |    |  |
 | lithkCapB  |land_ice_thickness_along_Caprona_B|  Caprona B ice thickness| m      | 
 | sCapB |distance_along_Caprona_B | Distance from start of Caprona B | m      | 
 | xvelmeanCapB | land_ice_vertical_mean_x_velocity_along_Caprona_B| Caprona B X velocity | m  a<sup>-1</sup>     | 
 | yvelmeanCapB | land_ice_vertical_mean_y_velocity_along_Caprona_B| Caprona B Y velocity | m  a<sup>-1</sup>     |
 | maskCapB  | |Ice mask along Caprona B  |  grounded=1, floating=2, open ocean=3     | 
+| xcfCapB  | x_calving_front_on_Caprona_B |  Caprona B calving front X position| m      | 
+| ycfCapB  | x_calving_front_on_Caprona_B |  Caprona B calving front Y position| m      | 
+| xvelmeancfCapB  |land_ice_vertical_mean_x_velocity_at_calving_front_on_Caprona_B|  Caprona B Calving Front X velocity| m a<sup>-1</sup>       | 
+| yvelmeancfCapB  |land_ice_vertical_mean_y_velocity_at_calving_front_on_Caprona_B|  Caprona B Calving Front Y velocity| m a<sup>-1</sup>        | 
+| lithkcfCapB  |land_ice_thickness_at_calving_front_on_Caprona_B|  Caprona B Calving Front ice thickness| m      | 
 |  |  |    |  |
 | lithkCapC  |land_ice_thickness_along_Caprona_C|  Caprona C ice thickness| m      | 
 | sCapC |distance_along_Caprona_C | Distance from start of Caprona C | m      | 
 | xvelmeanCapC | land_ice_vertical_mean_x_velocity_along_Caprona_C| Caprona C X velocity | m  a<sup>-1</sup>     | 
 | yvelmeanCapC | land_ice_vertical_mean_y_velocity_along_Caprona_C| Caprona C Y velocity | m  a<sup>-1</sup>     |
 | maskCapC  | |Ice mask along Caprona C  |  grounded=1, floating=2, open ocean=3     | 
+| xcfCapC  | x_calving_front_on_Caprona_C |  Caprona C calving front X position| m      | 
+| ycfCapC  | x_calving_front_on_Caprona_C |  Caprona C calving front Y position| m      | 
+| xvelmeancfCapC  |land_ice_vertical_mean_x_velocity_at_calving_front_on_Caprona_C|  Caprona C Calving Front X velocity| m a<sup>-1</sup>       | 
+| yvelmeancfCapC  |land_ice_vertical_mean_y_velocity_at_calving_front_on_Caprona_C|  Caprona C Calving Front Y velocity| m a<sup>-1</sup>        | 
+| lithkcfCapC  |land_ice_thickness_at_calving_front_on_Caprona_C|  Caprona C Calving Front ice thickness| m      | 
 |  |  |    |  |
 | lithkCapD  |land_ice_thickness_along_Caprona_D|  Caprona D ice thickness| m      | 
 | sCapD |distance_along_Caprona_D | Distance from start of Caprona D | m      | 
 | xvelmeanCapD | land_ice_vertical_mean_x_velocity_along_Caprona_D| Caprona D X velocity | m  a<sup>-1</sup>     | 
 | yvelmeanCapD | land_ice_vertical_mean_y_velocity_along_Caprona_D| Caprona D Y velocity | m  a<sup>-1</sup>     |
 | maskCapD  | |Ice mask along Caprona D  |  grounded=1, floating=2, open ocean=3     | 
+| xcfCapD  | x_calving_front_on_Caprona_D |  Caprona D calving front X position| m      | 
+| ycfCapD  | x_calving_front_on_Caprona_D |  Caprona D calving front Y position| m      | 
+| xvelmeancfCapD  |land_ice_vertical_mean_x_velocity_at_calving_front_on_Caprona_D|  Caprona D Calving Front X velocity| m a<sup>-1</sup>       | 
+| yvelmeancfCapD  |land_ice_vertical_mean_y_velocity_at_calving_front_on_Caprona_D|  Caprona D Calving Front Y velocity| m a<sup>-1</sup>        | 
+| lithkcfCapD  |land_ice_thickness_at_calving_front_on_Caprona_D|  Caprona D Calving Front ice thickness| m      | 
 |  |  |    |  |
 | lithkHalA  |land_ice_thickness_along_Halbrane_A|  Halbrane A ice thickness| m      | 
 | sHalA |distance_along_profile_A | Distance from start of Halbrane A | m      | 
 | xvelmeanHalA | land_ice_vertical_mean_x_velocity_along_Halbrane_A| Halbrane A X velocity | m  a<sup>-1</sup>     | 
 | yvelmeanHalA | land_ice_vertical_mean_y_velocity_along_Halbrane_A| Halbrane A Y velocity | m  a<sup>-1</sup>     |
 | maskHalA  | |Ice mask along Halbrane A  |  grounded=1, floating=2, open ocean=3     | 
+| xcfHalA  | x_calving_front_on_Halbrane_A |  Halbrane A calving front X position| m      | 
+| ycfHalA  | x_calving_front_on_Halbrane_A |  Halbrane A calving front Y position| m      | 
+| xvelmeancfHalA   |land_ice_vertical_mean_x_velocity_at_calving_front_on_Halbrane_A|  Halbrane A Calving Front X velocity| m a<sup>-1</sup>       | 
+| yvelmeancfHalA   |land_ice_vertical_mean_y_velocity_at_calving_front_on_Halbrane_A|  Halbrane A Calving Front Y velocity| m a<sup>-1</sup>        | 
+| lithkcfHalA   |land_ice_thickness_at_calving_front_on_Halbrane_A|  Halbrane A Calving Front ice thickness| m      | 
 |  |  |    |  |
 | lithkHalB  |land_ice_thickness_along_Halbrane_B|  Halbrane B ice thickness| m      | 
 | sHalB |distance_along_Halbrane_B | Distance from start of Halbrane B | m      | 
 | xvelmeanHalB | land_ice_vertical_mean_x_velocity_along_Halbrane_B| Halbrane B X velocity | m  a<sup>-1</sup>     | 
 | yvelmeanHalB | land_ice_vertical_mean_y_velocity_along_Halbrane_B| Halbrane B Y velocity | m  a<sup>-1</sup>     |
 | maskHalB  | |Ice mask along Halbrane B  |  grounded=1, floating=2, open ocean=3     | 
+| xcfHalB  | x_calving_front_on_Halbrane_B |  Halbrane B calving front X position| m      | 
+| ycfHalB  | x_calving_front_on_Halbrane_B |  Halbrane B calving front Y position| m      | 
+| xvelmeancfHalB   |land_ice_vertical_mean_x_velocity_at_calving_front_on_Halbrane_B|  Halbrane B Calving Front X velocity| m a<sup>-1</sup>       | 
+| yvelmeancfHalB   |land_ice_vertical_mean_y_velocity_at_calving_front_on_Halbrane_B|  Halbrane B Calving Front Y velocity| m a<sup>-1</sup>        | 
+| lithkcfHalB   |land_ice_thickness_at_calving_front_on_Halbrane_B|  Halbrane B Calving Front ice thickness| m      | 
 |  |  |    |  |
 | lithkHalC  |land_ice_thickness_along_Halbrane_C|  Halbrane C ice thickness| m      | 
 | sHalC |distance_along_Halbrane_C | Distance from start of Halbrane C | m      | 
 | xvelmeanHalC | land_ice_vertical_mean_x_velocity_along_Halbrane_C| Halbrane C X velocity | m  a<sup>-1</sup>     | 
 | yvelmeanHalC | land_ice_vertical_mean_y_velocity_along_Halbrane_C| Halbrane C Y velocity | m  a<sup>-1</sup>     |
 | maskHalC  | |Ice mask along Halbrane C  |  grounded=1, floating=2, open ocean=3     | 
+| xcfHalC  | x_calving_front_on_Halbrane_C |  Halbrane C calving front X position| m      | 
+| ycfHalC  | x_calving_front_on_Halbrane_C |  Halbrane C calving front Y position| m      | 
+| xvelmeancfHalC   |land_ice_vertical_mean_x_velocity_at_calving_front_on_Halbrane_C|  Halbrane C Calving Front X velocity| m a<sup>-1</sup>       | 
+| yvelmeancfHalC   |land_ice_vertical_mean_y_velocity_at_calving_front_on_Halbrane_C|  Halbrane C Calving Front Y velocity| m a<sup>-1</sup>        | 
+| lithkcfHalC   |land_ice_thickness_at_calving_front_on_Halbrane_C|  Halbrane C Calving Front ice thickness| m      | 
 |  |  |    |  |
 | lithkHalD  |land_ice_thickness_along_Halbrane_D|  Halbrane D ice thickness| m      | 
 | sHalD |distance_along_Halbrane_D | Distance from start of Halbrane D | m      | 
 | xvelmeanHalD | land_ice_vertical_mean_x_velocity_along_Halbrane_D| Halbrane D X velocity | m  a<sup>-1</sup>     | 
 | yvelmeanHalD | land_ice_vertical_mean_y_velocity_along_Halbrane_D| Halbrane D Y velocity | m  a<sup>-1</sup>     |
 | maskHalD  | |Ice mask along Halbrane D  |  grounded=1, floating=2, open ocean=3     | 
+| xcfHalD  | x_calving_front_on_Halbrane_D |  Halbrane D calving front X position| m      | 
+| ycfHalD  | x_calving_front_on_Halbrane_D |  Halbrane D calving front Y position| m      | 
+| xvelmeancfHalD   |land_ice_vertical_mean_x_velocity_at_calving_front_on_Halbrane_D|  Halbrane C Calving Front X velocity| m a<sup>-1</sup>       | 
+| yvelmeancfHalD   |land_ice_vertical_mean_y_velocity_at_calving_front_on_Halbrane_D|  Halbrane C Calving Front Y velocity| m a<sup>-1</sup>        | 
+| lithkcfHalD   |land_ice_thickness_at_calving_front_on_Halbrane_D|  Halbrane D Calving Front ice thickness| m      | 
 |  |  |    |  |
 
 
