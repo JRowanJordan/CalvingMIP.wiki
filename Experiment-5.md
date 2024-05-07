@@ -42,9 +42,9 @@ Of particular note for CalvingMIP is the variable 'tendlicalvf', tendency of lan
 
 | NetCDF Variable name    | NetCDF Standard name | Description | Units | 
 | ----------- | ----------- |----------- |----------- |
-| Time |  | Simulation time  |  a      | 
 | X  |   | X coordinates of results grid  | m      | 
 | Y  |  | X coordinates of results grid  | m      | 
+| Time |  | Simulation time  |  a      | 
 |  |  |    |  |
 | xvelmean  |land_ice_vertical_mean_x_velocity  | X velocity  | m a<sup>-1</sup>      | 
 | yvelmean  | land_ice_vertical_mean_y_velocity | Y velocity  | m a<sup>-1</sup>      | 
