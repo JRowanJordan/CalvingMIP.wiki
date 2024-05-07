@@ -5,7 +5,7 @@ Participating model groups with information on how they represent calving within
 * [Université libre De Bruxelles - Kori](https://github.com/JRowanJordan/CalvingMIP/wiki/Universit%C3%A9-libre-De-Bruxelles-%E2%80%90-Kori)
 * [Université Grenoble Alpes - Elmer/ICE](https://github.com/JRowanJordan/CalvingMIP/wiki/Universit%C3%A9-Grenoble-Alpes-%E2%80%90-Elmer-Ice)
 * [University of Northumbria, Newcastle - Úa](https://github.com/JRowanJordan/CalvingMIP/wiki/University-of-Northumbria,-Newcastle-%E2%80%90-%C3%9Aa)
-* [Potsdam Institute for Climate Impact Research - PISM](https://github.com/JRowanJordan/CalvingMIP/wiki/PISM)
+* [Potsdam Institute for Climate Impact Research - PISM](https://github.com/JRowanJordan/CalvingMIP/wiki/Potsdam-Institute-for-Climate-Impact-Research-%E2%80%90-PISM)
 * [University of Bristol - BISICLES](https://github.com/JRowanJordan/CalvingMIP/wiki/University-of-Bristol-%E2%80%90-BISICLES)
 * [Alfred Wegener Institute - ISSM](https://github.com/JRowanJordan/CalvingMIP/wiki/Alfred-Wegener-Institute-%E2%80%90-ISSM)
 * [Bavarian Academy of Sciences and Humanities - ISSM](https://github.com/JRowanJordan/CalvingMIP/wiki/Bavarian-Academy-of-Sciences-and-Humanities-%E2%80%90-ISSM)
