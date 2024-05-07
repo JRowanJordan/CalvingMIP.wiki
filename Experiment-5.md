@@ -44,7 +44,8 @@ Of particular note for CalvingMIP is the variable 'tendlicalvf', tendency of lan
 | ----------- | ----------- |----------- |----------- |
 | X  |   | X coordinates of results grid  | m      | 
 | Y  |  | X coordinates of results grid  | m      | 
-| Time |  | Simulation time  |  a      | 
+| Time1 |  | Simulation time of yearly line profiles and calving front results  |  a      | 
+| Time100 |  | Simulation time of 100 yearly 2d snapshot results  |  a      |  
 |  |  |    |  |
 | xvelmean  |land_ice_vertical_mean_x_velocity  | X velocity  | m a<sup>-1</sup>      | 
 | yvelmean  | land_ice_vertical_mean_y_velocity | Y velocity  | m a<sup>-1</sup>      | 
