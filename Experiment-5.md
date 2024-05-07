@@ -17,6 +17,8 @@ The experiemnt should be run to steady state with **value for _H<sub>c</sub>_ of
 
 # Required Results
 
+For the first 1000 years of simulation time we ask that participants provide the following results at the time intervals specified. After the first 1000 years we would like participants to continue the simulation to steady state if possible, but to prevent unwieldy file sizes at this point we leave the sample rate to the participants discretion. In this case, Time1 should reflect the time of profiles and calving property snapshots and Time100 that of 2d fields.
+
 A snapshot of ice thickness, velocities and mask on the common results grid should be provided every 100 years of simulation time (with t-0 being the steady state conditions obtained from Experiment 3). The common results grid is a regular, uniform grid of 800 km by 800 km with a resolution of 5 km centered on the middle of the domain (0,0). This gives dimensions of 321 by 321, with X and Y values ranging from -800 km to 800 km. We also ask that participants provide a profile of results every year of simulation time (with t-0 being the steady state conditions obtained from Experiment 3) approximately every 10 km along the eight experimental profiles of the Thule domain, namely;
 
 * "Caprona A profile" for the Caprona A ice shelf between (-390 km, 0 km) and (-590 km,  450 km) 
