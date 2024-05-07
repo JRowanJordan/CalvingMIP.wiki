@@ -11,7 +11,7 @@ Participating model groups with information on how they represent calving within
 * [Bavarian Academy of Sciences and Humanities - ISSM](https://github.com/JRowanJordan/CalvingMIP/wiki/Bavarian-Academy-of-Sciences-and-Humanities-%E2%80%90-ISSM)
 * [Dartmouth College - ISSM](https://github.com/JRowanJordan/CalvingMIP/wiki/Dartmouth-College-%E2%80%90-ISSM)
 * [National Center for Climate Research  - CISM](https://github.com/JRowanJordan/CalvingMIP/wiki/NCAR)
-* [Institute for Marine and Atmospheric research Utrecht - UFEMINISM](https://github.com/JRowanJordan/CalvingMIP/wiki/UFEM)
+* [Institute for Marine and Atmospheric research Utrecht - UFEMINISM](https://github.com/JRowanJordan/CalvingMIP/wiki/Institute-for-Marine-and-Atmospheric-research-Utrecht-%E2%80%90-UFEMINISM)
 
 # Models which have expressed an interest in submitting results for CalvingMIP Phase 1
 
