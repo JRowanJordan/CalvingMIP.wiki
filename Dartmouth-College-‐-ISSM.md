@@ -18,7 +18,7 @@ md.levelset.reinit_frequency = 50;
 # Experiment 4
 ```matlab
 md.calving=calvingcalvingmip();
-md.calving.experiment = 4;  % c=v
+md.calving.experiment = 4; 
 md.frontalforcings.meltingrate = zeros(md.mesh.numberofvertices,1);
 
 Wt = [0:md.timestepping.time_step:500];
