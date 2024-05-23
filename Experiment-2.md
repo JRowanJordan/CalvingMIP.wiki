@@ -70,7 +70,7 @@ Of particular note for CalvingMIP is the variable 'tendlicalvf', tendency of lan
 | yvelmeanA | land_ice_vertical_mean_y_velocity_along_profile_A| Profile A Y velocity | m  a<sup>-1</sup>     |
 | maskA  | |Ice mask along profile A  |  grounded=1, floating=2, open ocean=3     | 
 | xcfA  | x_calving_front_on_profile_A |  Profile A calving front X position| m      | 
-| ycfA  | x_calving_front_on_profile_A |  Profile A calving front Y position| m      | 
+| ycfA  | y_calving_front_on_profile_A |  Profile A calving front Y position| m      | 
 | xvelmeancfA  |land_ice_vertical_mean_x_velocity_at_calving_front_on_profile_A|  Profile A Calving Front X velocity| m a<sup>-1</sup>       | 
 | yvelmeancfA  |land_ice_vertical_mean_y_velocity_at_calving_front_on_profile_A|  Profile A Calving Front Y velocity| m a<sup>-1</sup>        | 
 | lithkcfA  |land_ice_thickness_at_calving_front_on_profile_A|  Profile A Calving Front ice thickness| m      | 
@@ -81,7 +81,7 @@ Of particular note for CalvingMIP is the variable 'tendlicalvf', tendency of lan
 | yvelmeanb | land_ice_vertical_mean_y_velocity_along_profile_B| Profile B Y velocity | m  a<sup>-1</sup>     |
 | maskB  | |Ice mask along profile B  |  grounded=1, floating=2, open ocean=3     | 
 | xcfB  | x_calving_front_on_profile_B |  Profile B calving front X position| m      | 
-| ycfB  | x_calving_front_on_profile_B |  Profile B calving front Y position| m      | 
+| ycfB  | y_calving_front_on_profile_B |  Profile B calving front Y position| m      | 
 | xvelmeancfB  |land_ice_vertical_mean_x_velocity_at_calving_front_on_profile_B|  Profile B Calving Front X velocity| m a<sup>-1</sup>       | 
 | yvelmeancfB  |land_ice_vertical_mean_y_velocity_at_calving_front_on_profile_B|  Profile B Calving Front Y velocity| m a<sup>-1</sup>        | 
 | lithkcfB  |land_ice_thickness_at_calving_front_on_profile_B|  Profile B Calving Front ice thickness| m      | 
@@ -92,7 +92,7 @@ Of particular note for CalvingMIP is the variable 'tendlicalvf', tendency of lan
 | yvelmeanC | land_ice_vertical_mean_y_velocity_along_profile_C| Profile C Y velocity | m  a<sup>-1</sup>     |
 | maskC  | |Ice mask along profile C  |  grounded=1, floating=2, open ocean=3     | 
 | xcfC  | x_calving_front_on_profile_C |  Profile C calving front X position| m      | 
-| ycfC  | x_calving_front_on_profile_C |  Profile C calving front Y position| m      | 
+| ycfC  | y_calving_front_on_profile_C |  Profile C calving front Y position| m      | 
 | xvelmeancfC  |land_ice_vertical_mean_x_velocity_at_calving_front_on_profile_C|  Profile C Calving Front X velocity| m a<sup>-1</sup>       | 
 | yvelmeancfC  |land_ice_vertical_mean_y_velocity_at_calving_front_on_profile_C|  Profile C Calving Front Y velocity| m a<sup>-1</sup>       | 
 | lithkcfC  |land_ice_thickness_at_calving_front_on_profile_C|  Profile C Calving Front ice thickness| m      | 
@@ -103,7 +103,7 @@ Of particular note for CalvingMIP is the variable 'tendlicalvf', tendency of lan
 | yvelmeanD | land_ice_vertical_mean_y_velocity_along_profile_D| Profile D Y velocity | m  a<sup>-1</sup>     |
 | maskD  | |Ice mask along profile D  |  grounded=1, floating=2, open ocean=3     | 
 | xcfD  | x_calving_front_on_profile_D |  Profile D calving front X position| m      | 
-| ycfD  | x_calving_front_on_profile_D |  Profile D calving front Y position| m      | 
+| ycfD  | y_calving_front_on_profile_D |  Profile D calving front Y position| m      | 
 | xvelmeancfD  |land_ice_vertical_mean_x_velocity_at_calving_front_on_profile_D|  Profile D Calving Front X velocity| m a<sup>-1</sup>        | 
 | yvelmeancfD  |land_ice_vertical_mean_y_velocity_at_calving_front_on_profile_D|  Profile D Calving Front Y velocity| m a<sup>-1</sup>       | 
 | lithkcfD  |land_ice_thickness_at_calving_front_on_profile_D|  Profile D Calving Front ice thickness| m      | 
@@ -114,7 +114,7 @@ Of particular note for CalvingMIP is the variable 'tendlicalvf', tendency of lan
 | yvelmeanE | land_ice_vertical_mean_y_velocity_along_profile_E| Profile E Y velocity | m  a<sup>-1</sup>     |
 | maskE  | |Ice mask along profile E  |  grounded=1, floating=2, open ocean=3     | 
 | xcfE  | x_calving_front_on_profile_E |  Profile E calving front X position| m      | 
-| ycfE  | x_calving_front_on_profile_E |  Profile E calving front Y position| m      | 
+| ycfE  | y_calving_front_on_profile_E |  Profile E calving front Y position| m      | 
 | xvelmeancfE  |land_ice_vertical_mean_x_velocity_at_calving_front_on_profile_E|  Profile E Calving Front X velocity| m a<sup>-1</sup>       | 
 | yvelmeancfE  |land_ice_vertical_mean_y_velocity_at_calving_front_on_profile_E|  Profile E Calving Front Y velocity| m a<sup>-1</sup>       | 
 | lithkcfE  |land_ice_thickness_at_calving_front_on_profile_E|  Profile E Calving Front ice thickness| m      | 
@@ -125,7 +125,7 @@ Of particular note for CalvingMIP is the variable 'tendlicalvf', tendency of lan
 | yvelmeanF | land_ice_vertical_mean_y_velocity_along_profile_F| Profile F Y velocity | m  a<sup>-1</sup>     |
 | maskF  | |Ice mask along profile F  |  grounded=1, floating=2, open ocean=3     | 
 | xcfF  | x_calving_front_on_profile_F |  Profile F calving front X position| m      | 
-| ycfF  | x_calving_front_on_profile_F |  Profile F calving front Y position| m      | 
+| ycfF  | y_calving_front_on_profile_F |  Profile F calving front Y position| m      | 
 | xvelmeancfF  |land_ice_vertical_mean_x_velocity_at_calving_front_on_profile_F|  Profile F Calving Front X velocity| m a<sup>-1</sup>        | 
 | yvelmeancfF  |land_ice_vertical_mean_y_velocity_at_calving_front_on_profile_F|  Profile F Calving Front Y velocity| m a<sup>-1</sup>        | 
 | lithkcfF  |land_ice_thickness_at_calving_front_on_profile_F|  Profile F Calving Front ice thickness| m      | 
@@ -136,7 +136,7 @@ Of particular note for CalvingMIP is the variable 'tendlicalvf', tendency of lan
 | yvelmeanG | land_ice_vertical_mean_y_velocity_along_profile_G| Profile G Y velocity | m  a<sup>-1</sup>     |
 | maskG  | |Ice mask along profile G  |  grounded=1, floating=2, open ocean=3     | 
 | xcfG  | x_calving_front_on_profile_G |  Profile G calving front X position| m      | 
-| ycfG  | x_calving_front_on_profile_G |  Profile G calving front Y position| m      | 
+| ycfG  | y_calving_front_on_profile_G |  Profile G calving front Y position| m      | 
 | xvelmeancfG  |land_ice_vertical_mean_x_velocity_at_calving_front_on_profile_G|  Profile G Calving Front X velocity| m a<sup>-1</sup>       | 
 | yvelmeancfG  |land_ice_vertical_mean_y_velocity_at_calving_front_on_profile_G|  Profile G Calving Front Y velocity| m a<sup>-1</sup>        | 
 | lithkcfG  |land_ice_thickness_at_calving_front_on_profile_G|  Profile G Calving Front ice thickness| m      | 
@@ -147,7 +147,7 @@ Of particular note for CalvingMIP is the variable 'tendlicalvf', tendency of lan
 | yvelmeanH | land_ice_vertical_mean_y_velocity_along_profile_H| Profile H Y velocity | m  a<sup>-1</sup>     |
 | maskH  | |Ice mask along profile H  |  grounded=1, floating=2, open ocean=3     | 
 | xcfH  |x_calving_front_on_profile_H|  Profile H calving front X position| m      | 
-| ycfH  |x_calving_front_on_profile_H|  Profile H calving front Y position| m      | 
+| ycfH  |y_calving_front_on_profile_H|  Profile H calving front Y position| m      | 
 | xvelmeancfH  |land_ice_vertical_mean_x_velocity_at_calving_front_on_profile_H|  Profile H Calving Front X velocity| m a<sup>-1</sup>        | 
 | yvelmeancfH  |land_ice_vertical_mean_y_velocity_at_calving_front_on_profile_H|  Profile H Calving Front Y velocity| m a<sup>-1</sup>       | 
 | lithkcfH  |land_ice_thickness_at_calving_front_on_profile_H|  Profile H Calving Front ice thickness| m      | 
