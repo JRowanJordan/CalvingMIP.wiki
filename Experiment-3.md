@@ -59,7 +59,7 @@ Of particular note for CalvingMIP is the variable 'tendlicalvf', tendency of lan
 | yvelmeanCapA | land_ice_vertical_mean_y_velocity_along_Caprona_A| Caprona A Y velocity | m  a<sup>-1</sup>     |
 | maskCapA  | |Ice mask along Caprona A  |  grounded=1, floating=2, open ocean=3     | 
 | xcfCapA  | x_calving_front_on_Caprona_A |  Caprona A calving front X position| m      | 
-| ycfCapA  | x_calving_front_on_Caprona_A |  Caprona A calving front Y position| m      | 
+| ycfCapA  | y_calving_front_on_Caprona_A |  Caprona A calving front Y position| m      | 
 | xvelmeancfCapA  |land_ice_vertical_mean_x_velocity_at_calving_front_on_Caprona_A|  Caprona A Calving Front X velocity| m a<sup>-1</sup>       | 
 | yvelmeancfCapA  |land_ice_vertical_mean_y_velocity_at_calving_front_on_Caprona_A|  Caprona A Calving Front Y velocity| m a<sup>-1</sup>        | 
 | lithkcfCapA  |land_ice_thickness_at_calving_front_on_profile_A|  Caprona A Calving Front ice thickness| m      | 
@@ -70,7 +70,7 @@ Of particular note for CalvingMIP is the variable 'tendlicalvf', tendency of lan
 | yvelmeanCapB | land_ice_vertical_mean_y_velocity_along_Caprona_B| Caprona B Y velocity | m  a<sup>-1</sup>     |
 | maskCapB  | |Ice mask along Caprona B  |  grounded=1, floating=2, open ocean=3     | 
 | xcfCapB  | x_calving_front_on_Caprona_B |  Caprona B calving front X position| m      | 
-| ycfCapB  | x_calving_front_on_Caprona_B |  Caprona B calving front Y position| m      | 
+| ycfCapB  | y_calving_front_on_Caprona_B |  Caprona B calving front Y position| m      | 
 | xvelmeancfCapB  |land_ice_vertical_mean_x_velocity_at_calving_front_on_Caprona_B|  Caprona B Calving Front X velocity| m a<sup>-1</sup>       | 
 | yvelmeancfCapB  |land_ice_vertical_mean_y_velocity_at_calving_front_on_Caprona_B|  Caprona B Calving Front Y velocity| m a<sup>-1</sup>        | 
 | lithkcfCapB  |land_ice_thickness_at_calving_front_on_Caprona_B|  Caprona B Calving Front ice thickness| m      | 
@@ -81,7 +81,7 @@ Of particular note for CalvingMIP is the variable 'tendlicalvf', tendency of lan
 | yvelmeanCapC | land_ice_vertical_mean_y_velocity_along_Caprona_C| Caprona C Y velocity | m  a<sup>-1</sup>     |
 | maskCapC  | |Ice mask along Caprona C  |  grounded=1, floating=2, open ocean=3     | 
 | xcfCapC  | x_calving_front_on_Caprona_C |  Caprona C calving front X position| m      | 
-| ycfCapC  | x_calving_front_on_Caprona_C |  Caprona C calving front Y position| m      | 
+| ycfCapC  | y_calving_front_on_Caprona_C |  Caprona C calving front Y position| m      | 
 | xvelmeancfCapC  |land_ice_vertical_mean_x_velocity_at_calving_front_on_Caprona_C|  Caprona C Calving Front X velocity| m a<sup>-1</sup>       | 
 | yvelmeancfCapC  |land_ice_vertical_mean_y_velocity_at_calving_front_on_Caprona_C|  Caprona C Calving Front Y velocity| m a<sup>-1</sup>        | 
 | lithkcfCapC  |land_ice_thickness_at_calving_front_on_Caprona_C|  Caprona C Calving Front ice thickness| m      | 
@@ -92,7 +92,7 @@ Of particular note for CalvingMIP is the variable 'tendlicalvf', tendency of lan
 | yvelmeanCapD | land_ice_vertical_mean_y_velocity_along_Caprona_D| Caprona D Y velocity | m  a<sup>-1</sup>     |
 | maskCapD  | |Ice mask along Caprona D  |  grounded=1, floating=2, open ocean=3     | 
 | xcfCapD  | x_calving_front_on_Caprona_D |  Caprona D calving front X position| m      | 
-| ycfCapD  | x_calving_front_on_Caprona_D |  Caprona D calving front Y position| m      | 
+| ycfCapD  | y_calving_front_on_Caprona_D |  Caprona D calving front Y position| m      | 
 | xvelmeancfCapD  |land_ice_vertical_mean_x_velocity_at_calving_front_on_Caprona_D|  Caprona D Calving Front X velocity| m a<sup>-1</sup>       | 
 | yvelmeancfCapD  |land_ice_vertical_mean_y_velocity_at_calving_front_on_Caprona_D|  Caprona D Calving Front Y velocity| m a<sup>-1</sup>        | 
 | lithkcfCapD  |land_ice_thickness_at_calving_front_on_Caprona_D|  Caprona D Calving Front ice thickness| m      | 
@@ -103,7 +103,7 @@ Of particular note for CalvingMIP is the variable 'tendlicalvf', tendency of lan
 | yvelmeanHalA | land_ice_vertical_mean_y_velocity_along_Halbrane_A| Halbrane A Y velocity | m  a<sup>-1</sup>     |
 | maskHalA  | |Ice mask along Halbrane A  |  grounded=1, floating=2, open ocean=3     | 
 | xcfHalA  | x_calving_front_on_Halbrane_A |  Halbrane A calving front X position| m      | 
-| ycfHalA  | x_calving_front_on_Halbrane_A |  Halbrane A calving front Y position| m      | 
+| ycfHalA  | y_calving_front_on_Halbrane_A |  Halbrane A calving front Y position| m      | 
 | xvelmeancfHalA   |land_ice_vertical_mean_x_velocity_at_calving_front_on_Halbrane_A|  Halbrane A Calving Front X velocity| m a<sup>-1</sup>       | 
 | yvelmeancfHalA   |land_ice_vertical_mean_y_velocity_at_calving_front_on_Halbrane_A|  Halbrane A Calving Front Y velocity| m a<sup>-1</sup>        | 
 | lithkcfHalA   |land_ice_thickness_at_calving_front_on_Halbrane_A|  Halbrane A Calving Front ice thickness| m      | 
@@ -114,7 +114,7 @@ Of particular note for CalvingMIP is the variable 'tendlicalvf', tendency of lan
 | yvelmeanHalB | land_ice_vertical_mean_y_velocity_along_Halbrane_B| Halbrane B Y velocity | m  a<sup>-1</sup>     |
 | maskHalB  | |Ice mask along Halbrane B  |  grounded=1, floating=2, open ocean=3     | 
 | xcfHalB  | x_calving_front_on_Halbrane_B |  Halbrane B calving front X position| m      | 
-| ycfHalB  | x_calving_front_on_Halbrane_B |  Halbrane B calving front Y position| m      | 
+| ycfHalB  | y_calving_front_on_Halbrane_B |  Halbrane B calving front Y position| m      | 
 | xvelmeancfHalB   |land_ice_vertical_mean_x_velocity_at_calving_front_on_Halbrane_B|  Halbrane B Calving Front X velocity| m a<sup>-1</sup>       | 
 | yvelmeancfHalB   |land_ice_vertical_mean_y_velocity_at_calving_front_on_Halbrane_B|  Halbrane B Calving Front Y velocity| m a<sup>-1</sup>        | 
 | lithkcfHalB   |land_ice_thickness_at_calving_front_on_Halbrane_B|  Halbrane B Calving Front ice thickness| m      | 
@@ -125,7 +125,7 @@ Of particular note for CalvingMIP is the variable 'tendlicalvf', tendency of lan
 | yvelmeanHalC | land_ice_vertical_mean_y_velocity_along_Halbrane_C| Halbrane C Y velocity | m  a<sup>-1</sup>     |
 | maskHalC  | |Ice mask along Halbrane C  |  grounded=1, floating=2, open ocean=3     | 
 | xcfHalC  | x_calving_front_on_Halbrane_C |  Halbrane C calving front X position| m      | 
-| ycfHalC  | x_calving_front_on_Halbrane_C |  Halbrane C calving front Y position| m      | 
+| ycfHalC  | y_calving_front_on_Halbrane_C |  Halbrane C calving front Y position| m      | 
 | xvelmeancfHalC   |land_ice_vertical_mean_x_velocity_at_calving_front_on_Halbrane_C|  Halbrane C Calving Front X velocity| m a<sup>-1</sup>       | 
 | yvelmeancfHalC   |land_ice_vertical_mean_y_velocity_at_calving_front_on_Halbrane_C|  Halbrane C Calving Front Y velocity| m a<sup>-1</sup>        | 
 | lithkcfHalC   |land_ice_thickness_at_calving_front_on_Halbrane_C|  Halbrane C Calving Front ice thickness| m      | 
@@ -136,7 +136,7 @@ Of particular note for CalvingMIP is the variable 'tendlicalvf', tendency of lan
 | yvelmeanHalD | land_ice_vertical_mean_y_velocity_along_Halbrane_D| Halbrane D Y velocity | m  a<sup>-1</sup>     |
 | maskHalD  | |Ice mask along Halbrane D  |  grounded=1, floating=2, open ocean=3     | 
 | xcfHalD  | x_calving_front_on_Halbrane_D |  Halbrane D calving front X position| m      | 
-| ycfHalD  | x_calving_front_on_Halbrane_D |  Halbrane D calving front Y position| m      | 
+| ycfHalD  | y_calving_front_on_Halbrane_D |  Halbrane D calving front Y position| m      | 
 | xvelmeancfHalD   |land_ice_vertical_mean_x_velocity_at_calving_front_on_Halbrane_D|  Halbrane C Calving Front X velocity| m a<sup>-1</sup>       | 
 | yvelmeancfHalD   |land_ice_vertical_mean_y_velocity_at_calving_front_on_Halbrane_D|  Halbrane C Calving Front Y velocity| m a<sup>-1</sup>        | 
 | lithkcfHalD   |land_ice_thickness_at_calving_front_on_Halbrane_D|  Halbrane D Calving Front ice thickness| m      | 
