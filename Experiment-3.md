@@ -42,7 +42,7 @@ Of particular note for CalvingMIP is the variable 'tendlicalvf', tendency of lan
 | topg |  bedrock_altimetry | Bedrock height|  m      | 
 |  |  |    |  |
 | iareafl |  grounded_ice_sheet_area| Total area of grounded ice|  m<sup>2</sup>        | 
-| iareagr |  bedrock_altimetry | Total area of floating ice|  m<sup>2</sup>       | 
+| iareagr |  floating_ice_shelf_area | Total area of floating ice|  m<sup>2</sup>       | 
 | lim |  land_ice_mass | Total mass of ice in the domain|  kg      | 
 | limnsw |  land_ice_mass_not_displacing_sea_water | Total mass of ice in the domain that does not disoalce seawater (grounded)|  kg     | 
 | tendlicalvf | tendency_of_land_ice_mass_due_to_calving | Total mass flux across the calving front|  kg  a<sup>-1</sup>     | 
