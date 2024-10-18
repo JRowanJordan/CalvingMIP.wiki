@@ -1,1 +1,1 @@
-asdasd
+A recording of the meeting is available [here.](https://www.youtube.com/watch?v=UPlPSWKYFoI)
