@@ -5,7 +5,10 @@ Notes and recordings of past Calving MIP meetings can be found here.
 * [6th March, 2023](https://github.com/JRowanJordan/CalvingMIP/wiki/Calving-MIP-meeting,-6th-March,-2023)
 * [16th April, 2024](https://github.com/JRowanJordan/CalvingMIP/wiki/EGU-2024-Calving-MIP-Talk-and-Splinter-Meeting)
 * [9th October, 2024](https://github.com/JRowanJordan/CalvingMIP/wiki/Calving-MIP-meeting,-9th-October,-2024)
-* [1st May, 2025](https://github.com/JRowanJordan/CalvingMIP/wiki/Calving-MIP-meeting,-9th-October,-2024)
+* [1st May, 2025](https://github.com/JRowanJordan/CalvingMIP/wiki/EGU-2025-Calving-MIP-Poster-and-Splinter-Meeting)
+
+
+
 
 
 
