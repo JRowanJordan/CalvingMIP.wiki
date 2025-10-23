@@ -10,8 +10,6 @@ Detailed descriptions and example results for the five experiments can be found 
 
 - [Experiment 4](https://github.com/JRowanJordan/CalvingMIP/wiki/Experiment-4) 
 
-- [Experiment 5](https://github.com/JRowanJordan/CalvingMIP/wiki/Experiment-5) 
-
 - [Thule domain](https://github.com/JRowanJordan/CalvingMIP/wiki/Thule-domain) 
 
 - [Circular domain](https://github.com/JRowanJordan/CalvingMIP/wiki/Circular-domain) 
